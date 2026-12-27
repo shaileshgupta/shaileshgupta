@@ -33,7 +33,7 @@ And we have shown we can do it. NexCAR19, a cancer cell therapy developed at IIT
 | --- | --- | --- |
 | Approval of a clinical trial | 30 days on paper for medicines discovered in India, 90 for others | 30 days for all, with published times |
 | Trial hospitals | Each with its own contract and ethics review | One network of 100, one contract |
-| Indian genomes for research | 10,000 through GenomeIndia | 10 lakh by year 5, with consent |
+| Indian genomes for research | 10,000 through GenomeIndia | 10 lakh, with consent |
 | Reason to invent for poor patients | Little | A published price for a proven cure |
 | Making biological products | Each firm builds its own plant | Shared plants rented by the week |
 | Cost to the public | Existing research budgets | About ₹1,000 crore a year (estimate), and payment for cures only on success |
@@ -48,10 +48,10 @@ And we have shown we can do it. NexCAR19, a cancer cell therapy developed at IIT
 
 ## What success looks like
 
--   **Year 1:** the regulator Bill is introduced, trial decision times are public, and the first purchase promises are published.
--   **By year 2:** the trial network runs in 50 hospitals, and the first 1 lakh volunteers have joined the genome study.
--   **By year 3:** all 100 hospitals are linked, and three shared bio-plants are open.
--   **By year 5:** 10 lakh genomes, and at least five Indian-discovered treatments in late-stage trials.
+-   **First:** the regulator Bill is introduced, trial decision times are public, and the first purchase promises are published.
+-   **Next:** the trial network runs in 50 hospitals, and the first 1 lakh volunteers have joined the genome study.
+-   **Then:** all 100 hospitals are linked, and three shared bio-plants are open.
+-   **After that:** 10 lakh genomes, and at least five Indian-discovered treatments in late-stage trials.
 
 ## Guardrail ideas
 

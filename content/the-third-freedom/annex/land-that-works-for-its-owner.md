@@ -2,12 +2,12 @@
 
 1.  **Free leasing.** Leases are registered online in 15 minutes against the digitised title ([Chapter 5](/the-third-freedom/land-you-truly-own)), with the owner's biometric consent. The law states plainly that a lease never gives the tenant ownership. A registered lease is enough for bank credit and crop insurance.
 2.  **Free sale.** States drop the "farmers only" rule for buying farmland and replace ceiling laws with one cap: no person or group may own or lease more than **5,000 acres per district**.
-3.  **The Farm Lease Exchange.** From year 2, a national exchange on the [Chapter 5](/the-third-freedom/land-you-truly-own) land registry lets owners list land and lets certified farm operators (companies, cooperatives and startups of any size, with no turnover threshold) lease blocks of 500 to 5,000 acres, contiguous or within 2 km of each other.
+3.  **The Farm Lease Exchange.** A national exchange on the [Chapter 5](/the-third-freedom/land-you-truly-own) land registry lets owners list land and lets certified farm operators (companies, cooperatives and startups of any size, with no turnover threshold) lease blocks of 500 to 5,000 acres, contiguous or within 2 km of each other.
     -   **One standard lease:** 10 to 30 years; rent indexed yearly and paid monthly into the owner's bank account; 3 months' rent held in escrow; title never moves; the land returns on the end date.
     -   **Owners' choice:** owners who pool land may take equity in the operator instead of rent.
     -   **Same rules as any business:** water and power at the published tariff; food-processing and cold-chain units on or off the farm start on a same-day self-registration under the one Business ID ([Chapter 7](/the-third-freedom/free-to-build)), with the same random safety, fire and food-safety audits as every business; one-day plant-health clearance at export ports.
     -   **Organic at scale:** leased farms follow the [Chapter 30](/the-third-freedom/safe-food-clean-fields) transition with on-farm compost and bio-fertiliser plants, precision application, mechanical weeding and pulse rotations, under the same yield brake and grain lock, so the move to organic keeps the output gains this chapter counts on.
-    -   **Target: 50 lakh acres** (about 20 lakh hectares, under 2% of net sown area) under exchange leases by year 3, with output reported quarterly.
+    -   **Target: 50 lakh acres** (about 20 lakh hectares, under 2% of net sown area) under exchange leases, with output reported quarterly.
 4.  **Contract farming.** Any buyer may contract with any farm. Every contract is registered, the buyer's payment is held in escrow before harvest, and disputes go to a tribunal that rules within 30 days.
 5.  **Modern machines on every farm, with no subsidy.**
     -   Machine certification within 30 days at any NABL-accredited lab against one open spec; any certified machine sells anywhere in India.
@@ -15,11 +15,11 @@
     -   Open machine-hire apps let any small farm book a machine by the hour at a price shown upfront, so small plots use the same machines as large farms.
     -   Hire-purchase loans are secured on the machine and the registered lease ([Chapter 3](/the-third-freedom/banks-for-builders-safety-for-savers)).
     -   One national rule approves drone spraying of bio-inputs and permitted products.
-    -   Farm law takes Europe's list: only pesticides and farm chemicals approved in the EU are sold in India, with every other one phased out by year 3, each with a safer alternative named for every crop use and a buy-back paid by registrants ([Chapter 30](/the-third-freedom/safe-food-clean-fields)).
-    -   A certified repair point in every block, and 10 lakh operators and mechanics trained by year 3 through the [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance) skills track.
+    -   Farm law takes Europe's list: only pesticides and farm chemicals approved in the EU are sold in India, with every other one phased out, each with a safer alternative named for every crop use and a buy-back paid by registrants ([Chapter 30](/the-third-freedom/safe-food-clean-fields)).
+    -   A certified repair point in every block, and 10 lakh operators and mechanics trained through the [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance) skills track.
 6.  **Sell anywhere.** Any farm may sell to any buyer, in any mandi or none, in any state, with no market fee outside the mandi. Every mandi trade, and every trade outside a mandi above ₹1 lakh, is recorded on e-NAM (the national online farm market), so prices are public. Essential Commodities Act stock limits on farm produce are removed except in a declared emergency.
 7.  **Market prices for inputs and crops.**
-    -   Fertiliser prices are freed in the same 4 quarterly steps as every other subsidy (months 1, 4, 7 and 10, [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance)), with all dates and prices published in the first week, so buyers can plan ahead of each step. Fertiliser imports are open to any importer at the single 5% duty. Pooled gas pricing for urea plants ends on the same calendar.
+    -   Fertiliser prices are freed in the same 4 quarterly steps as every other subsidy ([Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance)), with all dates and prices published in the first week, so buyers can plan ahead of each step. Fertiliser imports are open to any importer at the single 5% duty. Pooled gas pricing for urea plants ends on the same calendar.
     -   The minimum support price (MSP) ends. The state keeps a strategic grain buffer at the official norm, bought from any seller whose grain meets the published quality spec, at the published daily e-NAM price, paid per verified warehouse delivery.
     -   There is no per-acre payment. A farm household qualifies for the [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance) transfer on exactly the same test as every household (income under ₹1.2 lakh a year and net assets under ₹10 lakh). PM-KISAN folds into that transfer.
 
@@ -43,18 +43,18 @@ Four steps, open imports and soil-test dosing ([Chapter 30](/the-third-freedom/s
     -   PM-KISAN: ₹6,000 a year. Property tax: ₹9 lakh × 0.5% = ₹4,500.
     -   Total change: ₹13,000 + ₹13,000 + ₹6,000 + ₹4,500 = ₹36,500 a year. The transfer pays ₹15,000 over its 12-month taper, or ₹24,000 a year where no adult can work.
     -   Not counted: the end of MSP, which depends on the crop and on whether the farm sells to the state today.
--   **Buffer at market prices:** stocks of 604 lakh tonnes are nearly 3 times the 210 lakh tonne norm, so the first year needs little buying. The surplus of about 394 lakh tonnes is sold by open auction in equal monthly lots of at most 35 lakh tonnes, halved in any month the e-NAM price is more than 10% below its 3-year average. Grain for ration shops during the [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance) wind-down comes from this surplus first.
+-   **Buffer at market prices:** stocks of 604 lakh tonnes are nearly 3 times the 210 lakh tonne norm, so the early months need little buying. The surplus of about 394 lakh tonnes is sold by open auction in equal monthly lots of at most 35 lakh tonnes, halved in any month the e-NAM price is more than 10% below its 3-year average. Grain for ration shops during the [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance) wind-down comes from this surplus first.
 -   **Productivity (estimate):** a 10% productivity gain on farming's roughly 18% share of GDP adds about **1.8% of GDP**.
 -   **Exchange and registry:** built on the [Chapter 5](/the-third-freedom/land-you-truly-own) land-record stack; transfers flow through the Aadhaar-linked bank channel that PM-KISAN already uses for nearly 10 crore farmers.
 -   **Jobs:** larger farms mechanise and free labour for food processing, cold chains and [Chapter 7](/the-third-freedom/free-to-build) factory jobs; machine-hire, repair and operator jobs grow in every block.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the Centre publishes a Model Farmland Freedom Act (free leasing, free sale, the 5,000-acre district cap, the standard lease), after 60 days of public consultation including farmer unions. The online lease registry goes live in the 10 states with the most digitised records. Essential Commodities Act stock limits on farm produce are removed, fertiliser imports are opened, the open machine spec and certification test are published, and the 4-step fertiliser calendar for year 2 is announced a full season ahead.
+**First:** the Centre publishes a Model Farmland Freedom Act (free leasing, free sale, the 5,000-acre district cap, the standard lease), after 60 days of public consultation including farmer unions. The online lease registry goes live in the 10 states with the most digitised records. Essential Commodities Act stock limits on farm produce are removed, fertiliser imports are opened, the open machine spec and certification test are published, and the 4-step fertiliser calendar is announced a full season ahead.
 
-**Year 2:** fertiliser moves to market prices in 4 quarterly steps, alongside the [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance) transfer. MSP purchases end as the transfer starts, and the open buffer purchase rule takes over. The Farm Lease Exchange opens in every adopting state, and every mandi trade, and every outside trade above ₹1 lakh, is on e-NAM.
+**Next:** fertiliser moves to market prices in 4 quarterly steps, alongside the [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance) transfer. MSP purchases end as the transfer starts, and the open buffer purchase rule takes over. The Farm Lease Exchange opens in every adopting state, and every mandi trade, and every outside trade above ₹1 lakh, is on e-NAM.
 
-**Year 3:** at least 12 states have passed the Model Act, 2 crore leases are registered, and 50 lakh acres are under exchange leases. Farm power rises from about 2.5 kW to at least 2.8 kW per hectare (estimate), with machine-hire prices published live by district.
+**Then:** at least 12 states have passed the Model Act, 2 crore leases are registered, and 50 lakh acres are under exchange leases. Farm power rises from about 2.5 kW to at least 2.8 kW per hectare (estimate), with machine-hire prices published live by district.
 
 **After that:** farm power reaches 4 kW per hectare, and the land market reaches every state as it opts in, or nationally once farmland transfer moves to the Concurrent List ([Chapter 34](/the-third-freedom/locking-in-the-third-freedom)).
 
@@ -67,7 +67,7 @@ Four steps, open imports and soil-test dosing ([Chapter 30](/the-third-freedom/s
 -   **Price spikes:** if the all-India retail price of rice, wheat or pulses rises more than 15% above its 12-month average, the buffer auctions stock within 7 days.
 -   **Buffer floor:** stock stays at or above the official norm on every quarter date; every purchase is published within 48 hours.
 -   **Machine safety:** every tractor sold has a roll-over protection frame.
--   **Exchange uptake:** if exchange leases are below 25 lakh acres at the end of year 2, listing fees are waived and Krishi Vigyan Kendras run pooling meetings in every lagging district within 30 days.
+-   **Exchange uptake:** if exchange leases stay below 25 lakh acres, listing fees are waived and Krishi Vigyan Kendras run pooling meetings in every lagging district within 30 days.
 
 ## What this depends on
 

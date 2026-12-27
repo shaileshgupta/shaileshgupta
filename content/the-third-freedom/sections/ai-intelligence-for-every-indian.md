@@ -16,7 +16,7 @@ And the best AI for Indians will be built by Indians. Most large models learn ma
 
 ## The big moves
 
-1.  **First, make computing power as easy to buy as electricity.** Any data centre that passes one open test lists its AI chips on a national exchange at a published hourly price. Anyone can rent, from a student to a large company. The state promises to buy a fifth of the capacity for its own work, so private builders can borrow and build. The target is 1 lakh chips by year 3.
+1.  **First, make computing power as easy to buy as electricity.** Any data centre that passes one open test lists its AI chips on a national exchange at a published hourly price. Anyone can rent, from a student to a large company. The state promises to buy a fifth of the capacity for its own work, so private builders can borrow and build. The target is 1 lakh chips.
     
 2.  **Next, collect the data India needs, fairly.** Speech, text and pictures in all 22 scheduled languages are gathered with consent, and people are paid for what they record. The result is open to every builder. Personal records stay private and locked with keys their owners hold ([Chapter 4](/the-third-freedom/digital-rails-for-every-citizen)).
     
@@ -31,7 +31,7 @@ And the best AI for Indians will be built by Indians. Most large models learn ma
 
 | Outcome | Today | The new way |
 | --- | --- | --- |
-| AI chips open to any builder | About 38,000 through the IndiaAI Mission | 1 lakh by year 3, mostly paid for by private operators |
+| AI chips open to any builder | About 38,000 through the IndiaAI Mission | 1 lakh, mostly paid for by private operators |
 | Price of computing | Subsidised for selected users | One published hourly price for everyone |
 | Indian languages | Strong in a few, thin in most | Tested, useful AI in all 22 scheduled languages |
 | AI in public services | Pilots | In every school and court, and in basic health screening |
@@ -48,10 +48,10 @@ And the best AI for Indians will be built by Indians. Most large models learn ma
 
 ## What success looks like
 
--   **Year 1:** the computing exchange opens with a published price, paid data collection starts in all 22 languages, and the list of high-risk uses is law.
--   **By year 2:** the first Indian open models pass the public tests in 10 languages, and AI-assisted screening runs in 100 districts.
--   **By year 3:** 1 lakh AI chips are open to any builder, and useful AI works in all 22 languages.
--   **By year 5:** every citizen can use every central service by speaking in their own language.
+-   **First:** the computing exchange opens with a published price, paid data collection starts in all 22 languages, and the list of high-risk uses is law.
+-   **Next:** the first Indian open models pass the public tests in 10 languages, and AI-assisted screening runs in 100 districts.
+-   **Then:** 1 lakh AI chips are open to any builder, and useful AI works in all 22 languages.
+-   **After that:** every citizen can use every central service by speaking in their own language.
 
 ## Guardrail ideas
 

@@ -5,10 +5,10 @@
     -   scan every remaining paper land, registration and revenue-court file;
     -   turn every record into structured data: owner, ULPIN, area, encumbrances (any loan, lien or claim on the land) and the linked court case number;
     -   publish every central and state law, rule and notification as searchable text.
-3.  **Court records within 3 years.** Files of all pending cases are scanned and linked by month 18, so the AI courts ([Chapter 6](/the-third-freedom/justice-on-time)) can work from them; all legacy records are done by month 36. The Supreme Court's e-Committee issues the directive, and each High Court sets the deadlines for its courts under its own administrative power (Articles 227 and 235). The work is paid from the existing e-Courts Phase III budget, brought forward from 2027.
+3.  **Court records, pending cases first.** Files of all pending cases are scanned and linked, so the AI courts ([Chapter 6](/the-third-freedom/justice-on-time)) can work from them; all legacy records follow. The Supreme Court's e-Committee issues the directive, and each High Court sets the deadlines for its courts under its own administrative power (Articles 227 and 235). The work is paid from the existing e-Courts Phase III budget, brought forward.
 4.  **Open specs for every firm.** The mission publishes the record specification, a certification test and one fixed price per page and per structured record. The price is the median of three independent cost consultancies' estimates (How the government buys). Any firm, large or small, that passes the test and posts the 10% performance bond can take work packages in any district, first come first served within district quotas that shift each quarter toward the best audited quality. This follows the Aadhaar playbook: certified operators whose ID is stamped on every record, payment per verified record, and de-certification within 7 days for a failed audit.
 5.  **Pay on verification.** A record is paid only after duplicates are removed and personal data is masked for public view. 70% is paid within 30 days of passing automated checks, and the remaining 30% within 90 days of a 5% random human audit by a different certified firm (stricter than the playbook's 2%, because these are legal records).
-6.  **Guaranteed titles from year 2.** A Land Titling Act, based on the 2020 draft model law released by NITI Aayog, converts each joined-up record into a **guaranteed title**:
+6.  **Guaranteed titles.** A Land Titling Act, based on the 2020 draft model law released by NITI Aayog, converts each joined-up record into a **guaranteed title**:
     -   a 6-month public objection window opens, with an SMS to every name on the record (an owner who misses it is still protected by the fund below);
     -   an uncontested record that matches the drone map becomes conclusive;
     -   anyone later proven to be the true owner is paid market value from a **Title Guarantee Fund**, and the titleholder keeps the land.
@@ -28,22 +28,22 @@ States adopt the model Act until Bill B is in force. From then, Parliament passe
 | Audit and government cloud |  | about 175 |
 | **Total** | 225 + 600 + 175 | **≈ 1,000** |
 
--   **Court records over 3 years (estimate):** about 2,450 crore pages (3,100 crore less the 660 crore done) × ₹1.5 ≈ **₹3,700 crore**, met first from the e-Courts Phase III budget, which already covers record digitisation.
+-   **Court records (estimate):** about 2,450 crore pages (3,100 crore less the 660 crore done) × ₹1.5 ≈ **₹3,700 crore**, met first from the e-Courts Phase III budget, which already covers record digitisation.
 -   **Capacity check (estimate):** the land programme needs about 33 lakh pages a day (150 crore ÷ about 450 working days), or about 11,000 operators at 300 pages a day each, given fragile old registers. Court files need about 2.5 crore pages a day over about 1,000 working days, or about 25,000 operators on production scanners at 1,000 pages a day. India's IT and business-process industry can field both. Firms bring their own devices, and the cost sits inside the per-page price.
 -   **Title Guarantee Fund:** stamp duty and registration fees are abolished ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)), so no new levy is added. Each adopting state's fund takes 0.5% of the property tax collected in that state: across all states, 0.5% × about ₹4.7 lakh crore ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)) ≈ **₹2,350 crore a year** (estimate).
 -   **Benefit (estimate):** guaranteed titles let banks lend against land with confidence. If 5% of the 37 crore parcels raise an average loan of ₹2 lakh, that is 1.85 crore × ₹2 lakh = **₹3.7 lakh crore** of new secured credit. Fewer land suits also free court time.
 -   **Technology:** ULPIN as the key, the national land data APIs, OCR and AI extraction followed by a human check, the government cloud (MeghRaj), links to e-Courts and the national judicial data grid, and digital signatures.
 -   **Jobs (estimate):** about 11,000 scanning jobs for the 18-month land programme and about 25,000 for the three-year court work.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the czar is appointed, and the specification, certification test and rate card are published. Certified firms start in every opted-in state, with a live dashboard of pages done in every office. The Supreme Court e-Committee directive on court records is issued, and High Courts publish court-by-court deadlines. States start adopting the Land Titling Act.
+**First:** the czar is appointed, and the specification, certification test and rate card are published. Certified firms start in every opted-in state, with a live dashboard of pages done in every office. The Supreme Court e-Committee directive on court records is issued, and High Courts publish court-by-court deadlines. States start adopting the Land Titling Act.
 
-**Year 2:** by month 18 every land and revenue record is digital, every law is searchable online, and all pending-case court files are scanned and linked. An office still below 100% gets a 7-day notice. The first objection windows open and close, and the first guaranteed titles are issued.
+**Next:** every land and revenue record is digital, every law is searchable online, and all pending-case court files are scanned and linked. An office still below 100% gets a 7-day notice. The first objection windows open and close, and the first guaranteed titles are issued.
 
-**Year 3:** all legacy court records are done and linked to land records. Every record is joined to its ULPIN and map, registration updates ownership automatically everywhere, and at least 20 states have adopted the Act.
+**Then:** all legacy court records are done and linked to land records. Every record is joined to its ULPIN and map, registration updates ownership automatically everywhere, and at least 20 states have adopted the Act.
 
-**By year 5:** objection windows close in the remaining states, as each adopts the Act or the national Act takes effect under Bill B.
+**After that:** objection windows close in the remaining states, as each adopts the Act or the national Act takes effect under Bill B.
 
 ## Guardrails
 
@@ -59,7 +59,7 @@ States adopt the model Act until Bill B is in force. From then, Parliament passe
 
 ## What this depends on
 
-Court records are the largest job: about 2,450 crore pages remain, so they get 3 years, with pending cases first. The executive cannot direct judges or court staff, so the court-records half depends on the Supreme Court e-Committee directive and each High Court's own orders, which the courts can issue administratively.
+Court records are the largest job: about 2,450 crore pages remain, so pending cases go first. The executive cannot direct judges or court staff, so the court-records half depends on the Supreme Court e-Committee directive and each High Court's own orders, which the courts can issue administratively.
 
 Final titles trade one thing for certainty: a person who misses the window gets money, not the land itself. For forest communities, life is tied to the land itself, which is why the gram sabha filing camps come to every forest village inside the window.
 

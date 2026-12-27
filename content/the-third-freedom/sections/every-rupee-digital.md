@@ -28,7 +28,7 @@ And we have done this calmly before. When RBI withdrew the ₹2,000 note in 2023
     
 3.  **Then, bring everyone onto the rails.** Every newborn gets an account at birth, run by a parent until age 10. Local helpers reactivate dormant Jan Dhan accounts. Every visitor gets a UPI wallet at the border, building on NPCI's UPI One World wallet.
     
-4.  **Then, retire the notes in two stages.** The high-value ₹500 and ₹200 notes, which hold most of the value, retire first, for example at month 18. Every other note and coin follows at the end of year 3, once every district has had at least a year of working digital payments.
+4.  **Then, retire the notes in two stages.** The high-value ₹500 and ₹200 notes, which hold most of the value, retire first. Every other note and coin follows, once every district has had at least a year of working digital payments.
     
 5.  **Finally, keep the money on the rupee rails.** During the transition, large payments move to digital, and settling a debt in gold or foreign notes is treated the same way as cash. RBI absorbs the new deposits at zero interest, first through offline e-rupee balances and then a temporary rise in the cash reserve ratio, which it steps back down once the last notes are in.
     
@@ -55,9 +55,9 @@ And we have done this calmly before. When RBI withdrew the ₹2,000 note in 2023
 
 ## What success looks like
 
--   **Year 1:** printing stops, deposit windows open everywhere, every newborn gets an account, and visitor wallets are live at every international airport.
--   **By year 2:** every merchant accepts UPI and tap cards, every person without a phone holds a tap card, and the ₹500 and ₹200 notes have retired.
--   **By year 3:** about 13 crore dormant Jan Dhan accounts are active again, and every note and coin has moved into a bank account at full value.
+-   **First:** printing stops, deposit windows open everywhere, every newborn gets an account, and visitor wallets are live at every international airport.
+-   **Next:** every merchant accepts UPI and tap cards, every person without a phone holds a tap card, and the ₹500 and ₹200 notes have retired.
+-   **Then:** about 13 crore dormant Jan Dhan accounts are active again, and every note and coin has moved into a bank account at full value.
 -   **After that:** UPI and every bank hold 99.9% monthly uptime, and the cash reserve ratio steps back down.
 
 ## Guardrail ideas

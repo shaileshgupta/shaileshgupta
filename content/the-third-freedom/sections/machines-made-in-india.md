@@ -30,7 +30,7 @@ And we have already started on chips. The India Semiconductor Mission's **₹76,
     
 4.  **Give every strategic sector a home city, chosen by a published score.** We pick one lead city each for defence, space, biotech, new materials and nuclear energy (Chapters 17, 19, 23, 24 and 25), and a sixth for semiconductors and advanced machines. The weights are fixed before any state applies: supply base, logistics, talent, ready land and power, and security. An independent panel scores the bids, and every state's score sheet is public. Land goes by open auction under the [Chapter 7](/the-third-freedom/free-to-build) ready-plot rule and power at the one published tariff ([Chapter 19](/the-third-freedom/energy-power-made-in-india)), with ready land, firm power and recycled water at the gate, so states compete on readiness and we keep one country, one law. National funds co-invest in fabs, robot makers and machine-tool firms on commercial terms, alongside private money ([Chapter 16](/the-third-freedom/backing-indias-builders)).
     
-5.  **Then move the buyers and the signing power to the builders.** By year 3, each sector's operating bodies and the ministry wing that buys for it move to the sector city, led by an officer with full financial powers. A small policy cell stays in Delhi beside Parliament, and files move on a secure e-office. In each city, one existing government range or lab opens to private booking at published hourly rates by year 2.
+5.  **Then move the buyers and the signing power to the builders.** Each sector's operating bodies and the ministry wing that buys for it move to the sector city, led by an officer with full financial powers. A small policy cell stays in Delhi beside Parliament, and files move on a secure e-office. In each city, one existing government range or lab opens to private booking at published hourly rates.
     
 6.  **Finally, keep the keys at home and pay only for results.** Chips for defence, the grid and telecom come from Indian-controlled trusted lines, and foreign partners are welcome as licensors and suppliers, as PSMC is for Tata today (Sovereignty first). Where the state needs a strategic capability, it buys it as a published outcome: for example a fixed fee for each trusted wafer delivered, open to any certified firm.
     
@@ -44,7 +44,7 @@ And we have already started on chips. The India Semiconductor Mission's **₹76,
 | Quality bar for Indian machines | Varies by product and buyer | The EU Machinery Regulation bar, tested by any accredited lab |
 | How the state helps | Capital support for chip plants, project by project; lowest-bid tenders for machines | First buyer of certified Indian machines at a price never above imports, plus commercial co-investment |
 | Chips for defence, grid and telecom | Mostly imported | From Indian-controlled trusted lines, with foreign partners as licensors |
-| Machine tools made at home | About 41% of what we use (estimate) | 60% by about year 7 (estimate) |
+| Machine tools made at home | About 41% of what we use (estimate) | 60% (estimate) |
 | Robots in factories | About 52,570 at work; 9,120 added in 2024, sixth in the world | A density rising each year towards Korea's, with more of the robots made here |
 | Where buyers and signing power sit | Spread across dozens of cities, decided far from the builders | Buyer, regulator and test range together in one lead city, signing up to ₹500 crore |
 | Defence corridor commitments on the ground | About 15%, ₹10,855 crore | 40%, adding about ₹18,700 crore (estimate) |
@@ -66,10 +66,10 @@ And we have already started on chips. The India Semiconductor Mission's **₹76,
 
 ## What success looks like
 
--   **Year 1:** the open machine and robot specification, mapped to the EU Machinery Regulation, the public buyers' 5-year plans and the trusted-chip rule are published, and the five strategic sector cities are announced with every state's full score sheet.
--   **By year 2:** at least three accredited labs certify machines and robots, public buyers have bought the first certified Indian machines at published prices, and the national funds have made their first co-investments in a fab, a robot maker and a machine-tool firm.
--   **By year 3:** the moving units work fully from their sector cities, with one existing test facility per city open to private booking, and the [Chapter 14](/the-third-freedom/leaders-who-run-their-areas-like-ceos) scorecard reports the share of public machine purchases made in India.
--   **By year 5:** about 1 lakh direct jobs have built up in the sector cities (estimate), India's first commercial fab produces wafers, and Indian robots and machines sell into Europe.
+-   **First:** the open machine and robot specification, mapped to the EU Machinery Regulation, the public buyers' 5-year plans and the trusted-chip rule are published, and the five strategic sector cities are announced with every state's full score sheet.
+-   **Next:** at least three accredited labs certify machines and robots, public buyers have bought the first certified Indian machines at published prices, and the national funds have made their first co-investments in a fab, a robot maker and a machine-tool firm.
+-   **Then:** the moving units work fully from their sector cities, with one existing test facility per city open to private booking, and the [Chapter 14](/the-third-freedom/leaders-who-run-their-areas-like-ceos) scorecard reports the share of public machine purchases made in India.
+-   **After that:** about 1 lakh direct jobs have built up in the sector cities (estimate), India's first commercial fab produces wafers, and Indian robots and machines sell into Europe.
 
 ## Guardrail ideas
 

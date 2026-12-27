@@ -16,7 +16,7 @@ We can finally measure every district the same way. The National Statistics Offi
 
 Good ideas can spread much faster. Telangana's TS-iPASS approvals system began under a **2014** Act, and NITI Aayog named it a national model only in January 2026. A 90-day path lets every state benefit within months.
 
-The return is large. About **₹1,620 crore** in year 1 could add about ₹70,000 crore a year to growth (estimate).
+The return is large. About **₹1,620 crore** to set up could add about ₹70,000 crore a year to growth (estimate).
 
 ## The big moves
 
@@ -43,8 +43,8 @@ The return is large. About **₹1,620 crore** in year 1 could add about ₹70,00
 | Time to spread a proven practice | TS-iPASS: more than a decade | A 90-day pilot, then scale |
 | Reward for growth | Extra tax from local growth flows into the common pool | Each area keeps half its growth surplus above a published baseline, and all its property-tax growth, and reinvests it freely |
 | Moving money between schemes | Re-appropriation held at state level | District heads and mayors move up to 10% within a voted grant |
-| Cost | Data already collected by GSTN, EPFO, UDISE+ and HMIS | About ₹1,620 crore in year 1, about ₹1,420 crore a year after (estimate) |
-| Growth gain | Lagging districts grow at today's pace | About ₹70,000 crore a year, about 43 times the year-1 cost (estimate) |
+| Cost | Data already collected by GSTN, EPFO, UDISE+ and HMIS | About ₹1,620 crore to set up, then about ₹1,420 crore a year (estimate) |
+| Growth gain | Lagging districts grow at today's pace | About ₹70,000 crore a year, about 43 times the set-up cost (estimate) |
 | Government headcount | Today's level | About the same: about 7,800 data roles filled first from staff of closed departments |
 
 ## Proof it works
@@ -63,9 +63,9 @@ The return is large. About **₹1,620 crore** in year 1 could add about ₹70,00
 
 ## What success looks like
 
--   **Year 1:** the five-number scorecard is adopted, the first state scorecard is published from existing data, the Practice Library opens with 50 practices, and states give collectors the 10% re-appropriation power within each grant.
--   **By year 2:** the National Statistics Authority is sitting, the scorecard covers every district and every city of 10 lakh or more, and every government service offers the one-tap rating after delivery, with live scores for every office.
--   **By year 3:** at least 200 copy-the-best pilots have published results, every state and district has a published tax baseline and a Growth Fund, and the first growth surplus, bonus pools and performance pools are paid.
+-   **First:** the five-number scorecard is adopted, the first state scorecard is published from existing data, the Practice Library opens with 50 practices, and states give collectors the 10% re-appropriation power within each grant.
+-   **Next:** the National Statistics Authority is sitting, the scorecard covers every district and every city of 10 lakh or more, and every government service offers the one-tap rating after delivery, with live scores for every office.
+-   **Then:** at least 200 copy-the-best pilots have published results, every state and district has a published tax baseline and a Growth Fund, and the first growth surplus, bonus pools and performance pools are paid.
 -   **After that:** quarterly district output data replaces the interim proxy built from GST, EPFO, electricity and night-light data.
 
 ## Guardrail ideas

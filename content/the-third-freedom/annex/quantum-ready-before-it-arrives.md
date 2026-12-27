@@ -2,8 +2,8 @@
 
 1.  **The national list.** CERT-In sends every critical operator one form: systems, encryption used, how long the data must stay secret, and who is responsible. Lists are kept secret, and totals are published.
 2.  **Indian standards.** The Bureau of Indian Standards adopts the published international standards for quantum-safe encryption (the US FIPS 203, 204 and 205 family), with Indian test labs.
-3.  **Order of change.** Year 2: defence, intelligence and diplomatic links. Year 4: UPI, card networks, Aadhaar and DigiLocker. Year 5: power grid control, telecom cores, railways, health and tax. Smaller systems follow as they are replaced.
-4.  **A buying rule.** From the end of year 1, no government contract accepts software that cannot switch encryption methods without being rebuilt.
+3.  **Order of change.** First, defence, intelligence and diplomatic links. Next, UPI, card networks, Aadhaar and DigiLocker. Then, power grid control, telecom cores, railways, health and tax. Smaller systems follow as they are replaced.
+4.  **A buying rule.** No government contract accepts software that cannot switch encryption methods without being rebuilt.
 5.  **Sensor trials.** Yearly trial windows for quantum clocks, gravity sensors and magnetometers on ships, trains, survey aircraft and in hospitals. A product that passes gets an order on [Chapter 17](/the-third-freedom/defence-startups-built-in-india-proven-in-the-field)'s rule.
 6.  **Computing time.** The four hubs run one booking portal for Indian and foreign machines. Students book free, within a limit; firms pay the published price.
 7.  **Milestones for machines.** The mission's own goal of 50 to 1,000 physical qubits by 2031 stays. Money is released against published steps in error rate and useful tasks, because the count of qubits alone says little.
@@ -20,17 +20,17 @@
 -   **Who pays:** about ₹400 crore a year for public systems comes from each owner's existing IT budget, since most of these systems are due for renewal anyway. Nothing is added to the [Chapter 1](/the-third-freedom/tax-keep-what-you-earn) balance.
 -   **Return:** the main return is a loss avoided. UPI alone carries over ₹300 lakh crore a year, so even one day of lost trust would cost far more than the change.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the list, the standards and the buying rule.
+**First:** the list, the standards and the buying rule.
 
-**Year 2:** defence and intelligence links are changed, and the booking portal is open.
+**Next:** defence and intelligence links are changed, and the booking portal is open.
 
-**Year 3:** UPI and Aadhaar run old and new locks side by side.
+**Then:** UPI and Aadhaar run old and new locks side by side.
 
-**Year 4:** UPI, cards, Aadhaar and DigiLocker are fully changed.
+**After that:** UPI, cards, Aadhaar and DigiLocker are fully changed.
 
-**By year 5:** all critical systems are changed, and the first sensors are in service.
+**In time:** all critical systems are changed, and the first sensors are in service.
 
 ## Guardrails
 

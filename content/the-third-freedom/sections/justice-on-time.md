@@ -43,12 +43,12 @@ Faster insolvency saves businesses and jobs. Resolution takes about **603 days**
 
 | Outcome | Today | The new way |
 | --- | --- | --- |
-| Cases pending | About 5.4 crore | Below 3.5 crore by year 3 (estimate) |
-| Simple, ready cases | Wait in the general queue | About 2.2 crore decided by year 3 (estimate) |
+| Cases pending | About 5.4 crore | Below 3.5 crore (estimate) |
+| Simple, ready cases | Wait in the general queue | About 2.2 crore decided (estimate) |
 | Serious crime trials | Deadlines in law, often missed | Within 60 days of the chargesheet, day to day |
 | Insolvency | About 603 days | 180 days, with a going-concern sale first |
 | A false or harassing case | Compensation capped at ₹3,000; costs rarely awarded | Loser pays the winner's fees by default, plus full losses when the case is false or malicious |
-| Prisoners who are undertrials | About 74% | Below 50% by year 3 |
+| Prisoners who are undertrials | About 74% | Below 50% |
 | Judges hearing cases | 23,558 working district judges of 30,868 sanctioned | Plus about 2,500 additional judges and 20,000 AI clerks |
 | Cost and return | Delay costs about $70 billion a year (estimate) | About ₹2,550 crore a year at full scale, returning about ₹66,000 crore a year (estimate) |
 
@@ -68,10 +68,10 @@ Faster insolvency saves businesses and jobs. Resolution takes about **603 days**
 
 ## What success looks like
 
--   **Year 1:** the Fast Justice Act is passed, AI triage covers every case already digitised, online fine offers go out for petty cases, and every district runs monthly undertrial reviews.
--   **By year 2:** triage covers every pending case, bucket lists are public for every court, and every judgment carries a costs order, with fees and compensation reaching the winner within 30 days.
--   **By year 3:** about 2.2 crore ready cases are decided and pending cases fall below 3.5 crore (estimate). New serious-crime trials finish within 60 days, commercial cases within 90 and insolvencies within 180, and undertrials fall below 50% of prisoners.
--   **By year 5:** the full trials, about 20% of the backlog (estimate), are cleared by the additional benches.
+-   **First:** the Fast Justice Act is passed, AI triage covers every case already digitised, online fine offers go out for petty cases, and every district runs monthly undertrial reviews.
+-   **Next:** triage covers every pending case, bucket lists are public for every court, and every judgment carries a costs order, with fees and compensation reaching the winner within 30 days.
+-   **Then:** about 2.2 crore ready cases are decided and pending cases fall below 3.5 crore (estimate). New serious-crime trials finish within 60 days, commercial cases within 90 and insolvencies within 180, and undertrials fall below 50% of prisoners.
+-   **After that:** the full trials, about 20% of the backlog (estimate), are cleared by the additional benches.
 
 ## Guardrail ideas
 

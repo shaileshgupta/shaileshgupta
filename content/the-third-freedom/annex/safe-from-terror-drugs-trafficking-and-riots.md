@@ -8,7 +8,7 @@
     -   Trafficking a commercial quantity: a minimum of 20 years (up from 10 today). Organisers, cross-border smugglers and repeat offenders: life without remission. The death penalty for repeat commercial trafficking stays where NDPS Section 31A already provides it, as a judge's choice.
     -   Selling to minors or within 500 m of a school: double the sentence.
     -   Diverting pharmaceutical drugs into the illegal market: the same penalties, plus loss of the drug licence for life.
-    -   AI-assisted scanning of 100% of containers at every major port and integrated land check post by year 3.
+    -   AI-assisted scanning of 100% of containers at every major port and integrated land check post.
 3.  **Drug users get treatment.** Anyone found with a small quantity for personal use goes to a 90-day treatment programme instead of prison, and the record is cleared on completion. Anyone who comes forward for treatment is immune from prosecution (NDPS Section 64A, widened). The same rule applies to every user. Dealers face full penalties whatever quantity they hold.
 4.  **Human trafficking.**
     -   A minimum of 20 years; child trafficking and organised rings: life without remission.
@@ -57,15 +57,15 @@
 -   **Return:** forfeited assets fund victim support, treatment and informer rewards; any surplus goes to the Consolidated Fund of India.
 -   **Return from peace:** riots destroy investment in the places they hit. Credible punishment and fast payouts protect jobs, shops and property values in those areas.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the Terror, Narcotics and Trafficking (Zero Tolerance) Bill and the Communal Violence (Prevention and Punishment) Bill are tabled early in the year and passed by its end. The special courts and 90-day clocks are notified, the scanner specification and price are published, the agency bond registry opens, the victim fund is set up, and the police response-time standard is published.
+**First:** the Terror, Narcotics and Trafficking (Zero Tolerance) Bill and the Communal Violence (Prevention and Punishment) Bill are tabled and passed. The special courts and 90-day clocks are notified, the scanner specification and price are published, the agency bond registry opens, the victim fund is set up, and the police response-time standard is published.
 
-**Year 2:** every new case, riot cases included, is tried within 90 days of charge-sheet. Police response times are published live in every district.
+**Next:** every new case, riot cases included, is tried within 90 days of charge-sheet. Police response times are published live in every district.
 
-**Year 3:** 100% scanning at every major port and integrated check post, and certified treatment centres in every district.
+**Then:** 100% scanning at every major port and integrated check post, and certified treatment centres in every district.
 
-**By year 5:** scanning extends to every minor port and land customs station.
+**After that:** scanning extends to every minor port and land customs station.
 
 ## Guardrails
 

@@ -38,7 +38,7 @@ The ideas in this book are bold, and I have tried to choose only ones already pr
 -   **Britain** brought its government services together on one website in 2012, so citizens deal with government from their phones.
 -   **Japan, South Korea and Shenzhen** rose to prosperity within one working life.
 
-India has built world-class public systems before, at a scale that leads the world. So the question is the political will to do all of it together. One rule sets the pace: **work on every idea in this book starts within the first year**. After that, each reform gets its own finish date, as fast as its complexity allows. A rule that needs only an order takes months. A law that needs votes, or a system that must reach every district, takes 2 to 3 years. Titling every plot, filling every police post or finishing every village road takes 4 to 5 years, and clean air and a nuclear fleet take longer still. The dates are aggressive on purpose, and years are counted from the day the programme begins.
+India has built world-class public systems before, at a scale that leads the world. So the question is the political will to do all of it together. One rule sets the pace: **work on every idea in this book starts within the first year**. After that, each one moves as fast as its complexity allows. Some ideas need only an order. Others need votes, or a system that must reach every district, and take longer. So the book gives the direction and the order of the steps, and leaves the calendar to the people who will do the work.
 
 ## Direction to anchor action
 

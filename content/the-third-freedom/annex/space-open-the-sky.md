@@ -21,17 +21,17 @@
 -   **Return (government goal):** a space economy of $44 billion by 2033, from about $8 billion today, with a rising share of exports.
 -   **Private money:** IN-SPACe's ₹1,000 crore venture fund and the bio and space share of the [Chapter 16](/the-third-freedom/backing-indias-builders) fund bring in private investors.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the Bill is introduced, the first purchase plan is out, public data is opened, and the transfer terms for PSLV and SSLV are published.
+**First:** the Bill is introduced, the first purchase plan is out, public data is opened, and the transfer terms for PSLV and SSLV are published.
 
-**Year 2:** the Act is passed, and pads and test stands take bookings.
+**Next:** the Act is passed, and pads and test stands take bookings.
 
-**Year 3:** the first private Indian orbital flight, Kulasekarapattinam in regular use, and 30% of the budget buying services.
+**Then:** the first private Indian orbital flight, Kulasekarapattinam in regular use, and 30% of the budget buying services.
 
-**By year 5:** 15 launches a year, and the first landing and reuse of an Indian rocket stage.
+**After that:** 15 launches a year, and the first landing and reuse of an Indian rocket stage.
 
-**By year 7:** 30 launches a year.
+**In time:** 30 launches a year.
 
 ## Guardrails
 

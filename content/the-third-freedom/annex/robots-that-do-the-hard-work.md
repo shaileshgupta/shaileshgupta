@@ -20,18 +20,18 @@
 
 -   **Total:** about ₹1,000 crore in a typical early year (₹600 crore, plus about ₹400 crore of one-time items).
 -   **Who pays:** cities from sanitation budgets and central urban grants; training from the skills budget; test zones and first orders from the existing science and technology missions, including the Research, Development and Innovation Fund. Nothing is added to the [Chapter 1](/the-third-freedom/tax-keep-what-you-earn) balance.
--   **Factory robots (estimate):** growth of about 40% a year takes yearly installations from 9,120 to about 50,000 by year 5, for about 2 lakh at work.
+-   **Factory robots (estimate):** growth of about 40% a year takes yearly installations from 9,120 to about 50,000, for about 2 lakh at work.
 -   **Return:** the first is lives. After that come fewer blocked drains, better quality in small firms and a home market for Indian robot makers.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the published price and camera-proof rule for sewer cleaning are notified, large cities sign contracts, training starts, and three test zones open.
+**First:** the published price and camera-proof rule for sewer cleaning are notified, large cities sign contracts, training starts, and three test zones open.
 
-**Year 2:** every city above 1 lakh people is covered, first orders go to parts makers, and rental firms work in 50 industrial areas.
+**Next:** every city above 1 lakh people is covered, first orders go to parts makers, and rental firms work in 50 industrial areas.
 
-**Year 3:** machines have replaced manual entry everywhere, and all ten test zones are open.
+**Then:** machines have replaced manual entry everywhere, and all ten test zones are open.
 
-**By year 5:** about 50,000 new factory robots a year, with at least half the value of Indian-made robots added in India.
+**After that:** about 50,000 new factory robots a year, with at least half the value of Indian-made robots added in India.
 
 ## Guardrails
 

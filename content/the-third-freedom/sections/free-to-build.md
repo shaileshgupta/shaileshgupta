@@ -10,7 +10,7 @@ I believe Indians are among the most enterprising people in the world. Walk thro
 
 We learned this lesson once already. In 1991 we ended the licence raj for industry, and the economy took off. This chapter carries that same freedom down to every shop, workshop and factory floor.
 
-For the freedom to build, America is my benchmark. In Delaware a company can be formed the same day, and a failed business is wound up in about a year, leaving its founder free to try again. India matches the first within 2 years, moves toward the second, and publishes the gap that remains.
+For the freedom to build, America is my benchmark. In Delaware a company can be formed the same day, and a failed business is wound up in about a year, leaving its founder free to try again. India matches the first, moves toward the second, and publishes the gap that remains.
 
 ## Why now
 
@@ -46,7 +46,7 @@ And one simple duty helps the treasury too. A single 5% rate on every good alike
 | Severance for a worker | 15 days' wages per year of service | 30 days' wages per year, plus a month's notice and a training voucher |
 | Adjusting a workforce of 300 or more | Prior government approval | Free at any size, with severance paid first |
 | Import duty | Many rates, simple average 15.8%; ₹2.58 lakh crore collected | One 5% rate; up to about ₹3.66 lakh crore, less on imports that treaties let in at 0% (estimate) |
-| Land for factories | Idle government holdings | 500 ready plots auctioned by year 3 |
+| Land for factories | Idle government holdings | 500 ready plots auctioned |
 
 ## Proof it works
 
@@ -62,9 +62,9 @@ And one simple duty helps the treasury too. A single 5% rate on every good alike
 
 ## What success looks like
 
--   **Year 1:** the Business ID is mandatory on every central portal, the vacant-land list is public, the first 100 plots are auctioned, and the labour and customs bills are in Parliament.
--   **By year 2:** a company is incorporated in one day and a debt-free firm closes online within 30, with India's times published each quarter beside America's. The 5% import duty and both labour amendments are in force.
--   **By year 3:** every state and UT runs on the Business ID, 90% of remaining approvals are decided within 30 days, 500 ready plots are auctioned, PAN-linked wages are live for every employer, and commercial disputes are decided within 90 days.
+-   **First:** the Business ID is mandatory on every central portal, the vacant-land list is public, the first 100 plots are auctioned, and the labour and customs bills are in Parliament.
+-   **Next:** a company is incorporated in one day and a debt-free firm closes online within 30, with India's times published each quarter beside America's. The 5% import duty and both labour amendments are in force.
+-   **Then:** every state and UT runs on the Business ID, 90% of remaining approvals are decided within 30 days, 500 ready plots are auctioned, PAN-linked wages are live for every employer, and commercial disputes are decided within 90 days.
 
 ## Guardrail ideas
 

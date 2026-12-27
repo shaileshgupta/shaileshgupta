@@ -4,10 +4,10 @@
 2.  **Indian-first, not foreign-out.**
     -   Every phone sold in India shows a choice screen at setup, with at least one Indian option for browser, app store, maps, messaging and short video.
     -   Government buys any product certified to an open published spec at the published price (How the government buys). Where an Indian and a foreign certified product both claim the same order in the first 24-hour window, the Indian one wins the tie before any lottery, as the Public Procurement (Make in India) Order already allows; at every other moment the first-come, first-served rule applies to both alike.
-    -   Messaging and social apps with 5 crore or more users let users export their contacts and posts, and message across apps through one open standard, by year 2. This is the UPI model applied to social apps. The standard is IETF MLS (RFC 9420), which keeps end-to-end encryption across apps, and CERT-In audits each app before it connects.
+    -   Messaging and social apps with 5 crore or more users let users export their contacts and posts, and message across apps through one open standard. This is the UPI model applied to social apps. The standard is IETF MLS (RFC 9420), which keeps end-to-end encryption across apps, and CERT-In audits each app before it connects.
 3.  **Foreign apps keep running if they obey Indian law.** An app that a court finds in breach of Indian law gets 90 days to fix it. Removal follows only after that, and only once an Indian alternative has at least 1 crore monthly users and has passed a CERT-In security audit, so no user is stranded.
 4.  **Take down only what is illegal.** Takedowns need a court order or a Section 69A order. Emergency 69A orders (national security or public order) lapse after 7 days unless one of 25 Designated Review Benches, statutory benches of retired High Court judges, confirms them. Every order is published within 48 hours, redacted only for live operations. A closed list of content already illegal by statute or court ruling (child sexual abuse material, non-consensual intimate images, impersonation, and financial-fraud or phishing links) is removed on notice within 24 hours, with a user appeal decided in 7 days. The Sahyog portal is used only for these routes.
-5.  **Endless short-video feeds banned, permanently, for everyone.** From the middle of year 2, no app or website, Indian or foreign, may offer users in India an endless short-video feed. The ban covers the design, not the videos. A feed is banned if it has all three of these features:
+5.  **Endless short-video feeds banned, permanently, for everyone.** No app or website, Indian or foreign, may offer users in India an endless short-video feed. The ban covers the design, not the videos. A feed is banned if it has all three of these features:
     -   (a) short videos, up to 3 minutes long;
     -   (b) the next video starts by itself or on a swipe, with no end point;
     -   (c) the platform picks the videos, by any ranking, recommendation, trending or random method, rather than the user.
@@ -44,13 +44,13 @@ What stays open: posting and watching any lawful video; search; channels the use
 -   **Data in India.** Large platforms already run Indian data centres; the extra storage cost is under 1% of their Indian revenue (estimate).
 -   **Upside for Indian apps.** Choice screens and open messaging lower the cost of winning users, learning apps gain the attention freed up, and the Indian-first internet sleeve of the fund of funds ([Chapter 16](/the-third-freedom/backing-indias-builders)) backs new Indian apps.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the Online Feed Safety Act is passed by about month 9, with the three-part test, the register, the 7-day notice, the Online Safety Authority and the 25 Designated Review Benches. The open test spec is published and the first labs are accredited. Every blocking order since January 2026 is published in a searchable register, and the 7-day confirmation rule for emergency 69A orders and the closed list of illegal content are notified under the Blocking Rules. Platforms with 50 lakh or more Indian users are designated Significant Data Fiduciaries, and the data-in-India rule goes out for comment. The Creator Learning Fund and the badge panels open, so creators can prepare.
+**First:** the Online Feed Safety Act is passed, with the three-part test, the register, the 7-day notice, the Online Safety Authority and the 25 Designated Review Benches. The open test spec is published and the first labs are accredited. Every blocking order since January 2026 is published in a searchable register, and the 7-day confirmation rule for emergency 69A orders and the closed list of illegal content are notified under the Blocking Rules. Platforms with 50 lakh or more Indian users are designated Significant Data Fiduciaries, and the data-in-India rule goes out for comment. The Creator Learning Fund and the badge panels open, so creators can prepare.
 
-**Year 2:** the ban takes effect in the middle of the year, at least six months after the Act, giving platforms and creators time to change. The national learning library is live with the school, science and skills curricula mapped to videos. Data copies in India are complete, choice screens are on all new phones, and the open messaging standard is live for apps with 5 crore or more users.
+**Next:** the ban takes effect, at least six months after the Act, giving platforms and creators time to change. The national learning library is live with the school, science and skills curricula mapped to videos. Data copies in India are complete, choice screens are on all new phones, and the open messaging standard is live for apps with 5 crore or more users.
 
-**Year 3:** audited watch time on endless short-video feeds in India is down at least 90% from the baseline measured before the rule.
+**Then:** audited watch time on endless short-video feeds in India is down at least 90% from the baseline measured before the rule.
 
 ## Guardrails
 

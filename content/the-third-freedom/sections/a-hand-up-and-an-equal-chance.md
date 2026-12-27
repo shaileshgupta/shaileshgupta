@@ -18,7 +18,7 @@ And talent is waiting at the top. SC and ST officers hold as little as **4.8%** 
 
 ## The big moves
 
-1.  **First, switch on one simple test and one payment.** Within the first year an eligibility engine checks every household against one income test, the same for every citizen, and tells each family by SMS. Payments start on the 1st of the month, for example ₹2,000 per household, straight into an Aadhaar-linked account ([Chapter 2](/the-third-freedom/every-rupee-digital)).
+1.  **First, switch on one simple test and one payment.** An eligibility engine checks every household against one income test, the same for every citizen, and tells each family by SMS. Payments start on the 1st of the month, for example ₹2,000 per household, straight into an Aadhaar-linked account ([Chapter 2](/the-third-freedom/every-rupee-digital)).
     
 2.  **Next, step subsidies down as the cash steps in.** Food, fertiliser, LPG and kerosene subsidies come down in four quarterly steps, so families adjust gradually. Grain stores stay full, the surplus is sold openly, and ration shops keep selling at cost, so the cash buys grain anywhere.
     
@@ -53,10 +53,10 @@ And talent is waiting at the top. SC and ST officers hold as little as **4.8%** 
 
 ## What success looks like
 
--   **Year 1:** the eligibility engine is built and tested, every household receives an SMS saying "eligible", "not eligible" or "appeal", and the Equal Opportunity Commission takes complaints online.
--   **By year 2:** one cash transfer has fully replaced central subsidies, every can-work recipient is in training, and the Work Offer is live in every district, urban and rural. Merit is the test for new central recruitment and admissions, with blind selection everywhere.
--   **By year 3:** the first full year without subsidies frees about ₹2.60 lakh crore, and a quarterly public dashboard shows recipients, exits to jobs, wages and child nutrition.
--   **From year 4:** the transfer's cost settles at about **₹0.94 lakh crore** a year, and the saving rises to about **₹3.35 lakh crore** a year (estimate).
+-   **First:** the eligibility engine is built and tested, every household receives an SMS saying "eligible", "not eligible" or "appeal", and the Equal Opportunity Commission takes complaints online.
+-   **Next:** one cash transfer has fully replaced central subsidies, every can-work recipient is in training, and the Work Offer is live in every district, urban and rural. Merit is the test for new central recruitment and admissions, with blind selection everywhere.
+-   **Then:** the first full year without subsidies frees about ₹2.60 lakh crore, and a quarterly public dashboard shows recipients, exits to jobs, wages and child nutrition.
+-   **After that:** the transfer's cost settles at about **₹0.94 lakh crore** a year, and the saving rises to about **₹3.35 lakh crore** a year (estimate).
 
 ## Guardrail ideas
 

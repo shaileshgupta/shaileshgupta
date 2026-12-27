@@ -39,13 +39,13 @@
 -   **Courts:** 100 special-court benches. In the first full year, if 50,000 top-risk filers are examined, 20% get notices and half fail to explain, that is 5,000 cases, or 50 per bench (estimate).
 -   **Jobs:** about 2,000 forensic accountants and data analysts.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** Parliament passes the Election Funding Act, amending Sections 29B and 29C of the Representation of the People Act and Section 182 of the Companies Act. ECI opens the open-bond portal, and 48-hour disclosure starts for all new donations. The CVC moves all new central vigilance inquiries to random inter-state allocation, and the Chief Integrity Officer is appointed. The register is built and tested, and the Illicit Enrichment and Forfeiture Bill is introduced (civil forfeiture, the 25% and ₹25 lakh trigger, 180-day decisions).
+**First:** Parliament passes the Election Funding Act, amending Sections 29B and 29C of the Representation of the People Act and Section 182 of the Companies Act. ECI opens the open-bond portal, and 48-hour disclosure starts for all new donations. The CVC moves all new central vigilance inquiries to random inter-state allocation, and the Chief Integrity Officer is appointed. The register is built and tested, and the Illicit Enrichment and Forfeiture Bill is introduced (civil forfeiture, the 25% and ₹25 lakh trigger, 180-day decisions).
 
-**Year 2:** by month 18 the register compiles statements for every central minister, MP and Group A officer, with the 15-day correction window. This uses existing powers: the conduct rules and Section 44 of the Lokpal Act. The Forfeiture Act is in force, and 100 special-court benches are designated with a 180-day disposal rule.
+**Next:** the register compiles statements for every central minister, MP and Group A officer, with the 15-day correction window. This uses existing powers: the conduct rules and Section 44 of the Lokpal Act. The Forfeiture Act is in force, and 100 special-court benches are designated with a 180-day disposal rule.
 
-**Year 3:** the first full annual match of every government employee and registered contractor is complete, and notices go out in risk order. Faceless allocation extends to building permits, GST audits and factory inspections.
+**Then:** the first full annual match of every government employee and registered contractor is complete, and notices go out in risk order. Faceless allocation extends to building permits, GST audits and factory inspections.
 
 ## Guardrails
 

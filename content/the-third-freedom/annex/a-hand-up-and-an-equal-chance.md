@@ -2,7 +2,7 @@
 
 **One rule for welfare: the Self-Reliance Transfer (SRT)**
 
-1.  **All central subsidies end** (food, fertiliser, LPG, kerosene) in 4 quarterly steps of 25%, all in year 2. One cash transfer replaces them. This is not a subsidy under another name: a subsidy lowers the price of a good for everyone who buys it, while the transfer is income support for a household in need, on one test and with a taper. What stays free to the citizen is a short list of rights and public goods: schooling to age 14, legal aid in court, ID and rollout services, and public-health measures such as contraception and the learning library (Chapters 6, 15 and 31, and the Aadhaar playbook).
+1.  **All central subsidies end** (food, fertiliser, LPG, kerosene) in 4 quarterly steps of 25%. One cash transfer replaces them. This is not a subsidy under another name: a subsidy lowers the price of a good for everyone who buys it, while the transfer is income support for a household in need, on one test and with a taper. What stays free to the citizen is a short list of rights and public goods: schooling to age 14, legal aid in court, ID and rollout services, and public-health measures such as contraception and the learning library (Chapters 6, 15 and 31, and the Aadhaar playbook).
 2.  **One test for every citizen.** A household qualifies if its income is under ₹1.2 lakh a year and its net assets are under ₹10 lakh, not counting one home under 60 square metres. There is no carve-out by caste, religion, occupation or region. Farmers qualify on the same test as everyone else, with no separate per-acre payment. Data comes from bank inflows ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)), land records ([Chapter 5](/the-third-freedom/land-you-truly-own)) and the vehicle register.
 3.  **Amount:** ₹2,000 a month per household, paid by DBT on the 1st of each month into an Aadhaar-linked account ([Chapter 2](/the-third-freedom/every-rupee-digital)).
 4.  **Two tiers, set per household:**
@@ -29,7 +29,7 @@
 
 **One rule for opportunity: the Equal Opportunity Act**
 
-10.  **Quotas end for new central recruitment and admissions at the end of year 2.** This covers central jobs, central universities and central public-sector companies. Merit is the only test.
+10.  **Quotas end for new central recruitment and admissions.** This covers central jobs, central universities and central public-sector companies. Merit is the only test.
      -   The Central Educational Institutions (Reservation in Admission) Act, 2006 and the Central Educational Institutions (Reservation in Teachers' Cadre) Act, 2019 are repealed.
      -   The Department of Personnel withdraws the executive orders that set quotas in central jobs.
      -   Articles 15(4), 15(5), 16(4) and 16(6) enable quotas but do not require them.
@@ -51,26 +51,26 @@
 | Can work | 7 | 15,000 | 7 crore × ₹15,000 | 1.05 |
 | Total, plus administration and buffer | about 9 |  | 0.48 + 1.05, plus administration and buffer | 1.70 |
 
--   **Net saving in the first full year without subsidies, year 3 (estimate):** ₹4.30 − ₹1.70 = about ₹2.60 lakh crore. [Chapter 15](/the-third-freedom/every-child-a-scientist-every-door-open-to-talent) (STEM, ₹24,000 crore) draws on it, and ₹10,000 crore is held as a reserve for the transfer, together ₹34,000 crore. That leaves about ₹2.26 lakh crore in this first year.
--   **Steady state, from year 4 (estimate):** about 2 crore cannot-work households × ₹24,000 = ₹0.48 lakh crore, plus a revolving can-work group of about 1.5 crore households (about ₹0.30 lakh crore), plus the buffer and administration (about ₹0.16 lakh crore). Total about ₹0.94 lakh crore, so the saving rises to about ₹3.35 lakh crore a year. [Chapter 1](/the-third-freedom/tax-keep-what-you-earn)'s tax switch comes at the end of year 3, so its first year counts this steady saving, net of the ₹34,000 crore for STEM and the reserve: about ₹3.01 lakh crore.
+-   **Net saving in the first full year without subsidies (estimate):** ₹4.30 − ₹1.70 = about ₹2.60 lakh crore. [Chapter 15](/the-third-freedom/every-child-a-scientist-every-door-open-to-talent) (STEM, ₹24,000 crore) draws on it, and ₹10,000 crore is held as a reserve for the transfer, together ₹34,000 crore. That leaves about ₹2.26 lakh crore in this first year.
+-   **Steady state (estimate):** about 2 crore cannot-work households × ₹24,000 = ₹0.48 lakh crore, plus a revolving can-work group of about 1.5 crore households (about ₹0.30 lakh crore), plus the buffer and administration (about ₹0.16 lakh crore). Total about ₹0.94 lakh crore, so the saving rises to about ₹3.35 lakh crore a year. [Chapter 1](/the-third-freedom/tax-keep-what-you-earn)'s tax switch comes later, so its first year counts this steady saving, net of the ₹34,000 crore for STEM and the reserve: about ₹3.01 lakh crore.
 -   **Work Offer (estimate):** paid from VB-G RAM G's existing central allocation of ₹95,692 crore (2026-27), with no new money. At ₹400 a day, that pays about 1.9 crore people for 125 days (₹95,692 crore ÷ (125 × ₹400)). If demand exceeds the budget, places go first to SRT households.
 -   **Grain sales:** stock above the buffer norm, sold by e-auction, returns cash to FCI. The amount depends on auction prices.
--   **Technology (estimate):** the existing DBT and PFMS payment rails, Aadhaar eKYC, and an eligibility engine that matches bank, land and vehicle data. NIC and NPCI build and test it in year 1 at under ₹500 crore.
+-   **Technology (estimate):** the existing DBT and PFMS payment rails, Aadhaar eKYC, and an eligibility engine that matches bank, land and vehicle data. NIC and NPCI build and test it at under ₹500 crore.
 -   **EOC (estimate):** 500 adjudicators (retired judges and officers) at about ₹30 lakh each = ₹150 crore a year. AI triage sorts complaints.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the NFSA Amendment Bill, the SRT Bill and the Equal Opportunity Bill are tabled and passed, together with the repeal of the 2006 and 2019 Central Educational Institutions reservation Acts and the RPwD Act amendment. The EOC is set up and takes complaints online. The eligibility engine is built, tested in pilot districts and then run for the whole country: every household gets an SMS, "eligible", "not eligible" or "appeal", and appeals are settled before any subsidy falls.
+**First:** the NFSA Amendment Bill, the SRT Bill and the Equal Opportunity Bill are tabled and passed, together with the repeal of the 2006 and 2019 Central Educational Institutions reservation Acts and the RPwD Act amendment. The EOC is set up and takes complaints online. The eligibility engine is built, tested in pilot districts and then run for the whole country: every household gets an SMS, "eligible", "not eligible" or "appeal", and appeals are settled before any subsidy falls.
 
-**Year 2:** SRT payments start for every eligible household on the same day as subsidy step 1 (minus 25%). Steps 2 to 4 follow each quarter, and all central subsidies reach zero by the end of the year. Every can-work recipient is enrolled in training, and the Work Offer is live in every district, urban and rural. The first can-work cohort completes the 12-month taper, with the Work Offer as the backstop. At year end, quotas end for new central recruitment and admissions, and blind selection is used everywhere.
+**Next:** SRT payments start for every eligible household on the same day as subsidy step 1 (minus 25%). Steps 2 to 4 follow each quarter, and all central subsidies reach zero after the fourth. Every can-work recipient is enrolled in training, and the Work Offer is live in every district, urban and rural. The first can-work cohort completes the 12-month taper, with the Work Offer as the backstop. Quotas then end for new central recruitment and admissions, and blind selection is used everywhere.
 
-**Year 3:** the first full year without subsidies. A quarterly public dashboard shows recipients, exits to jobs, wages and child nutrition.
+**Then:** the first full year without subsidies. A quarterly public dashboard shows recipients, exits to jobs, wages and child nutrition.
 
-**From year 4:** SRT cost falls to about ₹0.94 lakh crore a year as the can-work tier revolves. Representation data shows whether blind selection and EOC audits close the gaps at senior levels.
+**After that:** SRT cost falls to about ₹0.94 lakh crore a year as the can-work tier revolves. Representation data shows whether blind selection and EOC audits close the gaps at senior levels.
 
 ## Guardrails
 
--   **Hunger trigger:** if food inflation (CPI) is above 8% for 2 months, or child wasting in any district rises by 2 points on the Poshan Tracker, the next subsidy step pauses for one quarter and the remaining steps merge, so all subsidies still end by the end of year 2.
+-   **Hunger trigger:** if food inflation (CPI) is above 8% for 2 months, or child wasting in any district rises by 2 points on the Poshan Tracker, the next subsidy step pauses for one quarter and the remaining steps merge, so all subsidies still end.
     -   The last step never pauses. If the trigger fires then, every SRT household gets a ₹500 a month top-up for that quarter, paid from grain-sale proceeds.
     -   Buffer grain is put to e-auction within 7 days. The Finance Ministry owns this.
 -   **Exclusion error:** wrongful rejection under 1%, checked by a quarterly audit of 10,000 cases. Appeals are decided in 7 days. If biometrics fail, an in-person check follows within 48 hours.

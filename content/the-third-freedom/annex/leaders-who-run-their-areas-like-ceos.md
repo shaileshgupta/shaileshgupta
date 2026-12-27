@@ -38,7 +38,7 @@
 
 ## Cost and return
 
-| Item (estimate) | Arithmetic | Year 1 (₹ crore) | Each later year (₹ crore) |
+| Item (estimate) | Arithmetic | Set-up year (₹ crore) | Each later year (₹ crore) |
 | --- | --- | --- | --- |
 | Statistics staff | 780 districts × 10 staff × ₹12 lakh | 936 | 936 |
 | Citizen survey | 780 districts × 12 months × 1,000 calls × ₹50 | 47 | 47 |
@@ -47,16 +47,16 @@
 | **Total** | ₹936 + ₹47 + ₹200 + ₹50 + ₹390 | **about 1,620** | about 1,420 |
 
 -   **State performance pool:** budget-neutral, carved out of existing Article 282 grants.
--   **Return (estimate):** if copying best practice lifts growth in the lagging half of districts by 0.5 percentage point, the gain is about ₹350 lakh crore GDP × 40% share in lagging districts × 0.5% ≈ **₹70,000 crore a year**, about 43 times the year-1 cost (₹70,000 ÷ ₹1,620).
+-   **Return (estimate):** if copying best practice lifts growth in the lagging half of districts by 0.5 percentage point, the gain is about ₹350 lakh crore GDP × 40% share in lagging districts × 0.5% ≈ **₹70,000 crore a year**, about 43 times the set-up cost (₹70,000 ÷ ₹1,620).
 -   **Jobs:** about 7,800 fixed-term statistics and data roles in districts, filled first from staff of departments closed under [Chapter 12](/the-third-freedom/a-lean-state-that-delivers), so total government headcount does not rise.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** an executive order adopts the five-number scorecard for all states and the 112 aspirational districts. Data already exists for four of the five numbers, so the first state-level scorecard is published from GSDP, EPFO, HMIS and PLFS data. The Practice Library opens with 50 seeded practices, including TS-iPASS, the Aspirational District winners and the fastest state industrial approvals. States issue orders giving collectors the 10% re-appropriation power within each grant. The citizen phone survey opens to certified call-centre firms, and the National Statistics Authority Bill is introduced.
+**First:** an executive order adopts the five-number scorecard for all states and the 112 aspirational districts. Data already exists for four of the five numbers, so the first state-level scorecard is published from GSDP, EPFO, HMIS and PLFS data. The Practice Library opens with 50 seeded practices, including TS-iPASS, the Aspirational District winners and the fastest state industrial approvals. States issue orders giving collectors the 10% re-appropriation power within each grant. The citizen phone survey opens to certified call-centre firms, and the National Statistics Authority Bill is introduced.
 
-**Year 2:** the Authority is sitting, and by month 18 the scorecard covers all districts and all cities of 10 lakh or more. Until quarterly DDP exists, the growth number uses a published proxy built from GST, EPFO, electricity use and night-light satellite data. Annual DDP is published for every district on the June 2026 common guideline, and the copy-the-best pilots run.
+**Next:** the Authority is sitting, and the scorecard covers all districts and all cities of 10 lakh or more. Until quarterly DDP exists, the growth number uses a published proxy built from GST, EPFO, electricity use and night-light satellite data. Annual DDP is published for every district on the June 2026 common guideline, and the copy-the-best pilots run.
 
-**Year 3:** at least 200 pilots have published results. The first district bonus pool and state performance pool are paid on a full year's improvement, and the first bottom-10% officer moves happen after the fourth consecutive scored quarter.
+**Then:** at least 200 pilots have published results. The first district bonus pool and state performance pool are paid on a full year's improvement, and the first bottom-10% officer moves happen after the fourth consecutive scored quarter.
 
 **After that:** quarterly DDP replaces the proxy as states' data systems mature.
 

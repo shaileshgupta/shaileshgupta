@@ -32,9 +32,9 @@ Safety is the biggest prize of all. Better engineering can save a great many liv
     
 3.  **Then, test before we pay, and ask the builder to stand behind the work.** An accredited lab, picked at random, tests each stage, the result goes online within days, and a pass releases payment within 30 days. The builder guarantees the structure for ten years, backed by insurance, as France does. Designs meet the Eurocodes, Europe's common standards for structural design, as the reference level, with any gap in India's own codes published every year.
     
-4.  **Alongside, finish the last mile within five years.** All broad-gauge rail electrified, every household metered, longer power hours published feeder by feeder, every village road built, and every old highway bridge inspected, with sensors on those that need watching.
+4.  **Alongside, finish the last mile.** All broad-gauge rail electrified, every household metered, longer power hours published feeder by feeder, every village road built, and every old highway bridge inspected, with sensors on those that need watching.
     
-5.  **Alongside, give every city one plan for 100 years and one map of everything below.** Every utility puts its network on one shared map, linked to Call Before u Dig, within the first year, and a radar survey of the main urban roads fills the gaps by year 2. Each of our roughly 600 cities of 1 lakh people or more adopts one master plan, drawn by certified planning firms to a national standard, open for public comment and approved by the city CEO ([Chapter 14](/the-third-freedom/leaders-who-run-their-areas-like-ceos)). Each plan starts with a 100-year growth frame: land for future roads, metro and rail lines, utility corridors, parks and water bodies is marked now and kept free, and trunk sewers, water mains and duct banks are laid big enough for that future city, because the digging is most of the cost. Buildings and services then arrive in stages, on a skeleton drawn once and built to last.
+5.  **Alongside, give every city one plan for 100 years and one map of everything below.** Every utility puts its network on one shared map, linked to Call Before u Dig, and a radar survey of the main urban roads fills the gaps. Each of our roughly 600 cities of 1 lakh people or more adopts one master plan, drawn by certified planning firms to a national standard, open for public comment and approved by the city CEO ([Chapter 14](/the-third-freedom/leaders-who-run-their-areas-like-ceos)). Each plan starts with a 100-year growth frame: land for future roads, metro and rail lines, utility corridors, parks and water bodies is marked now and kept free, and trunk sewers, water mains and duct banks are laid big enough for that future city, because the digging is most of the cost. Buildings and services then arrive in stages, on a skeleton drawn once and built to last.
     
 6.  **Then dig each street once, and let it rest.** Every planned dig is booked ahead on one city portal, so every utility shares the same open trench. Every new or rebuilt road gets shared ducts, and tunnels on the widest roads, with side ducts to every plot; the city owns them and rents space to any certified operator, so a new connection is pulled through. A stretch is resurfaced once its utility works are done, the builder's 10-year warranty covers the trench too, and the road rests, smooth, for 5 years. Emergencies are still fixed at once and restored to full quality.
     
@@ -51,8 +51,8 @@ Safety is the biggest prize of all. Better engineering can save a great many liv
 | Quality check before payment | Varies by project | Random accredited lab test at every milestone, public within 72 hours |
 | Builder stands behind the work | Varies by contract | 10-year structural warranty, backed by insurance |
 | Extra cost of protection | Nil | About 1.5% of value for bonds and insurance, plus 0.3% for testing (estimate), against a 20.7% average overrun |
-| Rail electrification | 99.2% of broad gauge | 100% by the middle of year 2 |
-| Map of what lies under a street | Separate drawings for each utility | One shared map of every line, complete by year 2 |
+| Rail electrification | 99.2% of broad gauge | 100% |
+| Map of what lies under a street | Separate drawings for each utility | One shared map of every line, complete |
 | Life of a resurfaced road | Often cut again within months | Whole for 5 years |
 | Fibre cuts and their cost | About 10 lakh cuts a year, about ₹3,000 crore lost | Cuts halved, about ₹1,500 crore a year saved (estimate) |
 | Planning horizon | 20-year plans, often outgrown within a decade | A 100-year growth frame with corridors kept free now, built in stages |
@@ -76,10 +76,10 @@ Safety is the biggest prize of all. Better engineering can save a great many liv
 
 ## What success looks like
 
--   **Year 1:** the national rate card and the last-mile gap list are published by district, the upfront bond applies to all new work, every milestone payment follows a random lab test, every bridge flagged "poor" is inspected with results public, and the Model Dig-Once Act is offered to every state.
--   **By year 2:** 100% of broad-gauge rail is electrified, every national highway bridge older than 25 years is inspected, and the map of every line under every main urban road is complete.
--   **By year 3:** every household is metered, urban and rural feeders reach their published hours, every habitation road package is under way, and every city of 1 lakh or more has adopted its master plan with a published 100-year growth frame.
--   **By year 5:** every habitation road is built, utility tunnels serve the 500 busiest kilometres, and duct rent grows towards about **₹2,400 crore a year** for cities (estimate).
+-   **First:** the national rate card and the last-mile gap list are published by district, the upfront bond applies to all new work, every milestone payment follows a random lab test, every bridge flagged "poor" is inspected with results public, and the Model Dig-Once Act is offered to every state.
+-   **Next:** 100% of broad-gauge rail is electrified, every national highway bridge older than 25 years is inspected, and the map of every line under every main urban road is complete.
+-   **Then:** every household is metered, urban and rural feeders reach their published hours, every habitation road package is under way, and every city of 1 lakh or more has adopted its master plan with a published 100-year growth frame.
+-   **After that:** every habitation road is built, utility tunnels serve the 500 busiest kilometres, and duct rent grows towards about **₹2,400 crore a year** for cities (estimate).
 
 ## Guardrail ideas
 
@@ -103,7 +103,7 @@ Safety is the biggest prize of all. Better engineering can save a great many liv
 
 **Q:** How does India cover the whole country this fast?
 
-**A:** India finishes the last mile within 5 years and builds everything new to the higher standard from the first year. Rail electrification comes by the middle of year 2, household meters and feeder hours by year 3, and the last habitation road by year 5.
+**A:** By finishing the last mile first and building everything new to the higher standard from the start. Rail electrification comes first, then household meters and feeder hours, then the last habitation road.
 
 **Q:** Why plan 100 years ahead?
 

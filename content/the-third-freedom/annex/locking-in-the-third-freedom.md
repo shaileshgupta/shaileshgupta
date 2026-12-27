@@ -58,8 +58,8 @@
 
 -   Every bill has a severability clause and is voted schedule by schedule, so each item stands on its own, and Bill A moves at its own pace.
 
-3.  **Bridges while ratification runs.** Article 249 lets Parliament legislate on any State List subject for 1 year at a time if the Rajya Sabha resolves so by two-thirds of members present and voting. Article 252 lets two or more willing states ask Parliament to legislate for them. These carry land, police standards and stamp-duty reform in willing states from the first year.
-4.  **Ratification within six months.** Bill B goes to all 28 legislatures the day Parliament passes it. Each state cabinet is asked to advise its Governor to summon a 1-day sitting (Article 174) within 30 days. The target is 15 ratifications within six months, one more than needed, with NDA states first, as Assam did for GST. Every legislature votes by the end of year 2.
+3.  **Bridges while ratification runs.** Article 249 lets Parliament legislate on any State List subject for 1 year at a time if the Rajya Sabha resolves so by two-thirds of members present and voting. Article 252 lets two or more willing states ask Parliament to legislate for them. These carry land, police standards and stamp-duty reform in willing states at once.
+4.  **Ratification, quickly.** Bill B goes to all 28 legislatures the day Parliament passes it. Each state cabinet is asked to advise its Governor to summon a 1-day sitting (Article 174) within 30 days. The target is 15 ratifications, one more than needed, with NDA states first, as Assam did for GST. Every legislature votes.
 5.  **The coalition, item by item.** In the Lok Sabha, 362 needs about 70 votes beyond the NDA's 293. In the Rajya Sabha, 164 needs about 12 beyond about 152. The legal floor is lower when members abstain (two-thirds of those voting, and at least 272 and 123), but the plan aims for full Houses. GST and the EWS amendment passed with cross-party votes because states and voters gained; each schedule here is built the same way.
 
 ## Cost and return
@@ -69,16 +69,16 @@
 -   **Compensation backstop**, modelled on Section 18 of the 101st Amendment: any state whose revenue in the first year after the switch falls below its FY26 base is paid the gap monthly, counted after property tax and its GST share. The backstop runs for the first 12 months after switch day ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)), the year in which stamp duty and the other state taxes end, and has no extension clause. Any residual comes from the income and corporate tax pool and is published monthly.
 -   **Tracker:** a public site, built by NIC, shows every clause, every named vote and every state's ratification status.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:**
+**First:**
 
--   **First half:** all three bills are drafted and published by month 4 with a one-page plain-English note per clause, and stay open for 60 days of public comment. A Presidential reference goes to the Supreme Court under Article 143 on the five Medium-risk items (three kinds of tax only, farm income, pardon, quotas, police). Parliament does not wait for the opinion.
--   **Second half:** a Joint Parliamentary Committee reports clause by clause. A 15-day special session votes on Bills A and B and Act C, and on the Article 249 resolution. Act C is notified, and Bill B goes to the states by the end of the year.
+-   **Draft and consult:** all three bills are drafted and published with a one-page plain-English note per clause, and stay open for 60 days of public comment. A Presidential reference goes to the Supreme Court under Article 143 on the five Medium-risk items (three kinds of tax only, farm income, pardon, quotas, police). Parliament does not wait for the opinion.
+-   **Debate and vote:** a Joint Parliamentary Committee reports clause by clause. A 15-day special session votes on Bills A and B and Act C, and on the Article 249 resolution. Act C is notified, and Bill B goes to the states.
 
-**Year 2:** 15 or more ratifications by month 18, with assent and notification after the 14th. Every remaining legislature votes by the end of the year. Article 249 laws are replaced by Concurrent-List laws once Bill B is in force. The Union asks for any challenge to be heard by a Constitution Bench within 90 days.
+**Next:** 15 or more ratifications, with assent and notification after the 14th. Every remaining legislature then votes. Article 249 laws are replaced by Concurrent-List laws once Bill B is in force. The Union asks for any challenge to be heard by a Constitution Bench within 90 days.
 
-**Year 3:** the package is in force for the tax switch at the end of the year.
+**Then:** the package is in force for the tax switch.
 
 ## Guardrails
 

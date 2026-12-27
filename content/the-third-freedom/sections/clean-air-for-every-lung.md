@@ -12,7 +12,7 @@ Clean air is the largest health gain within our reach. Pollution was linked to a
 
 It is also money on the table. A Lancet study suggests that clean air would have been worth about **₹2.71 lakh crore** in 2019, about **1.36%** of GDP.
 
-The prize is years of life. The average Indian breathes about **41 µg/m³** of fine particles (PM2.5) a year, and reaching the WHO guideline of **5 µg/m³** would add about **3.5 years** to the average life. Our national standard of 40 is eight times the WHO level, so we have a long, clear road ahead. Europe has already marked the next stop on that road: its revised air law sets a limit of **10 µg/m³** for 2030, and that becomes our legal destination too.
+The prize is years of life. The average Indian breathes about **41 µg/m³** of fine particles (PM2.5) a year, and reaching the WHO guideline of **5 µg/m³** would add about **3.5 years** to the average life. Our national standard of 40 is eight times the WHO level, so we have a long, clear road ahead. Europe has already marked the next stop on that road: its revised air law sets a new limit of **10 µg/m³**, and that becomes our legal destination too.
 
 And growth and clean air rise together. In the United States, emissions of the common air pollutants fell **77%** from 1970 to 2019 while the economy grew **285%**.
 
@@ -26,15 +26,15 @@ And growth and clean air rise together. In the United States, emissions of the c
     
 4.  **Then turn smoke into income.** Farm straw becomes fuel through machines rented by the hour, buyers who collect from the field and a co-firing requirement in coal plants. Vehicles go electric ([Chapter 19](/the-third-freedom/energy-power-made-in-india)), old vehicles retire on a tailpipe test, and the ten most polluted cities run low-emission zones with a daily charge. Building sites carry dust sensors, homes cook with gas or electricity, and waste is collected instead of burned.
     
-5.  **Finally, fix the path and pay only for results.** Every city cuts its PM2.5 by at least 10% a year, weather-adjusted, on a path published in advance. India's standard of 40 is the first stop, Europe's 2030 limit of 10 is the legal destination, and the WHO guideline of 5 is the horizon beyond it. Clean-air money flows to the measured drop in PM2.5.
+5.  **Finally, fix the path and pay only for results.** Every city cuts its PM2.5 by at least 10% a year, weather-adjusted, on a path published in advance. India's standard of 40 is the first stop, Europe's new limit of 10 is the legal destination, and the WHO guideline of 5 is the horizon beyond it. Clean-air money flows to the measured drop in PM2.5.
     
 
 ## Today vs the new way
 
 | Outcome | Today | The new way |
 | --- | --- | --- |
-| Air the average Indian breathes | About 41 µg/m³ of PM2.5 | Down at least 10% a year, about 25 by year 5 (estimate) |
-| The legal bar for PM2.5 | India's standard of 40 µg/m³ a year | India's 40 first, then Europe's 2030 limit of 10 as the legal destination, then the WHO guideline of 5; every city's gap to 10 published each January |
+| Air the average Indian breathes | About 41 µg/m³ of PM2.5 | Down at least 10% a year |
+| The legal bar for PM2.5 | India's standard of 40 µg/m³ a year | India's 40 first, then Europe's new limit of 10 as the legal destination, then the WHO guideline of 5; every city's gap to 10 published each January |
 | Who watches the air | About 1,600 government stations, 565 of them live | A live sensor in every block and ward, plus any certified citizen or CSR sensor |
 | Citizen data | Mostly on separate private apps | On the open national dashboard; a high reading triggers an official check within 7 days |
 | Farm fires in Punjab | 5,114 in 2025, already down 93% from 2021 | Straw sold as fuel; fires near zero |
@@ -54,15 +54,15 @@ And growth and clean air rise together. In the United States, emissions of the c
 
 ## What success looks like
 
--   **Year 1:** every city's PM2.5 path is published with its gap to Europe's 2030 limit, the hourly-fee amendments are tabled, and the national dashboard accepts data from any certified sensor.
--   **By year 2:** a live sensor reports from every block and ward, every red-category plant is online, every coal plant has a published scrubber date, and straw buyers cover every paddy district of Punjab and Haryana.
--   **By year 3:** emissions trading runs in the 10 largest industrial clusters, and winter PM2.5 in the National Capital Region is at least 15% lower than in 2025, weather-adjusted.
--   **By year 7:** every coal unit has scrubbers or has retired.
--   **The long path:** at 10% a year, the national average reaches about **25 µg/m³** by year 5, **15** by year 10, Europe's 2030 limit of **10** by about year 14 and close to the WHO guideline of **5** by year 20 (estimate), about the pace Beijing achieved.
+-   **First:** every city's PM2.5 path is published with its gap to Europe's new limit, the hourly-fee amendments are tabled, and the national dashboard accepts data from any certified sensor.
+-   **Next:** a live sensor reports from every block and ward, every red-category plant is online, every coal plant has a published scrubber date, and straw buyers cover every paddy district of Punjab and Haryana.
+-   **Then:** emissions trading runs in the 10 largest industrial clusters, and winter PM2.5 in the National Capital Region is at least 15% lower than in 2025, weather-adjusted.
+-   **After that:** every coal unit has scrubbers or has retired.
+-   **In time:** at 10% a year, about the pace Beijing achieved, the national average falls below India's own standard, then to Europe's new limit of **10 µg/m³**, and on towards the WHO guideline of **5** (estimate).
 
 ## Guardrail ideas
 
--   **The air improves every year, on a path fixed in advance.** Every city's annual PM2.5 falls at least 10% a year, weather-adjusted, with the path published in year 1 and the result published every January, next to each city's remaining gap to Europe's 2030 limit of 10 µg/m³. A city that misses its step for two years running moves its clean-air plan to an independent operator paid on results.
+-   **The air improves every year, on a path fixed in advance.** Every city's annual PM2.5 falls at least 10% a year, weather-adjusted, with the path published and the result published every January, next to each city's remaining gap to Europe's new limit of 10 µg/m³. A city that misses its step for two years running moves its clean-air plan to an independent operator paid on results.
 -   **Every reading is public, live and checkable.** Every government and certified sensor reports to the open dashboard at least every 15 minutes, with raw data and calibration logs downloadable free.
 -   **Citizen data leads to action within days.** When three or more certified sensors near one source read above 90 µg/m³ of PM2.5 (1.5 times the 24-hour standard) for 3 days running, while upwind sensors read lower, a randomly assigned accredited lab runs a reference check within 7 days. A confirmed breach brings the hourly fee, the polluter pays for the check, and 10% of the fee returns to the sensor's owner to keep the network running.
 -   **Every reading can be trusted.** Every certified sensor signs its readings and logs its location, and tampering means loss of certification for the group and its directors for life. A group with three unconfirmed alerts in a year pays for its next reference check.

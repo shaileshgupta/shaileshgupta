@@ -1,7 +1,7 @@
 ## The plan
 
 1.  **AI Law Review Office (day 1).** A Cabinet resolution creates one office shared by the Legislative Department, the Law Commission and NITI Aayog. It is led by a named Chief Law Reviewer, a mission head of cabinet-minister rank who reports to the Prime Minister ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)).
-2.  **Review everything in 6 months.** AI reads every central Act, rule, regulation, circular, master direction, guideline, SOP, FAQ and compliance item. It tags each provision in one of four buckets: **repeal**, **merge** (into one code per sector), **jail-to-fine**, or **keep**. Each tag cites the exact section and gives a one-line reason. Two independent lawyers check every flag. Every tag is published on a public tracker within 24 hours, and every item gets at least 60 days of public comment.
+2.  **Review everything.** AI reads every central Act, rule, regulation, circular, master direction, guideline, SOP, FAQ and compliance item. It tags each provision in one of four buckets: **repeal**, **merge** (into one code per sector), **jail-to-fine**, or **keep**. Each tag cites the exact section and gives a one-line reason. Two independent lawyers check every flag. Every tag is published on a public tracker within 24 hours, and every item gets at least 60 days of public comment.
 3.  **A closed protected list.** These are never in scope:
     
     -   the Constitution;
@@ -10,20 +10,20 @@
     -   laws that protect fundamental rights and personal safety, such as the RTI Act, POCSO and the atrocity offences, which are kept and extended to protect every citizen equally under the Equal Opportunity Act ([Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance));
     -   national security laws;
     -   the tax laws that remain: the Flat Income Tax Act, property tax, GST with its fixed per-unit levies, and the Customs Act that carries the single 5% import duty (Chapters 1 and 7). The Income-tax Act, 2025 and the stamp duty and registration-fee laws are repealed under [Chapter 1](/the-third-freedom/tax-keep-what-you-earn) and count toward the cut. The list is a named schedule capped at 5% of the total stock. Adding anything to it needs a joint committee report and a vote of both Houses.
-4.  **One Great Repeal Act by month 18.** One omnibus Bill carries the whole list in four schedules:
+4.  **One Great Repeal Act.** One omnibus Bill carries the whole list in four schedules:
     
     -   Schedule A: Acts and rules repealed outright.
     -   Schedule B: Acts merged into about 40 sector codes.
     -   Schedule C: jail clauses turned into civil fines, with a warning first for a first lapse, as in Jan Vishwas.
     -   Schedule D: regulator regulations and circulars withdrawn. Each regulator (RBI, SEBI and others) withdraws its listed items within 30 days, or the Act repeals them itself on the 31st day after it commences.
     -   **Target: 90% of non-protected Acts, compliance items and jail clauses removed**, counted three ways from the published baseline and certified by the CAG.
-5.  **A sunset at the end of year 3 for the rest.** Every non-protected law that is not repealed is listed in a published sunset schedule. Each one lapses at the end of year 3 unless Parliament re-enacts it, after review, in one Laws Continuance Act.
-6.  **A 10-year sunset on every law.** From year 4, every central Act, rule and regulation, old and new, lapses 10 years after it was last enacted or renewed unless Parliament (for rules, the issuing authority with Parliament's approval) renews it. The Constitution is outside the rule.
-    -   **Staggered dates:** laws re-enacted in the Laws Continuance Act get sunset dates spread across years 4 to 13, about a tenth each year, so review is a steady annual habit.
+5.  **A sunset for the rest.** Every non-protected law that is not repealed is listed in a published sunset schedule. Each one lapses on its published date unless Parliament re-enacts it, after review, in one Laws Continuance Act.
+6.  **A 10-year sunset on every law.** Every central Act, rule and regulation, old and new, lapses 10 years after it was last enacted or renewed unless Parliament (for rules, the issuing authority with Parliament's approval) renews it. The Constitution is outside the rule.
+    -   **Staggered dates:** laws re-enacted in the Laws Continuance Act get sunset dates spread evenly, about a tenth each year, so review is a steady annual habit.
     -   **Review before renewal:** a joint parliamentary committee reviews each law 12 months before its date, publishes what it costs, what it achieved and public comments, and recommends renew, amend or let lapse.
     -   **Protected laws:** the criminal codes, rights and safety laws and national security laws on the protected list also carry the 10-year date, but Parliament holds a renewal vote; if the vote is late, the law runs on for at most 1 year.
     -   **States** adopt the same rule in their own Great Repeal Acts.
-7.  **One-in-one-out for the future.** Every new law or rule must remove an equal or larger compliance load. The rule starts in year 4. The new duties this book itself creates before then, such as pollution sensors, open books for not-for-profits and the feed-design rule, are counted against the Great Repeal Act's cut, which removes far more than they add.
+7.  **One-in-one-out for the future.** Every new law or rule must remove an equal or larger compliance load. The rule starts once the Laws Continuance Act is passed. The new duties this book itself creates before then, such as pollution sensors, open books for not-for-profits and the feed-design rule, are counted against the Great Repeal Act's cut, which removes far more than they add.
 8.  **Every law looks forward.** A new constitutional clause (Article 20(4), [Chapter 34](/the-third-freedom/locking-in-the-third-freedom)) provides that no civil, tax or regulatory law, rule or notification imposes a duty, tax or liability for any period before the day it is made. Clarificatory amendments that add a burden count as new law. One narrow exception covers blatant abuse:
     -   **What counts:** an arrangement whose main purpose is to defeat the stated purpose of a law, in the sense of today's General Anti-Avoidance Rule, whose test the Great Repeal Act keeps as a standalone rule when the Income-tax Act, 2025 is replaced ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)).
     -   **Who decides:** an Anti-Abuse Tribunal of three retired High Court or Supreme Court judges, picked by lot from a standing panel, never the tax department or a ministry.
@@ -48,13 +48,13 @@
 -   **Savings (estimate):** 1 crore formal businesses × ₹50,000 a year saved on filings and consultants = **₹50,000 crore a year**. That is about 290 times the ₹170 crore cost (₹50,000 ÷ ₹170 ≈ 294).
 -   **Wider gains:** fewer jail clauses means fewer petty cases in magistrate courts ([Chapter 6](/the-third-freedom/justice-on-time)). Compliance staff move to productive work, and legal-tech firms build on the open legal dataset.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the Office is set up by Cabinet resolution, the Chief Law Reviewer is named, and the public tracker opens. AI tags every central instrument and two lawyers check every flag, with every tag public within 24 hours and open for comment for at least 60 days. The full list and baseline count are published at month 6. Ministries then withdraw every listed circular and executive rule by order, and the Great Repeal Bill is introduced by month 9. A joint committee of both Houses debates it by schedule, not line by line.
+**First:** the Office is set up by Cabinet resolution, the Chief Law Reviewer is named, and the public tracker opens. AI tags every central instrument and two lawyers check every flag, with every tag public within 24 hours and open for comment for at least 60 days. The full list and baseline count are published. Ministries then withdraw every listed circular and executive rule by order, and the Great Repeal Bill is introduced. A joint committee of both Houses debates it by schedule, not line by line.
 
-**Year 2:** the Great Repeal Act is passed by month 18. If the Rajya Sabha rejects it, the President calls a joint sitting under Article 108. The joint committee then starts reviewing every law on the sunset schedule.
+**Next:** the Great Repeal Act is passed. If the Rajya Sabha rejects it, the President calls a joint sitting under Article 108. The joint committee then starts reviewing every law on the sunset schedule.
 
-**Year 3:** the Laws Continuance Act is passed, and the sunset takes effect on everything not re-enacted. At least 10 states have passed their own Great Repeal Act, and the CAG publishes the verified before-and-after count.
+**Then:** the Laws Continuance Act is passed, and the sunset takes effect on everything not re-enacted. At least 10 states have passed their own Great Repeal Act, and the CAG publishes the verified before-and-after count.
 
 ## Guardrails
 
@@ -67,7 +67,7 @@
 -   **Forward-only, audited:** the Law Ministry certifies on every Bill and rule that it has no backward effect; any backward clause is void unless it sits within the anti-abuse exception, and the CAG reports every year on each use of the exception.
 -   **Sunset calendar:** every law's sunset date is published on the compliance register; the list for each year is published 2 years ahead, and a law cannot lapse without its 12-month review having been published.
 -   **Regulatory-gap hotline** (portal and phone, 24×7). Every report is verified within 72 hours, and every report and outcome is published.
--   **The count is audited.** The baseline is published at month 6, the CAG certifies the result at the end of year 3, and every item kept carries a published reason.
+-   **The count is audited.** The baseline is published, the CAG certifies the result, and every item kept carries a published reason.
 
 ## What this depends on
 

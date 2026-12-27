@@ -50,10 +50,10 @@ And we can do it with care. The new money is **₹15,000 crore** of privatisatio
 
 ## What success looks like
 
--   **Year 1:** Cabinet approves the fund and its charter, SIDBI opens the call for managers, and the first commitments are signed.
--   **By year 2:** all ₹25,000 crore is allocated to ranked managers, at least 80 venture funds are backed, 20 of them first-time Indian managers, and crowdfunding portals and the light listing route are open.
--   **By year 3:** the full domestic fund is signed, a quarterly CAG audit has been tabled in Parliament from the start, and India's yearly venture total is published beside America's.
--   **Over 10 years:** returns are judged against a target of the 10-year bond yield plus 3 points.
+-   **First:** Cabinet approves the fund and its charter, SIDBI opens the call for managers, and the first commitments are signed.
+-   **Next:** all ₹25,000 crore is allocated to ranked managers, at least 80 venture funds are backed, 20 of them first-time Indian managers, and crowdfunding portals and the light listing route are open.
+-   **Then:** the full domestic fund is signed, a quarterly CAG audit has been tabled in Parliament from the start, and India's yearly venture total is published beside America's.
+-   **After that:** returns are judged against a target of the 10-year bond yield plus 3 points.
 
 ## Guardrail ideas
 

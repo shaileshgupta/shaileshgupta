@@ -33,7 +33,7 @@ const BLURB = {
     "No licence raj: register and start the same day",
     "Courts with hard deadlines, and a clean, well-paid police",
     "A lean, contract-based state that pays only for results",
-    "Every reform started within the first year, with a finish date of its own",
+    "Every reform started within the first year, in a clear order of steps",
   ],
   quote:
     "It is not a question of whether it can be done. It is a question of political will.",

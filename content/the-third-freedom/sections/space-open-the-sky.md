@@ -20,7 +20,7 @@ And the cost of reaching space has fallen sharply. Reusable rockets have changed
     
 2.  **Next, let ISRO explore and let industry build.** Proven rockets and standard satellites move fully to Indian industry. ISRO's scientists turn to human flight, the Indian space station, the Moon and new engines.
     
-3.  **Then, make the state a steady customer.** Each year the government publishes what it will buy for 5 years: launches, pictures, weather data and secure links. It pays a fixed price for delivery. By year 3, 30% of the space budget goes to services bought from Indian companies.
+3.  **Then, make the state a steady customer.** Each year the government publishes what it will buy for 5 years: launches, pictures, weather data and secure links. It pays a fixed price for delivery. 30% of the space budget goes to services bought from Indian companies.
     
 4.  **Open the launch pads.** The new spaceport at Kulasekarapattinam and the third pad at Sriharikota take bookings from any certified firm, at a published fee, first come first served.
     
@@ -33,8 +33,8 @@ And the cost of reaching space has fallen sharply. Reusable rockets have changed
 | --- | --- | --- |
 | Who builds and launches | Mostly ISRO | Indian industry for proven rockets and satellites; ISRO for exploration |
 | Rules | Policy of 2023, with no full space law | One Act, one regulator, a decision in 90 days |
-| Launches from India | A handful a year | 30 a year by year 7 |
-| Government as a buyer | Project by project | A published 5-year plan at fixed prices, 30% of the budget by year 3 |
+| Launches from India | A handful a year | 30 a year |
+| Government as a buyer | Project by project | A published 5-year plan at fixed prices, 30% of the budget |
 | Public satellite data | Partly open, some paid or delayed | Free on the same day |
 | Cost to the public | About ₹13,400 crore a year for the Department of Space | The same budget, spent differently |
 
@@ -48,10 +48,10 @@ And the cost of reaching space has fallen sharply. Reusable rockets have changed
 
 ## What success looks like
 
--   **Year 1:** the Space Activities Act is introduced, the first 5-year purchase plan is published, and all non-sensitive public data is free.
--   **By year 3:** the Act is in force, an Indian private rocket has reached orbit, 30% of the space budget buys services from Indian companies, and Kulasekarapattinam is open to all.
--   **By year 7:** 30 launches a year leave from India, most of them private.
--   **By the national dates already set:** an Indian space station by 2035 and an Indian on the Moon by 2040.
+-   **First:** the Space Activities Act is introduced, the first 5-year purchase plan is published, and all non-sensitive public data is free.
+-   **Next:** the Act is in force, an Indian private rocket has reached orbit, 30% of the space budget buys services from Indian companies, and Kulasekarapattinam is open to all.
+-   **Then:** 30 launches a year leave from India, most of them private.
+-   **After that:** an Indian space station, and an Indian on the Moon.
 
 ## Guardrail ideas
 

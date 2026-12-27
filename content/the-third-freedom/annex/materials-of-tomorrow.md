@@ -2,7 +2,7 @@
 
 1.  **Five chains, five mission leads.** Each lead publishes a map from ore to part, showing every step India lacks. Leads work from the materials sector city ([Chapter 18](/the-third-freedom/machines-made-in-india)).
 2.  **Rare earths and magnets.** Beach-sand minerals are opened to certified private processors under atomic safety rules. Magnet plants under the approved ₹7,280 crore programme are honoured as signed. After that, support comes only through purchases.
-3.  **5-year purchase contracts.** Public buyers and their contractors buy from certified Indian makers at up to 15% above the import price in the first year. The margin falls by about 2 points a year and ends after year 7.
+3.  **5-year purchase contracts.** Public buyers and their contractors buy from certified Indian makers at up to 15% above the import price in the first year. The margin falls by about 2 points a year until it ends.
 4.  **Test once.** The National Physical Laboratory, DRDO, CSIR and accredited private labs run one shared qualification programme. Data packs follow the formats used by European and American aviation authorities, so that approval in India helps exports.
 5.  **Automated labs.** Five labs, at least two run by universities, take bookings at a published hourly rate. All results from publicly paid work go into an open database after 12 months.
 6.  **A strategic reserve.** At least 6 months of defence and energy needs for magnets and other critical materials, rotated so that stock stays fresh.
@@ -22,17 +22,17 @@
 -   **Magnets needed (estimate):** 2.2 crore two-wheelers a year × about 0.4 kg each ≈ 8,800 tonnes once all are electric ([Chapter 19](/the-third-freedom/energy-power-made-in-india)). The approved programme covers 6,000 tonnes, so at least 2,800 tonnes more is needed.
 -   **Return:** protection for industries many times larger than the materials themselves. A missing magnet worth a few hundred rupees can stop a scooter worth a lakh.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the chains are mapped, purchase plans are out, the test programme opens, and beach-sand rules are changed.
+**First:** the chains are mapped, purchase plans are out, the test programme opens, and beach-sand rules are changed.
 
-**Year 2:** first purchase contracts and overseas supply deals are signed, and two automated labs open.
+**Next:** first purchase contracts and overseas supply deals are signed, and two automated labs open.
 
-**Year 3:** the first magnet plants deliver, the reserve is filled, and producer take-back covers motors and batteries.
+**Then:** the first magnet plants deliver, the reserve is filled, and producer take-back covers motors and batteries.
 
-**By year 5:** magnet capacity reaches about 9,000 tonnes a year, and certified Indian carbon fibre and high-temperature alloys fly in Indian aircraft and rockets.
+**After that:** magnet capacity reaches about 9,000 tonnes a year, and certified Indian carbon fibre and high-temperature alloys fly in Indian aircraft and rockets.
 
-**By year 10:** no country supplies more than half of any critical material.
+**In time:** no country supplies more than half of any critical material.
 
 ## Guardrails
 

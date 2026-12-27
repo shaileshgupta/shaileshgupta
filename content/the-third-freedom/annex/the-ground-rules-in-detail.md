@@ -20,7 +20,7 @@ Every chapter in this book that buys, builds or rolls out anything follows the r
     -   a state labour and material index: ±5%;
     -   monthly indexation for steel, cement, bitumen and diesel.
 
-The draft card is published within 6 months, starting from the schedules of rates already used by the Central Public Works Department (CPWD), the Ministry of Road Transport and Highways (MoRTH) and the Jal Jeevan Mission.
+The draft card starts from the schedules of rates already used by the Central Public Works Department (CPWD), the Ministry of Road Transport and Highways (MoRTH) and the Jal Jeevan Mission.
 
 4.  **Targets, bond, build, inspect, pay.** The government publishes its targets (every road, pipeline, connection and drain still needed, by district) cut into work packages at the rate-card price.
     
@@ -50,18 +50,18 @@ The draft card is published within 6 months, starting from the schedules of rate
 
 ### Legal route
 
--   The central rules sit in the General Financial Rules, 2017, which the Ministry of Finance can amend by order. That amendment is issued in year 1.
+-   The central rules sit in the General Financial Rules, 2017, which the Ministry of Finance can amend by order. That amendment is issued.
 -   Central public sector companies follow through guidelines from the Department of Public Enterprises.
--   States adopt the same rules through a model procurement rule tied to central grants. States that have their own procurement Acts amend them by year 2.
+-   States adopt the same rules through a model procurement rule tied to central grants. States that have their own procurement Acts amend them.
 -   The Supreme Court has held that auction is not the only lawful way to allocate public resources (Natural Resources Allocation reference, 2012). A fixed, published price open to every certified firm meets the Article 14 test of fairness and non-arbitrariness.
 
-### Timeline
+### Order of work
 
-**Year 1, work begins:** amend the General Financial Rules to make cost-plus pricing, the speed bonus and the abuse penalties the default; publish the draft national rate card; certify the first panel of three cost consultancies; open the public claims portal and the live price and quality dashboard.
+**First:** amend the General Financial Rules to make cost-plus pricing, the speed bonus and the abuse penalties the default; publish the draft national rate card; certify the first panel of three cost consultancies; open the public claims portal and the live price and quality dashboard.
 
-**By year 2:** every central purchase and work package runs on published prices, and the full rate card is in force after the first 6-monthly review.
+**Next:** every central purchase and work package runs on published prices, and the full rate card is in force after the first 6-monthly review.
 
-**By year 3:** all states have adopted the model rule.
+**Then:** all states have adopted the model rule.
 
 ### Guardrails
 
@@ -133,17 +133,17 @@ Indian businesses today face 69,233 separate compliance requirements, and 26,134
 
 ### Legal route
 
--   **Central rules and orders.** Licences created by central rules, notifications or executive orders end by government order in year 1.
--   **Central Acts.** Licences written into central Acts end through the Great Repeal Act ([Chapter 8](/the-third-freedom/the-great-repeal)), introduced in year 1 and passed by the middle of year 2. Where Parliament is not sitting, an ordinance under Article 123 can bridge the gap. Pollution consent is already easier: the Water (Prevention and Control of Pollution) Amendment Act, 2024 lets the Centre exempt categories of industry from consent by notification; the Air Act gets the same power through the Great Repeal Act.
+-   **Central rules and orders.** Licences created by central rules, notifications or executive orders end by government order.
+-   **Central Acts.** Licences written into central Acts end through the Great Repeal Act ([Chapter 8](/the-third-freedom/the-great-repeal)), which carries the whole list. Where Parliament is not sitting, an ordinance under Article 123 can bridge the gap. Pollution consent is already easier: the Water (Prevention and Control of Pollution) Amendment Act, 2024 lets the Centre exempt categories of industry from consent by notification; the Air Act gets the same power through the Great Repeal Act.
 -   **States.** Trade licences, shop registration and most municipal permits are state subjects. States adopt the same rule through a model act tied to central grants.
 
-### Timeline
+### Order of work
 
-**Year 1, work begins:** every ministry and state publishes every licence, permit and NOC it issues; the critical list and the insurance table are published; licences under central rules and orders end; the Great Repeal Bill is introduced; the Business ID registers new activities the same day.
+**First:** every ministry and state publishes every licence, permit and NOC it issues; the critical list and the insurance table are published; licences under central rules and orders end; the Great Repeal Bill is introduced; the Business ID registers new activities the same day.
 
-**By year 2:** the Great Repeal Act is passed.
+**Next:** the Great Repeal Act is passed.
 
-**By year 3:** every state has adopted the model act; the random-audit system covers every sector; the insurance pool is live.
+**Then:** every state has adopted the model act; the random-audit system covers every sector; the insurance pool is live.
 
 ### Guardrails
 
@@ -162,7 +162,7 @@ Indian businesses today face 69,233 separate compliance requirements, and 26,134
 ### Concerns, and how the rule answers them
 
 -   **Concern:** Fire deaths in crowded venues come from exactly this kind of self-certification. **Answer:** tall buildings and venues for more than 100 people are certified by a randomly assigned, licensed and insured fire and structural engineer, with 20% audited every year.
--   **Concern:** A central order cannot cancel licences that Acts of Parliament or state laws require. **Answer:** the order covers only licences under central rules and orders; Acts change through the Great Repeal Act by the middle of year 2, and states through a model act tied to grants.
+-   **Concern:** A central order cannot cancel licences that Acts of Parliament or state laws require. **Answer:** the order covers only licences under central rules and orders; Acts change through the Great Repeal Act, and states through a model act tied to grants.
 -   **Concern:** Small businesses may not find insurance at a fair price. **Answer:** a published table sets the cover, and a public-sector pool offers it at a published rate when no private insurer quotes within 7 days.
 
 ### What this depends on
@@ -208,18 +208,18 @@ No foreign power, and no company a foreign state controls, may own, run or reach
     
 8.  **Existing holders are bought out fairly.**
     
-    -   Foreign shareholders in Tier 1 entities sell to Indian buyers at an independent fair valuation by the end of year 2. For example, the company that runs UPI counts foreign banks and a foreign-owned payment app among its shareholders.
-    -   In Tier 2, the board, chief executive and security officer rules apply by the end of year 2, and foreign voting rights are capped at 26% from the same date.
-    -   Holdings linked to a foreign state are sold at independent fair value by the end of year 2. Holdings by non-state foreign investors above 26% are sold down by the end of year 3.
+    -   Foreign shareholders in Tier 1 entities sell to Indian buyers at an independent fair valuation. For example, the company that runs UPI counts foreign banks and a foreign-owned payment app among its shareholders.
+    -   In Tier 2, the board, chief executive and security officer rules apply, and foreign voting rights are capped at 26%.
+    -   Holdings linked to a foreign state are sold at independent fair value. Holdings by non-state foreign investors above 26% are sold down.
     -   The buyer-of-last-resort window in [Chapter 16](/the-third-freedom/backing-indias-builders), run by NIIF, buys at the independent valuation, so no holder is forced to sell into an empty market.
 
-### Timeline
+### Order of work
 
-**Year 1, work begins:** publish the Tier 1 and Tier 2 lists, the open security spec and the ownership rules; all new government workloads go only to Indian-controlled data centres; every Tier 1 and Tier 2 entity files its full ownership chain.
+**First:** publish the Tier 1 and Tier 2 lists, the open security spec and the ownership rules; all new government workloads go only to Indian-controlled data centres; every Tier 1 and Tier 2 entity files its full ownership chain.
 
-**By year 2:** existing government data is moved to Indian-controlled data centres; Tier 1 foreign shareholders and all foreign-state-linked holdings are bought out; every Tier 2 entity meets the board, management and voting rules; every device in these sectors is certified; India files its reserved-sector lists in its trade agreements.
+**Next:** existing government data is moved to Indian-controlled data centres; Tier 1 foreign shareholders and all foreign-state-linked holdings are bought out; every Tier 2 entity meets the board, management and voting rules; every device in these sectors is certified; India files its reserved-sector lists in its trade agreements.
 
-**By year 3:** non-state foreign holdings above 26% in Tier 2 are sold down by the end of year 3.
+**Then:** non-state foreign holdings above 26% in Tier 2 are sold down.
 
 ### Guardrails
 
@@ -241,7 +241,7 @@ No foreign power, and no company a foreign state controls, may own, run or reach
 -   **Concern:** It breaks trade commitments and invites retaliation. **Answer:** WTO rules let every member protect its essential security interests, India lists these sectors as reserved in every agreement, and the United States already caps foreign ownership of its radio licences in the same way.
 -   **Concern:** It shuts out allies whose technology India needs. **Answer:** allies supply and license freely, and their engineers can work on these systems; only ownership, control, data and keys stay Indian.
 -   **Concern:** The neutral legal test could exclude almost every foreign vendor. **Answer:** because data, keys and updates stay under Indian control, most products pass the technical test by design, and the legal test fails only vendors whose home law compels intelligence cooperation with no independent court check.
--   **Concern:** Forcing existing investors out is expropriation and invites treaty claims. **Answer:** every exit is at an independent fair valuation, with the [Chapter 16](/the-third-freedom/backing-indias-builders) NIIF window as buyer of last resort, and non-state investors get until the end of year 3 to sell down.
+-   **Concern:** Forcing existing investors out is expropriation and invites treaty claims. **Answer:** every exit is at an independent fair valuation, with the [Chapter 16](/the-third-freedom/backing-indias-builders) NIIF window as buyer of last resort, and non-state investors get time to sell down.
 
 ### What this depends on
 
@@ -339,7 +339,7 @@ India's best companies deliver very large projects at speed and with control. Re
     -   **Ch21 (clean air):** the EU Ambient Air Quality Directive 2030 limits.
     -   **Ch22 (mobility):** the EU road-safety path, halving road deaths in a decade on the way to Vision Zero.
     -   **Ch24 (safe food):** EU pesticide approvals, EFSA maximum residue limits and REACH for chemicals.
-4.  **Phase in on a published date.** Work on each benchmark starts within the first year, and it is adopted by year 3 wherever the change is in India's own hands. Where it takes longer, such as building plants, labs or networks, the chapter publishes a dated path to close the gap.
+4.  **Phase in step by step.** Work on each benchmark starts within the first year, and it is adopted wherever the change is in India's own hands. Where it takes longer, such as building plants, labs or networks, the chapter publishes a dated path to close the gap.
 5.  **Publish the gap every year.** Every year, each ministry publishes, for each benchmark, where India stands, where the European or American level stands, and the date the remaining gap closes. The report sits on the [Chapter 14](/the-third-freedom/leaders-who-run-their-areas-like-ceos) scorecard.
 
 ### Guardrails

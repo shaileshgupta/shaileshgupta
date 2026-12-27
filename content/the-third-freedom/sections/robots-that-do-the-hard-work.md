@@ -31,9 +31,9 @@ And the technology has become cheaper. Better cameras, batteries and AI mean a r
 
 | Outcome | Today | The new way |
 | --- | --- | --- |
-| Sewer cleaning | Banned by hand since 2013, yet 377 deaths from 2019 to 2023 | Machines only, in every city, by year 3 |
-| Factory robots at work | About 52,570 | About 2 lakh by year 5 (estimate) |
-| New factory robots a year | 9,120 in 2024 | About 50,000 by year 5 (estimate) |
+| Sewer cleaning | Banned by hand since 2013, yet 377 deaths from 2019 to 2023 | Machines only, in every city |
+| Factory robots at work | About 52,570 | About 2 lakh (estimate) |
+| New factory robots a year | 9,120 in 2024 | About 50,000 (estimate) |
 | How a small firm gets one | Buys it, with a large loan | Rents it by the hour |
 | Key parts | Mostly imported | First Indian maker of each part gets a guaranteed order |
 | Cost to the public | Scattered schemes | About ₹1,000 crore a year (estimate), from existing city and mission budgets |
@@ -48,9 +48,9 @@ And the technology has become cheaper. Better cameras, batteries and AI mean a r
 
 ## What success looks like
 
--   **Year 1:** every city above 10 lakh people has contracts for machine cleaning, former manual cleaners are enrolled for training, and the first three test zones open.
--   **By year 3:** no person enters a sewer or septic tank to clean it anywhere in India, and robot rental runs in 100 industrial areas.
--   **By year 5:** about 2 lakh robots work in Indian factories, and at least half the value of a new Indian robot is made here.
+-   **First:** every city above 10 lakh people has contracts for machine cleaning, former manual cleaners are enrolled for training, and the first three test zones open.
+-   **Next:** no person enters a sewer or septic tank to clean it anywhere in India, and robot rental runs in 100 industrial areas.
+-   **Then:** about 2 lakh robots work in Indian factories, and at least half the value of a new Indian robot is made here.
 
 ## Guardrail ideas
 

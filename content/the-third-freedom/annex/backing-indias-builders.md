@@ -39,15 +39,15 @@
 -   **Domestic return target:** a net annual return of the 10-year government bond yield plus 3 points, measured over 10 years. Returns flow back to the Consolidated Fund.
 -   **Crowdfunding and light listing:** no public money. SEBI writes the rules, and registered portals and exchanges run them.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** Cabinet approves the fund and notifies the governance charter: independent investment committees, 5% single-company cap, 30% cap on any one venture fund, quarterly CAG audit. SIDBI opens the first call for venture fund managers on Fund of Funds 2.0 terms and adds the ₹15,000 crore. The public holdings dashboard format is published, and SEBI publishes draft rules for the crowdfunding safe harbour and the light listing route.
+**First:** Cabinet approves the fund and notifies the governance charter: independent investment committees, 5% single-company cap, 30% cap on any one venture fund, quarterly CAG audit. SIDBI opens the first call for venture fund managers on Fund of Funds 2.0 terms and adds the ₹15,000 crore. The public holdings dashboard format is published, and SEBI publishes draft rules for the crowdfunding safe harbour and the light listing route.
 
-**Year 2:** two open manager calls are completed, and all ₹25,000 crore is allocated to ranked managers. At least ₹12,500 crore is signed with at least 80 venture funds that have reached first close, at least 20 of them first-time Indian managers. The crowdfunding portals and the light listing route are live, and the first yearly comparison with US venture investment is published.
+**Next:** two open manager calls are completed, and all ₹25,000 crore is allocated to ranked managers. At least ₹12,500 crore is signed with at least 80 venture funds that have reached first close, at least 20 of them first-time Indian managers. The crowdfunding portals and the light listing route are live, and the first yearly comparison with US venture investment is published.
 
-**Year 3:** the rest of the domestic fund is signed.
+**Then:** the rest of the domestic fund is signed.
 
-**Over 10 years:** returns are judged against the hurdle.
+**After that:** returns are judged against the hurdle.
 
 ## Guardrails
 

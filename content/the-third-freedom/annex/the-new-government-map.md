@@ -5,8 +5,8 @@ The Union government today has more than 50 ministries and, as of 1 March 2021, 
 -   **Who stays permanent.** The armed forces, defence and the intelligence agencies keep permanent service. Judges, the CAG, Election Commissioners and UPSC members keep the fixed terms the Constitution already gives them, so their independence holds.
 -   **Everyone else is on contract.** Every other post, police included, is a 5-year renewable contract.
 -   **Market pay.** Contract pay is the private-sector market rate for the same skill, set every year by the Pay Benchmark Board ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)). Police, fire and disaster-response posts get a 15% risk premium. Every office is on fixed plus variable pay: a bonus of 20% to 40% of pay tied to its targets, citizens' ratings and its area's results ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)). Everybody's current pay is protected. Because pay matches the market, honest work pays well, and a proven bribe means dismissal, forfeiture of 5 years' pay, a lifetime ban from every government post and prosecution.
--   **New hires.** From year 1, every new hire outside defence and intelligence joins on a 5-year renewable contract at market pay, renewed only on scorecard results.
--   **Existing permanent staff.** Within 2 years they are offered conversion to contract with a sign-on payment of 6 months' pay. Those who decline keep their Article 311 protection until the [Chapter 34](/the-third-freedom/locking-in-the-third-freedom) amendment ends it for future service, and are judged on the same scorecards meanwhile.
+-   **New hires.** Every new hire outside defence and intelligence joins on a 5-year renewable contract at market pay, renewed only on scorecard results.
+-   **Existing permanent staff.** They are offered conversion to contract with a sign-on payment of 6 months' pay. Those who decline keep their Article 311 protection until the [Chapter 34](/the-third-freedom/locking-in-the-third-freedom) amendment ends it for future service, and are judged on the same scorecards meanwhile.
 -   **Pension.** Every contract employee is on a defined-contribution account under the National Pension System (NPS).
 
 ## Cost (estimate)
@@ -19,7 +19,7 @@ The Union government today has more than 50 ministries and, as of 1 March 2021, 
 | Police, in all | ₹38,100 crore + ₹31,900 crore | about ₹70,000 crore | paid by closing or selling state boards and corporations ([Chapter 32](/the-third-freedom/a-police-force-india-can-trust)) |
 | Central police vacancies |  | about ₹5,600 crore | within the Home Ministry's sanctioned strength |
 
--   Each department's wage bill is capped at today's level in real terms, so higher pay is paid for by fewer posts as units are divested. [Chapter 1](/the-third-freedom/tax-keep-what-you-earn) counts only what is left after the raises. Post counts and the wage bill then fall every year: every task is automated first, contracted out second, and kept in-house where the state does it best (suggested target: at least 10% fewer civil posts by the end of year 3). A post vacant for 12 months is abolished ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)).
+-   Each department's wage bill is capped at today's level in real terms, so higher pay is paid for by fewer posts as units are divested. [Chapter 1](/the-third-freedom/tax-keep-what-you-earn) counts only what is left after the raises. Post counts and the wage bill then fall every year: every task is automated first, contracted out second, and kept in-house where the state does it best (suggested target: at least 10% fewer civil posts). A post vacant for 12 months is abolished ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)).
 
 ## Ministries kept (15)
 
@@ -43,7 +43,7 @@ The Union government today has more than 50 ministries and, as of 1 March 2021, 
 
 RBI, SEBI, one insurance and pension regulator (IRDAI and PFRDA merged), the Competition Commission (the main "observe and punish" arm), TRAI, the power regulator, the atomic regulator, the Election Commission, the CAG, UPSC (merit tests), the National Statistics Authority ([Chapter 14](/the-third-freedom/leaders-who-run-their-areas-like-ceos)), the Equal Opportunity Commission ([Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance)), and the Lokpal with the Chief Integrity Officer ([Chapter 13](/the-third-freedom/clean-money-trusted-public-life)).
 
-## Everything else: divested by year 3
+## Everything else: divested in steps
 
 Anything not listed above is divested: sold, handed to certified private operators, or closed. Examples:
 
@@ -55,7 +55,7 @@ Anything not listed above is divested: sold, handed to certified private operato
 
 ## IAS, IPS and IFoS officers
 
--   **Existing officers** are offered conversion to contract with 6 months' pay within 2 years. Once Bill A ([Chapter 34](/the-third-freedom/locking-in-the-third-freedom)) amends Articles 310 to 312, the All-India Services end and every remaining officer moves to a 5-year performance contract at their next joining anniversary. Until then they work in the 15 ministries, district CEO roles ([Chapter 14](/the-third-freedom/leaders-who-run-their-areas-like-ceos)) and missions, judged on public scorecards under the bottom-10% rule ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)).
+-   **Existing officers** are offered conversion to contract with 6 months' pay. Once Bill A ([Chapter 34](/the-third-freedom/locking-in-the-third-freedom)) amends Articles 310 to 312, the All-India Services end and every remaining officer moves to a 5-year performance contract at their next joining anniversary. Until then they work in the 15 ministries, district CEO roles ([Chapter 14](/the-third-freedom/leaders-who-run-their-areas-like-ceos)) and missions, judged on public scorecards under the bottom-10% rule ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)).
 -   **New recruitment.** The IAS exam is replaced by an open **National Executive Service** merit test. Half of senior posts are filled by lateral entry on 5-year renewable contracts at private-sector pay. There are no quotas: one exam for every citizen.
 -   **IPS.** Leadership moves into the national police structure, through one open merit exam that includes ex-servicemen ([Chapter 32](/the-third-freedom/a-police-force-india-can-trust)).
 -   **IFoS.** Merged into the Environment, Agriculture and Culture ministry's professional cadre.
@@ -67,7 +67,7 @@ Each state mirrors the same map, with about 15 departments run by the chief mini
 
 ## Guardrails
 
--   **Staff.** The function-test scorecard for every unit is published within 6 months, with the number of staff in each unit to be divested. No staff are moved out of a unit until its replacement (a certified vendor or a merged ministry) is live.
+-   **Staff.** The function-test scorecard for every unit is published, with the number of staff in each unit to be divested. No staff are moved out of a unit until its replacement (a certified vendor or a merged ministry) is live.
 -   **Size.** Core headcount is published every quarter and falls every year. Any new post outside the 15 ministries and the listed regulators needs a vote of Parliament.
 -   **Fair exits.** Contract terms, pay bands and renewal scores are published for every post. Non-renewal needs written reasons, with an appeal decided within 30 days. Once a unit is sold, the new owner decides on merit which employees stay. Anyone not retained gets the one severance rule for every worker ([Chapter 7](/the-third-freedom/free-to-build)) and access to the DBT skills track and the Work Offer ([Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance)).
 

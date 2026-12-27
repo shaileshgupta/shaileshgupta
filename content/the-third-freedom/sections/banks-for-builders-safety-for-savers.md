@@ -58,9 +58,9 @@ And new banks create work where it is needed most. Digital bank agent networks c
 
 ## What success looks like
 
--   **Year 1:** the licence criteria and the banned list are published, the penalties law is tabled, and the first digital bank licences are issued, with every decision time published each quarter beside America's 120-day benchmark.
--   **By year 2:** every bank sends RBI a daily data feed, and the new penalties are in force.
--   **By year 3:** every cooperative bank is converted, merged or wound up, with every insured depositor paid within 90 days, and digital banks have opened accounts for at least 5 crore previously unbanked or dormant users.
+-   **First:** the licence criteria and the banned list are published, the penalties law is tabled, and the first digital bank licences are issued, with every decision time published each quarter beside America's 120-day benchmark.
+-   **Next:** every bank sends RBI a daily data feed, and the new penalties are in force.
+-   **Then:** every cooperative bank is converted, merged or wound up, with every insured depositor paid within 90 days, and digital banks have opened accounts for at least 5 crore previously unbanked or dormant users.
 
 ## Guardrail ideas
 
@@ -76,6 +76,6 @@ And new banks create work where it is needed most. Digital bank agent networks c
 
 **A:** The new system makes your savings safer, because supervision focuses where the money is. It is a fair question, given what happened at PMC. Anyone holding public money still meets firm capital, KYC and daily data rules, pays insurance priced by its own risk and holds 15% capital. The lighter rules apply only to activities that leave public money with a bank.
 
-**Q:** Is there any tax on moving money or taking a loan?
+**Q:** What does this mean for someone taking a loan?
 
-**A:** Moving money is free of tax, and so are taking a loan and repaying it. Tax falls on income, spending and property, never on a transfer ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)).
+**A:** More banks compete to lend to you, and the full amount reaches you. Taking a loan, repaying it and sending money are all free of tax, because India taxes only what people earn, spend and own ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)).

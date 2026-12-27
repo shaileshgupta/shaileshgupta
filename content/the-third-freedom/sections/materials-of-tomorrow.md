@@ -31,8 +31,8 @@ And a start has been made. The National Critical Mineral Mission was approved in
 
 | Outcome | Today | The new way |
 | --- | --- | --- |
-| Rare earth magnets | Almost all imported, mostly from China | Enough Indian capacity for our electric two-wheelers by year 5 (estimate) |
-| Aerospace carbon fibre | Imported | Certified Indian fibre in Indian aircraft and rockets by year 5 |
+| Rare earth magnets | Almost all imported, mostly from China | Enough Indian capacity for our electric two-wheelers (estimate) |
+| Aerospace carbon fibre | Imported | Certified Indian fibre in Indian aircraft and rockets |
 | Getting a new material approved | Often many years, buyer by buyer | 12 months, tested once, accepted by all public buyers |
 | Finding new materials | By hand, in scattered labs | Five automated labs open to all |
 | Metals in old electronics | Much of it lost in informal scrap | Recovered by certified recyclers and paid by weight |
@@ -48,10 +48,10 @@ And a start has been made. The National Critical Mineral Mission was approved in
 
 ## What success looks like
 
--   **Year 1:** the five chains are mapped, buyers publish 5-year needs, and the shared test programme opens.
--   **By year 3:** the first Indian magnet plants supply motor makers, three automated labs are open, and a reserve holds at least 6 months of the most critical materials.
--   **By year 5:** India makes enough magnets for its electric two-wheelers, and Indian carbon fibre flies in Indian aircraft and rockets.
--   **By year 10:** no single country supplies more than half of any critical material India uses.
+-   **First:** the five chains are mapped, buyers publish 5-year needs, and the shared test programme opens.
+-   **Next:** the first Indian magnet plants supply motor makers, three automated labs are open, and a reserve holds at least 6 months of the most critical materials.
+-   **Then:** India makes enough magnets for its electric two-wheelers, and Indian carbon fibre flies in Indian aircraft and rockets.
+-   **After that:** no single country supplies more than half of any critical material India uses.
 
 ## Guardrail ideas
 

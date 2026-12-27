@@ -23,7 +23,7 @@
 5.  **Quiet cities, on the European model.**
     
     -   The reference is the EU Environmental Noise Directive (2002/49/EC). Every 5 years, each city of more than 1 lakh people, and the operator of every road with more than 3 million vehicles a year, every railway with more than 30,000 trains a year and every airport with more than 50,000 take-offs and landings a year, publishes a strategic noise map and an action plan, after public consultation.
-    -   The EU directive sets no noise limits of its own, so India's existing Noise Pollution (Regulation and Control) Rules, 2000 keep their limits, and each city publishes how many people live above them. The goal follows Europe's Zero Pollution Action Plan: 30% fewer people affected by transport noise, here within 5 years of each city's first map.
+    -   The EU directive sets no noise limits of its own, so India's existing Noise Pollution (Regulation and Control) Rules, 2000 keep their limits, and each city publishes how many people live above them. The goal follows Europe's Zero Pollution Action Plan: 30% fewer people affected by transport noise, measured from each city's first map.
     -   Certified noise sensors report to a live public map, the same national dashboard that carries the air sensors ([Chapter 27](/the-third-freedom/clean-air-for-every-lung)).
 6.  **No bare ground: finished frontage, covered sites.**
     
@@ -36,7 +36,7 @@
 
 ## Cost and return
 
-**New homes from FSI 5 (estimate, built over about 7 years):**
+**New homes from FSI 5 (estimate, built in stages):**
 
 | Step | Working | Result |
 | --- | --- | --- |
@@ -50,15 +50,15 @@
 -   **Frontage strip (estimate):** a typical 15-metre-wide plot with a 3-metre strip is 45 square metres, a one-time cost of a few tens of thousands of rupees at paving rates, small beside the cost of the building and paid by its owner.
 -   **Who pays:** owners and builders pay for their own buildings and certificates; each zone's pipes and roads are paid by bonds backed by its rising property tax; and states adopting the model law receive top-up grants.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the central Tenancy Bill is tabled and passed. The model permit-and-FSI law is released to states with its grant terms. Every new completion certificate requires a finished frontage strip, and every building site covers bare earth within 14 days of work stopping.
+**First:** the central Tenancy Bill is tabled and passed. The model permit-and-FSI law is released to states with its grant terms. Every new completion certificate requires a finished frontage strip, and every building site covers bare earth within 14 days of work stopping.
 
-**Year 2:** the Tenancy Act is in force across India, and rents are published for every city above 10 lakh people. Seven-day permits and FSI 5 zones around operational metro stations are live in every adopting state by month 18. Every city of more than 1 lakh people, and every major road, railway and airport, publishes its first noise map and action plan. Owners of existing buildings receive frontage notices.
+**Next:** the Tenancy Act is in force across India, and rents are published for every city above 10 lakh people. Seven-day permits and FSI 5 zones around operational metro stations are live in every adopting state. Every city of more than 1 lakh people, and every major road, railway and airport, publishes its first noise map and action plan. Owners of existing buildings receive frontage notices.
 
-**Year 3:** existing frontages are finished, and vacant homes come onto the rental market as leases become safe to sign.
+**Then:** existing frontages are finished, and vacant homes come onto the rental market as leases become safe to sign.
 
-**Years 4 to 7:** the new homes from FSI 5 are built, and each city's noise action plan cuts the number of people affected by transport noise by 30% from its first map.
+**After that:** the new homes from FSI 5 are built, and each city's noise action plan cuts the number of people affected by transport noise by 30% from its first map.
 
 ## Guardrails
 

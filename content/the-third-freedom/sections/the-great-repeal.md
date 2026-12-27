@@ -22,13 +22,13 @@ And the tools exist. In July 2025 the American state of **Virginia** ordered an 
 
 1.  **First, set up one office on day one.** A Cabinet resolution creates an AI Law Review Office shared by the Legislative Department, the Law Commission and NITI Aayog, led by a Chief Law Reviewer of cabinet-minister rank who reports to the Prime Minister ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)).
     
-2.  **Next, read everything in 6 months, in public.** AI reads every central Act, rule, regulation and circular and tags each provision: repeal, merge into a sector code, turn jail into a fine, or keep. At least two certified Indian AI models tag every provision, two lawyers check every flag, and every tag appears on a public tracker for comment. The Constitution, the criminal codes, the Contract Act, fundamental-rights and safety laws, national security laws and the remaining tax laws sit on a protected list.
+2.  **Next, read everything, in public.** AI reads every central Act, rule, regulation and circular and tags each provision: repeal, merge into a sector code, turn jail into a fine, or keep. At least two certified Indian AI models tag every provision, two lawyers check every flag, and every tag appears on a public tracker for comment. The Constitution, the criminal codes, the Contract Act, fundamental-rights and safety laws, national security laws and the remaining tax laws sit on a protected list.
     
-3.  **Then, pass one Great Repeal Act by the middle of year 2.** One omnibus Bill carries the whole list in four schedules: laws repealed, laws merged into about 40 sector codes, jail clauses turned into civil fines, and regulator circulars withdrawn. The goal, for example, is to lift 90% of the non-protected load, counted from the published baseline and certified by the CAG.
+3.  **Then, pass one Great Repeal Act.** One omnibus Bill carries the whole list in four schedules: laws repealed, laws merged into about 40 sector codes, jail clauses turned into civil fines, and regulator circulars withdrawn. The goal, for example, is to lift 90% of the non-protected load, counted from the published baseline and certified by the CAG.
     
-4.  **Then, let the rest earn its place by the end of year 3.** Every remaining non-protected law goes on a published sunset list. Parliament reviews each one and re-enacts what it values in one Laws Continuance Act; the rest retires at the end of year 3.
+4.  **Then, let the rest earn its place.** Every remaining non-protected law goes on a published sunset list. Parliament reviews each one and re-enacts what it values in one Laws Continuance Act; the rest retires.
     
-5.  **Finally, keep the book lean for good.** From year 4, every law on the books, old and new, carries a 10-year sunset: it lapses automatically unless Parliament renews it after a public review. It is one principle for the whole state: laws expire after 10 years and every continuous government role after 5 ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)), unless each re-earns its place. Laws kept in the Continuance Act get staggered sunset dates, so about a tenth come up each year and every law that lives on is chosen. Every new law or rule also removes an equal or larger load. Every duty lives on one public compliance register. States join on the same model, with the Centre paying them for each compliance item they remove ([Chapter 34](/the-third-freedom/locking-in-the-third-freedom)).
+5.  **Finally, keep the book lean for good.** Every law on the books, old and new, carries a 10-year sunset: it lapses automatically unless Parliament renews it after a public review. It is one principle for the whole state: laws expire after 10 years and every continuous government role after 5 ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)), unless each re-earns its place. Laws kept in the Continuance Act get staggered sunset dates, so about a tenth come up each year and every law that lives on is chosen. Every new law or rule also removes an equal or larger load. Every duty lives on one public compliance register. States join on the same model, with the Centre paying them for each compliance item they remove ([Chapter 34](/the-third-freedom/locking-in-the-third-freedom)).
     
 6.  **Alongside, every law looks forward.** A new law, tax or rule applies only from the day it is made, so every deal done under today's rules stays settled under them. The single exception is a blatant abuse: a scheme built mainly to defeat a law's plain purpose. Even then, an independent tribunal decides on clear proof, undoes only the gain from the scheme, adds no penalty or interest for the past, and reaches back no further than the day the loophole was publicly announced for closure. Investors at home and abroad can plan for decades on the rules they see today.
     
@@ -40,7 +40,7 @@ And the tools exist. In July 2025 the American state of **Virginia** ordered an 
 | Compliance items a business tracks | 69,233 | About 90% of the non-protected load lifted |
 | Clauses that can lead to jail | 26,134 | About 90% turned into civil fines or removed |
 | Acts and rules a business tracks | 1,536 | Merged into about 40 sector codes plus protected laws |
-| Pace of the clean-up | 71 laws in the 2025 Act | The whole stock reviewed in 6 months, one Act by the middle of year 2 |
+| Pace of the clean-up | 71 laws in the 2025 Act | The whole stock reviewed, and one Act |
 | Finding your duties | Spread across Acts, rules and circulars | One public compliance register |
 | Life of a law | Open-ended once passed | 10 years, then it lapses unless Parliament renews it |
 | New rules | Added one at a time | One in, one out |
@@ -63,9 +63,9 @@ And the tools exist. In July 2025 the American state of **Virginia** ordered an 
 
 ## What success looks like
 
--   **Year 1:** every central instrument is tagged, checked and published with reasons, and the Great Repeal Bill is introduced.
--   **By year 2:** the Great Repeal Act is passed, and the forward-only rule for every civil and tax law is in the Constitution ([Chapter 34](/the-third-freedom/locking-in-the-third-freedom)).
--   **By year 3:** the Laws Continuance Act is passed, every law in force carries a published sunset date at most 10 years away, and at least 10 states have passed their own Great Repeal Acts.
+-   **First:** every central instrument is tagged, checked and published with reasons, and the Great Repeal Bill is introduced.
+-   **Next:** the Great Repeal Act is passed, and the forward-only rule for every civil and tax law is in the Constitution ([Chapter 34](/the-third-freedom/locking-in-the-third-freedom)).
+-   **Then:** the Laws Continuance Act is passed, every law in force carries a published sunset date at most 10 years away, and at least 10 states have passed their own Great Repeal Acts.
 -   **Every year after:** the CAG publishes the verified count of Acts, compliance items and jail clauses, and one-in-one-out keeps the stock lean.
 
 ## Guardrail ideas

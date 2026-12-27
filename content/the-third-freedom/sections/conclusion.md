@@ -22,7 +22,7 @@ The reforms reinforce one another, which is why I think they work best as one pa
 -   Open markets in land, labour and capital, plus one income-tested cash transfer tied to skills training, give every young Indian both a safety net and a reason to climb.
 -   Firm guardrails protect the citizen at every step: published data, deadlines, independent audits and clear consequences for any misuse of power.
 
-Within three years the rules of the game will have changed. The larger outcomes build over the years that follow:
+Step by step, the rules of the game will change. The larger outcomes build over the years that follow:
 
 -   a generation of better-educated children;
 -   Indian firms that lead in AI, robotics, space, medicine and materials;

@@ -58,9 +58,9 @@ The payoff is large. A register costing about **₹650 crore** to build could sa
 
 ## What success looks like
 
--   **Year 1:** the Election Funding Act is passed and 48-hour disclosure starts for all new donations, the Chief Integrity Officer is appointed, and all new central vigilance inquiries go to random officers in other states.
--   **By year 2:** statements are compiled for every central minister, MP and senior officer, the Illicit Enrichment and Forfeiture Act is in force, and 100 special-court benches are working on a 180-day clock.
--   **By year 3:** every government employee and every registered contractor has a public wealth summary, and faceless review extends to building permits, GST audits and factory inspections. Government buying then saves about ₹30,000 crore a year (estimate).
+-   **First:** the Election Funding Act is passed and 48-hour disclosure starts for all new donations, the Chief Integrity Officer is appointed, and all new central vigilance inquiries go to random officers in other states.
+-   **Next:** statements are compiled for every central minister, MP and senior officer, the Illicit Enrichment and Forfeiture Act is in force, and 100 special-court benches are working on a 180-day clock.
+-   **Then:** every government employee and every registered contractor has a public wealth summary, and faceless review extends to building permits, GST audits and factory inspections. Government buying then saves about ₹30,000 crore a year (estimate).
 
 ## Guardrail ideas
 

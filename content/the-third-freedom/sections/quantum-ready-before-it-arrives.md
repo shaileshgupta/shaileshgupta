@@ -16,7 +16,7 @@ And we have more to protect than most. No other country runs so much of daily li
 
 ## The big moves
 
-1.  **First, count the locks.** Within the first year every bank, ministry, power grid and telecom operator lists where it uses encryption that a quantum computer could break, and which secrets must stay safe for more than 10 years.
+1.  **First, count the locks.** Every bank, ministry, power grid and telecom operator lists where it uses encryption that a quantum computer could break, and which secrets must stay safe for more than 10 years.
     
 2.  **Next, change them in order of risk.** Defence and intelligence go first, then UPI and Aadhaar, then the grid, telecom, health and tax. New and old locks run together during the change, so everything keeps working.
     
@@ -31,9 +31,9 @@ And we have more to protect than most. No other country runs so much of daily li
 
 | Outcome | Today | The new way |
 | --- | --- | --- |
-| Encryption on UPI and Aadhaar | Strong against today's computers | Safe against quantum computers too, by year 4 |
-| Knowing where we are exposed | No full national list | Every critical system listed in year 1 |
-| Quantum sensors | Laboratory work | In use at sea, on railways and in mineral search by year 5 |
+| Encryption on UPI and Aadhaar | Strong against today's computers | Safe against quantum computers too |
+| Knowing where we are exposed | No full national list | Every critical system listed |
+| Quantum sensors | Laboratory work | In use at sea, on railways and in mineral search |
 | Access to quantum computers | A few research groups | Any student or startup, by booking |
 | Funding | By project proposal | By milestone, checked by outside experts |
 | Cost to the public | National Quantum Mission, ₹6,003 crore to 2031 | About ₹400 crore a year more for changing public locks (estimate), from existing IT budgets |
@@ -48,10 +48,10 @@ And we have more to protect than most. No other country runs so much of daily li
 
 ## What success looks like
 
--   **Year 1:** the national list is complete, Indian standards for the new encryption are published, and new government systems must use it.
--   **By year 2:** defence and intelligence links are protected, and quantum computing time is open to every university.
--   **By year 4:** UPI and Aadhaar are fully quantum-safe.
--   **By year 5:** all critical systems have changed over, and the first Indian quantum sensors are in regular use.
+-   **First:** the national list is complete, Indian standards for the new encryption are published, and new government systems must use it.
+-   **Next:** defence and intelligence links are protected, and quantum computing time is open to every university.
+-   **Then:** UPI and Aadhaar are fully quantum-safe.
+-   **After that:** all critical systems have changed over, and the first Indian quantum sensors are in regular use.
 
 ## Guardrail ideas
 

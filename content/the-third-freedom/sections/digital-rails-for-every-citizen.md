@@ -36,7 +36,7 @@ And the core build is modest. About **₹5,000 crore** (estimate) pays for the o
 | Outcome | Today | The new way |
 | --- | --- | --- |
 | Portal reliability | The ₹4,242 crore income-tax portal broke at launch in 2021 | 99.9% a month, 99.95% for the top portals, measured independently |
-| Villages with a mobile signal | 6,34,019 of 6,44,131 | All of them, by year 2 |
+| Villages with a mobile signal | 6,34,019 of 6,44,131 | All of them |
 | Cost of a KYC check | About ₹6 by e-KYC, up to ₹1,000 on paper, repeated by every firm | ₹1 or less, done once for life |
 | Seeing who used your data | Held in each office's own systems | Every access shown to you in DigiLocker |
 | A benefit when a fingerprint check fails | Some households miss their ration (2.4 points more in one Jharkhand study) | OTP, offline QR, nominee or officer fallback, so every benefit is delivered |
@@ -55,9 +55,9 @@ And the core build is modest. About **₹5,000 crore** (estimate) pays for the o
 
 ## What success looks like
 
--   **Year 1:** the top 100 portals show live, independently measured status pages, satellite operators are licensed, and the first villages come online.
--   **By year 2:** every village has a live, tested mobile signal on a public map, every person can share their KYC once for life, and every portal meets 99.9% uptime a month.
--   **By year 3:** every citizen sees every access to their data in DigiLocker, AI Seva terminals run in every gram panchayat, and the national dashboard updates daily.
+-   **First:** the top 100 portals show live, independently measured status pages, satellite operators are licensed, and the first villages come online.
+-   **Next:** every village has a live, tested mobile signal on a public map, every person can share their KYC once for life, and every portal meets 99.9% uptime a month.
+-   **Then:** every citizen sees every access to their data in DigiLocker, AI Seva terminals run in every gram panchayat, and the national dashboard updates daily.
 
 ## Guardrail ideas
 

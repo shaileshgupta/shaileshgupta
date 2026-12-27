@@ -66,18 +66,18 @@ From the second year after switch day, the state has at least as much money as b
 
 ## What success looks like
 
--   **Year 1:** the switch date is announced, the tax laws are tabled and the 30-day amnesty opens to every citizen.
--   **By the middle of year 3:** the laws are passed, and a six-month trial run, with tax calculated but not charged, confirms the numbers.
--   **End of year 3:** switch day, on the day the last notes retire ([Chapter 2](/the-third-freedom/every-rupee-digital)). The flat income tax, flat GST and property tax start together, and the old Act closes with one final return.
--   **By year 5:** new taxes and savings together match what the old system raised, and the tax department is a small audit and data unit. Surpluses then repay the bond that carried the voluntary retirement offer ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)).
--   **Beyond that:** growth climbs towards double digits, the goal this tax mix is built for.
+-   **First:** the switch date is announced, the tax laws are tabled and the 30-day amnesty opens to every citizen.
+-   **Next:** the laws are passed, and a six-month trial run, with tax calculated but not charged, confirms the numbers.
+-   **Then:** switch day, on the day the last notes retire ([Chapter 2](/the-third-freedom/every-rupee-digital)). The flat income tax, flat GST and property tax start together, and the old Act closes with one final return.
+-   **After that:** new taxes and savings together match what the old system raised, and the tax department is a small audit and data unit. Surpluses then repay the bond that carried the voluntary retirement offer ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)).
+-   **In time:** growth climbs towards double digits, the goal this tax mix is built for.
 
 ## Guardrail ideas
 
 -   **Revenue keeps flowing.** The old taxes retire on the day the new ones go live, once the six-month trial run confirms the numbers.
 -   **The rates stay flat.** 10% for people, 18% for companies and 0.5% on property are fixed in law, the same everywhere, and any change needs a vote of Parliament. GST stays locked at 10%, with the 1% TDS on business invoices counted inside it, never on top.
 -   **Working capital stays with the business.** The TDS counts at once against the GST the business owes. If it is more than the business owes, the rest is refunded within 30 days, with interest if late.
--   **A bridge for the switch, with an early-warning light.** A Transition Buffer, funded by public company sale proceeds, covers the first-year gap. A time-bound bond covers most of the one-time voluntary retirement offer, and is repaid by about year 9. A public monthly tracker compares income, profit and sales with forecast. If collections run more than 5% behind for two quarters, the response is faster cuts in posts and in low-value spending, more stake sales and a rephased capital plan, and the tax rates stay where they are.
+-   **A bridge for the switch, with an early-warning light.** A Transition Buffer, funded by public company sale proceeds, covers the first-year gap. A time-bound bond covers most of the one-time voluntary retirement offer, and is repaid from the surpluses that follow. A public monthly tracker compares income, profit and sales with forecast. If collections run more than 5% behind for two quarters, the response is faster cuts in posts and in low-value spending, more stake sales and a rephased capital plan, and the tax rates stay where they are.
 -   **Property tax collects itself, and the property backs it.** The tax is auto-debited from the owner's bank account. If the account is short on the due date, or the owner chooses to defer, the amount becomes a charge on the property, settled at sale or inheritance.
 -   **Time has a fair price, both ways.** Deferred taxes and unpaid penalties grow at compound interest, for example the repo rate plus 2% compounded monthly, and refunds owed by the state grow at the same rate in the citizen's favour.
 -   **A live cover ratio with a safety cushion.** Every owner with a deferred amount sees one number on their phone, the cover ratio: the property's value divided by what is owed. Alerts arrive as it falls, for example at 2.0 and 1.5. At about 1.25, while the property is still worth a quarter more than the debt, the state sells it through an open digital auction and returns every rupee of surplus to the owner within 7 days. The cushion gives the sale the time it needs and protects the owner's equity.

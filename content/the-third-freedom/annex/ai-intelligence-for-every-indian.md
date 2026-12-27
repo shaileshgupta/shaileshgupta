@@ -24,15 +24,15 @@
 -   **Power:** 1 lakh chips need about 140 MW, cooling included (estimate).
 -   **Return (illustration):** if AI lifts national output by 0.5%, that is about ₹1.75 lakh crore a year on GDP of ₹350 lakh crore.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the exchange opens, the language commons starts, the tests are published and the High-Risk AI Act is passed.
+**First:** the exchange opens, the language commons starts, the tests are published and the High-Risk AI Act is passed.
 
-**Year 2:** the first model orders are placed, and screening runs in 100 districts.
+**Next:** the first model orders are placed, and screening runs in 100 districts.
 
-**Year 3:** 1 lakh chips are listed, and all 22 languages pass the public tests.
+**Then:** 1 lakh chips are listed, and all 22 languages pass the public tests.
 
-**By year 5:** every central service works by voice in the citizen's language.
+**After that:** every central service works by voice in the citizen's language.
 
 ## Guardrails
 

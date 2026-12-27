@@ -34,12 +34,12 @@ And the law is ready. The Model Tenancy Act of 2021 has been adopted by **4** st
 | Outcome | Today | The new way |
 | --- | --- | --- |
 | Time to get a building permit | Months | 7 days; granted on day 8 if no objection |
-| Homes near metro stations | Low floor-space limits, about 1.5 times plot area | Up to 5 times plot area; about 77 lakh new homes over 7 years (estimate) |
+| Homes near metro stations | Low floor-space limits, about 1.5 times plot area | Up to 5 times plot area; about 77 lakh new homes (estimate) |
 | Vacant homes put to use | About 1.1 crore vacant (2011) | About 33 lakh new rentals, at no cost to the state (estimate) |
 | Settling a rent dispute | Slow, uncertain | Rent Court decides within 60 days |
 | Checks on tall buildings | Varies by city | A certifying engineer with 10-year liability, a randomly assigned fire engineer, and 20% audited every year |
 | Open ground around new buildings | Bare earth left to the city: dust in summer, mud and stagnant water in the monsoon | Every open patch in the plot and the strip out to the road edge paved or planted, with a working drain, before the completion certificate |
-| Noise from roads, rail and airports | Limits set by the Noise Rules of 2000 | A public noise map and action plan every 5 years, with 30% fewer people affected by transport noise by year 7 |
+| Noise from roads, rail and airports | Limits set by the Noise Rules of 2000 | A public noise map and action plan every 5 years, with 30% fewer people affected by transport noise |
 
 ## Proof it works
 
@@ -51,10 +51,10 @@ And the law is ready. The Model Tenancy Act of 2021 has been adopted by **4** st
 
 ## What success looks like
 
--   **Year 1:** the Tenancy Act is tabled and passed, and the model permit-and-FSI law goes to states with its grant terms.
--   **By year 2:** 7-day permits are live in every adopting state, taller-building zones are notified around operational metro stations, and every city of 1 lakh people or more publishes its first noise map and action plan.
--   **By year 3:** every new building and every existing plot has a finished frontage, and most of the 33 lakh vacant homes that fair rent law frees are on the rental market (estimate).
--   **By year 7:** about 77 lakh new homes have risen near stations (estimate).
+-   **First:** the Tenancy Act is tabled and passed, and the model permit-and-FSI law goes to states with its grant terms.
+-   **Next:** 7-day permits are live in every adopting state, taller-building zones are notified around operational metro stations, and every city of 1 lakh people or more publishes its first noise map and action plan.
+-   **Then:** every new building and every existing plot has a finished frontage, and most of the 33 lakh vacant homes that fair rent law frees are on the rental market (estimate).
+-   **After that:** about 77 lakh new homes have risen near stations (estimate).
 
 ## Guardrail ideas
 

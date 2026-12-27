@@ -1,6 +1,6 @@
 ## The plan
 
-1.  **AI triage of every pending case by month 18.** The Supreme Court e-Committee runs an AI system over the digitised records (over 660 crore pages are already scanned under e-Courts). Cases whose files are not yet scanned are triaged as they are digitised, all by month 18 ([Chapter 5](/the-third-freedom/land-you-truly-own)). Each case gets a summary of facts, evidence and law, with every point linked to a page of the record. Each case goes into one of three buckets:
+1.  **AI triage of every pending case.** The Supreme Court e-Committee runs an AI system over the digitised records (over 660 crore pages are already scanned under e-Courts). Cases whose files are not yet scanned are triaged as they are digitised ([Chapter 5](/the-third-freedom/land-you-truly-own)). Each case gets a summary of facts, evidence and law, with every point linked to a page of the record. Each case goes into one of three buckets:
     
     -   **A, ready to decide:** evidence and arguments are complete, or the case is a simple type such as a cheque bounce, a traffic challan or a petty offence.
     -   **B, one hearing needed.**
@@ -8,7 +8,7 @@
 2.  **Bucket A is decided within 60 days.**
     
     -   **A1, petty compoundable cases** (traffic challans, minor offences): the accused is offered online payment of the fixed fine through the virtual courts already running. The case closes on payment within 30 days, signed by a judicial officer in batches. Paying is optional: anyone who asks for a hearing moves to Bucket B, with the same 60-day limit.
-    -   **A2, all other Bucket A cases:** the AI writes a draft judgment. Each judge receives at most 8 drafts a working day, and each draft's 60-day clock starts on release. The judge adopts it, changes it and signs, or records written reasons for a different route. Capacity: 8 drafts × 23,558 judges × 250 working days ≈ 4.7 crore a year (estimate), so A2 clears by the end of year 3, with room for the error checks and training of the first year.
+    -   **A2, all other Bucket A cases:** the AI writes a draft judgment. Each judge receives at most 8 drafts a working day, and each draft's 60-day clock starts on release. The judge adopts it, changes it and signs, or records written reasons for a different route. Capacity: 8 drafts × 23,558 judges × 250 working days ≈ 4.7 crore a year (estimate), so A2 clears, with room for the error checks and training of the first year.
 3.  **Bucket C goes to extra benches.** About 2,500 additional judges, drawn from retired High Court judges (Article 224A) and re-employed retired district judges, plus evening shifts in existing courts, hear Bucket C. Judges carrying A2 drafts are not given Bucket C trials. Plea bargaining is offered for offences carrying under 7 years.
 4.  **Hard timelines in a Fast Justice Act.** Parliament passes it under Entry 11A of the Concurrent List (administration of justice), and High Courts issue matching rules.
     -   **Serious crimes** (murder and rape): trial within 60 days of the chargesheet, heard day to day. Forensic reports are due within 30 days. Free legal aid starts on day 1. One extension of up to 30 days is allowed only by written order of the Sessions Judge, reported to the High Court. If the trial still overruns, the accused may seek bail. Terror, sabotage and riot cases go to the [Chapter 32](/the-third-freedom/a-police-force-india-can-trust) special courts, which run a 90-day clock because their evidence is larger.
@@ -46,15 +46,15 @@
     
 -   **Who builds:** the e-Committee publishes open specifications and a certification test (accuracy, citation lock, security). Any Indian AI firm, startup or IIT team that passes can supply modules to any court, paid per verified case at a published price (How the government buys), and is de-certified within 7 days of a failed audit (Aadhaar playbook). The judiciary owns the model, the data and the servers, all hosted in India.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** Parliament passes the Fast Justice Act, and the e-Committee issues model rules for High Courts to adopt. AI triage is piloted in 50 courts, audited, then extended to every digitised case. A1 fine offers go out through the virtual courts. Recruitment of 20,000 AI clerks and 2,500 additional judges starts, and undertrial review committees run Section 479 reviews every month.
+**First:** Parliament passes the Fast Justice Act, and the e-Committee issues model rules for High Courts to adopt. AI triage is piloted in 50 courts, audited, then extended to every digitised case. A1 fine offers go out through the virtual courts. Recruitment of 20,000 AI clerks and 2,500 additional judges starts, and undertrial review committees run Section 479 reviews every month.
 
-**Year 2:** triage of all pending cases is complete by month 18, with bucket lists public per court. The Supreme Court publishes the national costs scale, and every judgment from then on carries a costs order. The additional benches and forensic labs reach full strength.
+**Next:** triage of all pending cases is complete, with bucket lists public per court. The Supreme Court publishes the national costs scale, and every judgment from then on carries a costs order. The additional benches and forensic labs reach full strength.
 
-**Year 3:** Bucket A is cleared: about 40% of pending cases, or about 2.2 crore (estimate). Total pending falls below **3.5 crore** (estimate: 5.4 crore minus 2.2 crore, with new filings matched by normal disposals). Every new serious-crime trial finishes within 60 days (90 with the one extension), commercial cases within 90 and insolvencies within 180. Undertrials fall below **50%** of prisoners.
+**Then:** Bucket A is cleared: about 40% of pending cases, or about 2.2 crore (estimate). Total pending falls below **3.5 crore** (estimate: 5.4 crore minus 2.2 crore, with new filings matched by normal disposals). Every new serious-crime trial finishes within 60 days (90 with the one extension), commercial cases within 90 and insolvencies within 180. Undertrials fall below **50%** of prisoners.
 
-**Years 4 and 5:** the additional benches clear Bucket C, about 20% of the backlog (estimate), and judge vacancies are filled as they arise so the backlog does not return.
+**After that:** the additional benches clear Bucket C, about 20% of the backlog (estimate), and judge vacancies are filled as they arise so the backlog does not return.
 
 ## Guardrails
 

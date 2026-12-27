@@ -35,10 +35,10 @@ And the skies are opening. India has gone from **74** airports in 2014 to **160*
 
 | Outcome | Today | The new way |
 | --- | --- | --- |
-| Metro network | Nearly 1,200 km in 26 cities | 100-year corridors mapped for every region of 10 lakh or more by year 3, built in stages |
+| Metro network | Nearly 1,200 km in 26 cities | 100-year corridors mapped for every region of 10 lakh or more, built in stages |
 | Metro riders against plan | Most lines carry 25% to 35% of projected riders | Rising steadily towards plan, with feeders, one ticket and homes near stations |
 | Who plans city transport | Many agencies; few authorities with real power | One authority per region, one plan, one budget |
-| Paying for a trip | One card works on some metros and a few bus systems | One tap on every metro, suburban train and city bus by year 3 |
+| Paying for a trip | One card works on some metros and a few bus systems | One tap on every metro, suburban train and city bus |
 | Busiest rail routes | 16% of track carries 41% of traffic, most above capacity | Freight on its own corridors, extra lines on the busiest routes |
 | Airport to city centre | A rail link at a handful of airports | A rail or metro link at every airport, every new airport from opening day |
 | Who pays for new lines | Mostly government grants and loans | Fares for running, land value near stations for a large share of building |
@@ -55,11 +55,11 @@ And the skies are opening. India has gone from **74** airports in 2014 to **160*
 
 ## What success looks like
 
--   **Year 1:** a Model Metropolitan Transport Authority Act is offered to every state, every new fare contract accepts one tap, and the list of airport-link corridors is published.
--   **By year 2:** the largest city regions have working authorities, and the first station development rights are sold by e-auction.
--   **By year 3:** every city region of 10 lakh or more has an authority and a 100-year mobility plan with corridors on titles, one tap pays for every metro, suburban train and city bus, and every listed crash black spot is fixed.
--   **By year 10:** road deaths are halved, the EU's own goal for 2030, on the way to Vision Zero, and rail carries a growing share of freight towards the National Rail Plan's 45%.
--   **By year 15:** in our largest cities, 8 in 10 households live within a 10-minute walk of a metro or rail station.
+-   **First:** a Model Metropolitan Transport Authority Act is offered to every state, every new fare contract accepts one tap, and the list of airport-link corridors is published.
+-   **Next:** the largest city regions have working authorities, and the first station development rights are sold by e-auction.
+-   **Then:** every city region of 10 lakh or more has an authority and a 100-year mobility plan with corridors on titles, one tap pays for every metro, suburban train and city bus, and every listed crash black spot is fixed.
+-   **After that:** road deaths are halved, as the EU aims to do, on the way to Vision Zero, and rail carries a growing share of freight towards the National Rail Plan's 45%.
+-   **In time:** in our largest cities, 8 in 10 households live within a 10-minute walk of a metro or rail station.
 
 ## Guardrail ideas
 
@@ -67,7 +67,7 @@ And the skies are opening. India has gone from **74** airports in 2014 to **160*
 -   **Lines are sized once, for the century.** Every new station box, platform, viaduct and depot is designed for the 100-year peak ridership in the plan, checked by a second independent consultancy before work starts.
 -   **Riders get what was promised.** Each line publishes monthly ridership against its forecast, and a line below 60% for a full year gets an independent review, published within 30 days.
 -   **Land value stays with the line.** Development rights are sold only by open e-auction above a reserve set by three independent valuers, and every rupee goes into the line's public account, station by station.
--   **Streets are safe for every walker.** Every new or rebuilt urban main road has footpaths at least 2 metres wide and a safe crossing at least every 250 metres, and every listed crash black spot is fixed by year 3, with progress published.
+-   **Streets are safe for every walker.** Every new or rebuilt urban main road has footpaths at least 2 metres wide and a safe crossing at least every 250 metres, and every listed crash black spot is fixed, with progress published.
 
 ## FAQs
 

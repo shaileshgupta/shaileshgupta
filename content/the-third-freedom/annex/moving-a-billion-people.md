@@ -8,19 +8,19 @@
 3.  **Reserved corridors.** Every future metro, rapid rail, ring road, expressway, freight and airport-link alignment, with land for its stations and depots, is mapped to a national width standard and recorded on every affected title in the land registry ([Chapter 5](/the-third-freedom/land-you-truly-own)), exactly as in [Chapter 20](/the-third-freedom/built-right-built-to-last). Owners keep any temporary use and receive market value or transfer of development rights when the corridor is built.
 4.  **Sized for 100 years.** The parts that are costly to change later (tunnels, viaducts, station boxes, platform length, depot land, interchange space and power supply routes) are designed for the 100-year peak-hour ridership in the structure plan. The parts that are easy to add (trains, coaches, signalling upgrades, escalators, fit-out) come in modules as ridership grows. A second independent consultancy checks every sizing before the first package is released.
 5.  **One ticket and one fare.**
-    -   From year 1, every new fare-collection contract in India accepts the National Common Mobility Card, UPI and bank cards.
-    -   By year 3, every metro, suburban train, city bus, ferry and public parking lot accepts them.
+    -   Every new fare-collection contract in India accepts the National Common Mobility Card, UPI and bank cards.
+    -   Every metro, suburban train, city bus, ferry and public parking lot accepts them.
     -   One regional fare is charged by distance across all modes, with a single clearing house per region paying each operator its share daily.
     -   Timetables and live vehicle positions are published as open data, so any app can plan a journey.
 6.  **Feeders, walking and cycling.** Each station serves a catchment of at least 5 km, as the 2017 metro policy already asks. Electric feeder buses run on per-km contracts ([Chapter 19](/the-third-freedom/energy-power-made-in-india)). Every street within 1 km of a station gets continuous footpaths at least 2 m wide, safe crossings at least every 250 m, cycle lanes and cycle parking.
 7.  **A railway backbone.**
     -   **Freight:** the 2,843 km of dedicated freight corridors get feeder lines and terminals at the rate card, and further freight corridors are planned on the busiest freight routes.
-    -   **Capacity on saturated routes:** the high-density network sections running above 150% of line capacity (about 1,560 km) are cut into third and fourth line packages in year 1 and claimed by year 2; the rest of the network above 100% follows.
+    -   **Capacity on saturated routes:** the high-density network sections running above 150% of line capacity (about 1,560 km) are cut into third and fourth line packages and claimed; the rest of the network above 100% follows.
     -   **High speed and semi-high speed:** Mumbai to Ahmedabad is finished as planned; further city pairs are chosen on published ridership and cost tests, with 160 to 180 km an hour rapid rail, as on Delhi to Meerut, for pairs closer together.
     -   **Stations:** the 1,337 Amrit Bharat stations become multimodal hubs, with air rights over tracks and spare railway land sold by open e-auction.
     -   **Operations:** private train operators run passenger and freight services on published track-access charges.
 8.  **Roads as a grid.** Every region gets a ring road and access-controlled expressway links on reserved corridors. Through traffic and freight use the ring; city arterials carry bus lanes or bus rapid transit where bus volumes justify them. Tolls on expressways are a published price for the service. Every new or rebuilt urban arterial follows a complete-streets standard: footpaths, cycle lanes, safe crossings and bus stops.
-9.  **Every airport linked to its city.** By year 3, a rail or metro corridor from each of India's 160 airports to its city centre or nearest main station is reserved. Links are built first where passenger numbers are highest, and every new airport opens with its link. Airport, rail and metro are planned together so that a passenger checks in once, with luggage drop at the city station where traffic justifies it.
+9.  **Every airport linked to its city.** A rail or metro corridor from each of India's 160 airports to its city centre or nearest main station is reserved. Links are built first where passenger numbers are highest, and every new airport opens with its link. Airport, rail and metro are planned together so that a passenger checks in once, with luggage drop at the city station where traffic justifies it.
 10.  **Homes near stations and land that pays for the line.**
      -   Plots within 500 m of a metro or rapid rail station may build up to 5 times their area once pipes and roads are certified ([Chapter 9](/the-third-freedom/homes-where-the-jobs-are)).
      -   Development rights over stations and depots, and on public land along each new line, are sold by open e-auction to certified developers, above a reserve set by three independent valuers.
@@ -43,15 +43,15 @@
 -   **Return from lives (estimate):** each 10% fall in road deaths saves about 17,000 lives a year, from more than 1.7 lakh deaths in 2023.
 -   **Return from freight:** rail carries about 27% of freight today; moving towards the National Rail Plan's 45% cuts logistics costs for every factory and farm.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the Model Metropolitan Transport Authority Act is published, with 20% of central urban transport grants tied to adoption. The National Common Mobility Card, UPI and bank cards become a condition of every new fare-collection contract. Every region's existing roads, rail, bus and airport layers are loaded onto PM Gati Shakti, and the list of airport-link corridors for all 160 airports is published. Metro tunnel, viaduct, station box, rail track and bus-lane items join the national rate card, and the high-density rail sections above 150% of capacity are cut into work packages.
+**First:** the Model Metropolitan Transport Authority Act is published, with 20% of central urban transport grants tied to adoption. The National Common Mobility Card, UPI and bank cards become a condition of every new fare-collection contract. Every region's existing roads, rail, bus and airport layers are loaded onto PM Gati Shakti, and the list of airport-link corridors for all 160 airports is published. Metro tunnel, viaduct, station box, rail track and bus-lane items join the national rate card, and the high-density rail sections above 150% of capacity are cut into work packages.
 
-**Year 2:** authorities work in the largest regions by month 18, the first e-auctions of station development rights are held in at least 10 regions, and every saturated-route rail package is claimed and under way. Complete-streets standards apply to all new urban roads.
+**Next:** authorities work in the largest regions, the first e-auctions of station development rights are held in at least 10 regions, and every saturated-route rail package is claimed and under way. Complete-streets standards apply to all new urban roads.
 
-**Year 3:** every region of 10 lakh or more has a working authority, an adopted 100-year mobility plan and corridors recorded on titles. One tap pays on every metro, suburban train and city bus. Bus lanes run on the busiest arterials of every region, and every airport-link corridor is reserved.
+**Then:** every region of 10 lakh or more has a working authority, an adopted 100-year mobility plan and corridors recorded on titles. One tap pays on every metro, suburban train and city bus. Bus lanes run on the busiest arterials of every region, and every airport-link corridor is reserved.
 
-**After that:** the full Mumbai to Ahmedabad high-speed line by its current December 2029 target; ridership on every line rising each year towards forecast; rail's share of freight rising towards 45%; road deaths halved by year 10; by year 15, 8 in 10 households in the largest cities within a 10-minute walk of a station.
+**After that:** the full Mumbai to Ahmedabad high-speed line is running; ridership on every line rising each year towards forecast; rail's share of freight rising towards 45%; road deaths halved; 8 in 10 households in the largest cities within a 10-minute walk of a station.
 
 ## Guardrails
 
@@ -61,7 +61,7 @@
 -   **Land value:** development rights are sold only by open e-auction above a reserve set by three independent valuers. Proceeds stay in the line's account, are published every quarter and are used only for building and renewing transit.
 -   **Fares:** set by a published formula tied to costs, changed once a year, reviewed by an independent fare committee.
 -   **Operators:** an operator below 95% punctuality for 3 months in a row pays a published service charge from its bond, and loses the contract to the next certified operator after 6 months.
--   **Safe streets:** footpaths at least 2 m wide and safe crossings at least every 250 m on every new or rebuilt urban arterial; every listed crash black spot fixed by year 3, with progress published.
+-   **Safe streets:** footpaths at least 2 m wide and safe crossings at least every 250 m on every new or rebuilt urban arterial; every listed crash black spot fixed, with progress published.
 
 ## Legal route
 

@@ -34,10 +34,10 @@ Speed is the prize. Jammers now adapt to a new drone in **6 to 8 weeks**. Quarte
 | Outcome | Today | The new way |
 | --- | --- | --- |
 | Money aimed at startups and new suppliers | iDEX: ₹449.62 crore in FY26 | About ₹10,965 crore a year ring-fenced, from the same capital budget |
-| From contract to order | 45 of 548 iDEX contracts executed | An order within 30 days of passing a trial; at least 40 orders by year 2 |
+| From contract to order | 45 of 548 iDEX contracts executed | An order within 30 days of passing a trial; many more orders placed |
 | Time to get paid | Varies | 30 days after acceptance, with interest if late |
 | Upgrade cycle for drones | 5 to 10 years for larger programmes | Software updates every quarter |
-| Indian content in drones bought | Cameras and payloads, 60% to 70% of value, mostly imported | At least 60% Indian content by value by year 3 |
+| Indian content in drones bought | Cameras and payloads, 60% to 70% of value, mostly imported | At least 60% Indian content by value |
 | Firms the market can support | About 676 startups in iDEX | About 200 firms at ₹50 crore of revenue each (estimate) |
 | Cost to the budget | Capital budget of ₹2,19,306 crore | About the same: a ring-fence inside it |
 
@@ -51,10 +51,10 @@ Speed is the prize. Jammers now adapt to a new drone in **6 to 8 weeks**. Quarte
 
 ## What success looks like
 
--   **Year 1:** the Mission, the 5% earmark, fixed prices and 30-day payment are approved, trial standards and prices are published for the first 10 priority products, and the first trials are held.
--   **By year 2:** four trial windows run every year, at least 100 products have been trialled and at least 40 orders placed, at least ₹8,000 crore of the earmark is committed, and average payment time is 30 days or less, audited by the Controller General of Defence Accounts.
--   **By year 3:** drones bought for the forces reach at least 60% Indian content by value.
--   **By year 5:** Indian-made high-end cameras, thermal sensors and small jet engines replace the items on the exemption list.
+-   **First:** the Mission, the 5% earmark, fixed prices and 30-day payment are approved, trial standards and prices are published for the first 10 priority products, and the first trials are held.
+-   **Next:** four trial windows run every year, at least 100 products have been trialled and at least 40 orders placed, at least ₹8,000 crore of the earmark is committed, and average payment time is 30 days or less, audited by the Controller General of Defence Accounts.
+-   **Then:** drones bought for the forces reach at least 60% Indian content by value.
+-   **After that:** Indian-made high-end cameras, thermal sensors and small jet engines replace the items on the exemption list.
 
 ## Guardrail ideas
 

@@ -42,7 +42,7 @@ The rails are ready. Digitised land records ([Chapter 5](/the-third-freedom/land
 | Registering a lease | Mostly oral; tenants find credit hard to get | Online in 15 minutes; enough for bank credit and insurance |
 | Who can buy farmland | Farmers only in many states; ceilings of about 10 to 54 acres | Any buyer, up to 5,000 acres per district |
 | Rent for an owner who leases | Informal and uncertain | Indexed rent paid monthly, 3 months held in escrow |
-| Machine power per hectare | About 2.5 kW | At least 2.8 kW by year 3, 4 kW after (estimate) |
+| Machine power per hectare | About 2.5 kW | At least 2.8 kW, 4 kW after (estimate) |
 | Selling crops | Mandi fees and stock limits | Any buyer, anywhere, prices public on e-NAM |
 | Fertiliser | ₹1.86 lakh crore subsidy; urea ₹242 a bag | Market price, about ₹1,700 to ₹2,000 a bag, reached in 4 steps; the saving is counted once in [Chapter 1](/the-third-freedom/tax-keep-what-you-earn), net of the transfer |
 | Farming's contribution to the economy | About 16% to 18% of output | About 1.8% of GDP more from a 10% productivity gain (estimate) |
@@ -51,7 +51,7 @@ The rails are ready. Digitised land records ([Chapter 5](/the-third-freedom/land
 
 Take a family of five that owns one hectare worth ₹9 lakh, with adults who can work. All figures are yearly estimates.
 
-| What changes | Today | From year 4 |
+| What changes | Today | After the change |
 | --- | --- | --- |
 | Fertiliser subsidy | ₹13,000 | ₹0 |
 | Free ration grain, 300 kg | ₹13,000 | ₹0 |
@@ -75,9 +75,9 @@ The plan opens several ways to earn it. A 10% better harvest on ₹2 lakh of cro
 
 ## What success looks like
 
--   **Year 1:** a Model Farmland Freedom Act is published after consultation with farmer unions, the online lease registry is live in 10 states, and the first states pass the Act.
--   **By year 2:** fertiliser is fully market-priced, as every eligible household receives the [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance) transfer.
--   **By year 3:** at least 12 states have passed the Model Act, 2 crore leases are registered, and 50 lakh acres are under exchange leases, with output reported every quarter.
+-   **First:** a Model Farmland Freedom Act is published after consultation with farmer unions, the online lease registry is live in 10 states, and the first states pass the Act.
+-   **Next:** fertiliser is fully market-priced, as every eligible household receives the [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance) transfer.
+-   **Then:** at least 12 states have passed the Model Act, 2 crore leases are registered, and 50 lakh acres are under exchange leases, with output reported every quarter.
 -   **After that:** farm power reaches 4 kW per hectare, the level of advanced farm economies, and the land market reaches every state.
 
 ## Guardrail ideas

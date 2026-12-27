@@ -18,9 +18,9 @@ Getting procedure right is the whole game. In **2021** the Supreme Court struck 
     
 2.  **Next, three bills in one special session.** Bill A carries the special-majority changes, such as pardons and civil-service contracts. Bill B carries the changes that need the states, such as the tax lists, police, land and local bodies. Act C carries the ordinary laws. Each is voted schedule by schedule, so every item stands on its own merits.
     
-3.  **Meanwhile, build bridges.** Articles 249 and 252 let Parliament legislate for willing states from the first year, so land, police standards and stamp-duty reform move ahead while ratification runs.
+3.  **Meanwhile, build bridges.** Articles 249 and 252 let Parliament legislate for willing states at once, so land, police standards and stamp-duty reform move ahead while ratification runs.
     
-4.  **Then, ratify by year 2, with states held whole.** Bill B goes to every legislature the day it passes, aiming for 15 ratifications within six months. States receive all of the property tax, half of GST and a written share of the income and corporate taxes, backed by a monthly guarantee in the first year after the switch.
+4.  **Then, ratify, with states held whole.** Bill B goes to every legislature the day it passes, aiming for 15 ratifications. States receive all of the property tax, half of GST and a written share of the income and corporate taxes, backed by a monthly guarantee in the first year after the switch.
     
 5.  **Set out the boldest changes openly.** Six parts of the package deserve the fullest debate, so I name them here:
     -   One civil code for marriage, divorce, inheritance and adoption, the same for every citizen of every faith, reaching Nagaland and Mizoram through changes to Articles 371A and 371G.
@@ -37,8 +37,8 @@ Getting procedure right is the whole game. In **2021** the Supreme Court struck 
 
 | Outcome | Today | The new way |
 | --- | --- | --- |
-| Time to pass | Amendments taken one at a time over years | One package passed by the end of year 1 |
-| State ratification | About a month for GST | 15 states within six months, every state voting by year 2 |
+| Time to pass | Amendments taken one at a time over years | One package passed |
+| State ratification | About a month for GST | 15 states, with every state voting |
 | Procedural risk | The 97th Amendment largely struck down in 2021 | Every change mapped to its correct procedure |
 | One disputed item | Can hold up a whole bill | Voted schedule by schedule, so the rest proceeds |
 | State revenue | Stamp duty and many small taxes | All of property tax, half of GST and a share of income and corporate taxes, with a monthly guarantee |
@@ -50,8 +50,8 @@ Getting procedure right is the whole game. In **2021** the Supreme Court struck 
 
 ## What success looks like
 
--   **Year 1:** all three bills are published with a plain-English note per clause, debated, passed and sent to the states.
--   **By year 2:** 15 or more states ratify within six months, every legislature has voted by the end of the year, and a public tracker shows every clause, every named vote and every state's status. The package is then in force before the tax switch at the end of year 3.
+-   **First:** all three bills are published with a plain-English note per clause, debated, passed and sent to the states.
+-   **Next:** 15 or more states ratify, every legislature votes, and a public tracker shows every clause, every named vote and every state's status. The package is then in force before the tax switch.
 
 ## Guardrail ideas
 

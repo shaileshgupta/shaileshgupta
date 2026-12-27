@@ -1,13 +1,13 @@
 ## The plan
 
-1.  **All cash ends within 3 years, with no value lost.** From day 1 the presses stop printing notes and the mints stop minting coins. ₹500 and ₹200 notes stop being legal tender at month 18. All other notes and coins stop being legal tender at month 36. Parliament amends RBI Act section 26 and the Coinage Act, 2011 in year 1 to set these dates.
-2.  **Deposit any amount, anywhere.** Until month 36, any note or coin can be deposited into the holder's own account at any bank branch, post office or banking agent, in any amount, credited instantly. Deposits above ₹2.5 lakh are matched to the [Chapter 1](/the-third-freedom/tax-keep-what-you-earn) amnesty declarations and the [Chapter 13](/the-third-freedom/clean-money-trusted-public-life) asset register.
+1.  **All cash ends in stages, with no value lost.** From day 1 the presses stop printing notes and the mints stop minting coins. ₹500 and ₹200 notes stop being legal tender first. All other notes and coins follow, once every district has had a full year of working digital payments. Parliament amends RBI Act section 26 and the Coinage Act, 2011 to set the dates.
+2.  **Deposit any amount, anywhere.** Until the last notes retire, any note or coin can be deposited into the holder's own account at any bank branch, post office or banking agent, in any amount, credited instantly. Deposits above ₹2.5 lakh are matched to the [Chapter 1](/the-third-freedom/tax-keep-what-you-earn) amnesty declarations and the [Chapter 13](/the-third-freedom/clean-money-trusted-public-life) asset register.
 3.  **Every person can pay digitally, with or without a phone.**
     -   **Smartphone:** UPI, with face or fingerprint sign-in on the user's own device and a PIN as fallback. Anyone who needs a phone gets a low-cost one ([Chapter 4](/the-third-freedom/digital-rails-for-every-citizen)).
     -   **Feature phone:** UPI 123PAY, using voice calls and missed calls.
     -   **No phone:** Aadhaar Pay by fingerprint or face at any shop or agent, and an NFC tap card linked to the person's account.
     -   **No network or no power:** UPI Lite and offline e-rupee wallets hold stored value on the phone or tap card, pay device to device, and settle when the network returns.
-4.  **Transitional rules, only until month 36.** Any single payment above ₹10,000 must be digital: the existing cash-receipt limit in the Income-tax Act (₹2 lakh today) is lowered to ₹10,000, with the same penalty of 100% of the amount, paid by the receiver. A 1% surcharge applies to cash withdrawals above ₹50,000 a month per person ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)). Both lapse when cash ends.
+4.  **Transitional rules, only until cash ends.** Any single payment above ₹10,000 must be digital: the existing cash-receipt limit in the Income-tax Act (₹2 lakh today) is lowered to ₹10,000, with the same penalty of 100% of the amount, paid by the receiver. A 1% surcharge applies to cash withdrawals above ₹50,000 a month per person ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)). Both lapse when cash ends.
 5.  **An account from birth.** Registering a birth opens a zero-balance account in the child's name, run by a parent or guardian until age 10. RBI already lets children aged 10 and over run their own accounts (since July 2025).
 6.  **A UPI wallet for every visitor.** Every foreigner arriving at an airport, seaport or land border gets a UPI wallet at immigration, scaling up NPCI's existing UPI One World prepaid wallet. It is linked to the passport and visa, loaded from the visitor's own card or account or by converting foreign currency at the border, and works everywhere in India. On exit, any unspent balance is refunded. A visitor without a smartphone gets a loaded tap card.
 7.  **No cash substitutes.** Settling a payment in gold, foreign notes or any token outside the rupee rails carries the same 100% penalty on the receiver. Foreign notes may be held only by authorised dealers, by travellers within existing FEMA limits, and by visitors. Hallmarked gold carries its unique ID, so a sale shows on the [Chapter 13](/the-third-freedom/clean-money-trusted-public-life) asset register.
@@ -31,15 +31,15 @@
 -   **RBI's income from cash (estimate):** notes are a free loan to RBI. If all ₹40 lakh crore went to RBI's interest-paying deposit window (the standing deposit facility, at 5.25% after the October 2026 rate rise), RBI would pay about ₹2.1 lakh crore a year. The plan avoids this by absorbing the inflow first through offline e-rupee balances (which pay no interest), then a temporary rise in the cash reserve ratio (each 1 point on about ₹279 lakh crore of bank deposits, the October 2026 level, absorbs about ₹2.8 lakh crore at zero interest), and only last through the deposit window.
 -   **Revenue:** when every payment is digital, income and sales are easy to see, which is what lets the [Chapter 1](/the-third-freedom/tax-keep-what-you-earn) taxes stay low and flat. The transition surcharge exists to speed the move, not to raise money.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** printing and minting stop. Parliament amends RBI Act section 26 and the Coinage Act, 2011, lowers the cash-receipt limit to ₹10,000 and sets the 1% transition surcharge. Deposit windows open at every bank branch, post office and agent. Birth-to-account is switched on, re-KYC begins for about 13 crore dormant Jan Dhan accounts, and visitor wallets are issued at every international airport.
+**First:** printing and minting stop. Parliament amends RBI Act section 26 and the Coinage Act, 2011, lowers the cash-receipt limit to ₹10,000 and sets the 1% transition surcharge. Deposit windows open at every bank branch, post office and agent. Birth-to-account is switched on, re-KYC begins for about 13 crore dormant Jan Dhan accounts, and visitor wallets are issued at every international airport.
 
-**Year 2:** ₹500 and ₹200 notes end at month 18. Tap cards reach everyone without a phone, every merchant accepts UPI and tap cards, offline wallets are live on every bank app, and visitor wallets reach every seaport and land border. By month 24 every village has a signal ([Chapter 4](/the-third-freedom/digital-rails-for-every-citizen)); any district that fails its live-signal test gets satellite terminals and tap cards first.
+**Next:** ₹500 and ₹200 notes end. Tap cards reach everyone without a phone, every merchant accepts UPI and tap cards, offline wallets are live on every bank app, and visitor wallets reach every seaport and land border. Every village has a signal ([Chapter 4](/the-third-freedom/digital-rails-for-every-citizen)); any district that fails its live-signal test gets satellite terminals and tap cards first.
 
-**Year 3:** every district runs on digital payments for a full year before its notes end. At month 36 all notes and coins end, the deposit window closes, and the ₹10,000 rule and the surcharge lapse.
+**Then:** every district runs on digital payments for a full year before its notes end. All notes and coins end, the deposit window closes, and the ₹10,000 rule and the surcharge lapse.
 
-**From year 4:** the cash reserve ratio steps back down by 0.5 points a quarter as RBI replaces it with longer-term bond operations.
+**After that:** the cash reserve ratio steps back down by 0.5 points a quarter as RBI replaces it with longer-term bond operations.
 
 ## Guardrails
 
@@ -49,7 +49,7 @@
 -   **Small payments free:** zero merchant fee on all UPI, Aadhaar Pay and tap-card payments up to ₹2,000.
 -   **Fraud and refunds:** a disputed payment is held within 24 hours while it is checked; fraud reported within 3 days is refunded within 10 working days. A new payee is capped at ₹10,000 a day unless raised by biometric sign-in. Mule accounts are frozen within 2 hours of a police-portal flag.
 -   **Frozen accounts:** only the disputed amount is held. A lifeline of ₹10,000 a month stays spendable from money that was in the account before the disputed credit, unless a court orders otherwise. A freeze beyond 7 days needs a magistrate's order. A wrongful freeze pays the holder ₹1,000 a day, paid by the agency that asked for it.
--   **Deposit window:** every bank, post office and agent accepts notes and coins until month 36. A refusal costs the branch ₹1 lakh per case.
+-   **Deposit window:** every bank, post office and agent accepts notes and coins until the last ones retire. A refusal costs the branch ₹1 lakh per case.
 -   **Child accounts:** withdrawals need the biometric sign-in of both parents or the guardian, and transfers out are capped at ₹5,000 a month until age 10.
 -   **Visitor wallets:** KYC by passport and visa scan at entry; a balance cap of ₹5 lakh per visitor; conversion at the RBI reference rate plus at most a 1% spread; refund of any unspent balance within 7 days of exit. Loading and refunds carry no tax, because moving money is free of tax ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)).
 -   **RBI surplus:** the fall in RBI's surplus paid to the government stays under ₹50,000 crore a year, published quarterly by RBI.

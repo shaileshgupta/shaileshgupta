@@ -44,7 +44,7 @@ The civil service, meanwhile, has room to grow where it matters most. More than 
 | Outcome | Today | The new way |
 | --- | --- | --- |
 | Money spent on loss-making public companies | ₹18,055 crore a year, from 63 companies | Fully freed for other uses, once they are sold or closed |
-| Money raised from sales | ₹16,886 crore in 2025-26 | ₹4 lakh crore closed over 3 years (estimate) |
+| Money raised from sales | ₹16,886 crore in 2025-26 | ₹4 lakh crore (estimate) |
 | Time to sell a company | IDBI Bank: more than 4 years | A 120-day clock from bid invitation to signing |
 | Action on poor performance | About 122 officers compulsorily retired in 3 years | The bottom 10%, if below standard, get a 90-day improvement plan and a retest that decides renewal |
 | How senior posts are filled | More than 2,800 IAS, IPS and Forest Service posts vacant | Open competition for every post above entry grade, with pay and targets published |
@@ -70,9 +70,9 @@ The civil service, meanwhile, has room to grow where it matters most. More than 
 
 ## What success looks like
 
--   **Year 1:** the function test is published for every ministry, every new hire outside the armed forces, defence and intelligence joins on contract, and the first sales are launched.
--   **By year 2:** every ministry is rebuilt around its core, every permanent employee has received a fair offer to move to contract, and every office, from frontline staff to ministers, is on fixed plus variable pay.
--   **By year 3:** **₹4 lakh crore** of sales is closed, every remaining non-strategic company is in a live sale process, and pay-by-results local services are live in all 100 Smart Cities. The voluntary retirement window has closed, about **10%** of civil posts have been vacated by choice and abolished (estimate), and the wage bill falls every year after.
+-   **First:** the function test is published for every ministry, every new hire outside the armed forces, defence and intelligence joins on contract, and the first sales are launched.
+-   **Next:** every ministry is rebuilt around its core, every permanent employee has received a fair offer to move to contract, and every office, from frontline staff to ministers, is on fixed plus variable pay.
+-   **Then:** **₹4 lakh crore** of sales is closed, every remaining non-strategic company is in a live sale process, and pay-by-results local services are live in all 100 Smart Cities. The voluntary retirement window has closed, about **10%** of civil posts have been vacated by choice and abolished (estimate), and the wage bill falls every year after.
 -   **From then on:** the budget gains about **₹0.38 lakh crore a year** from lower interest and money redirected from loss-making companies (estimate).
 
 ## Guardrail ideas

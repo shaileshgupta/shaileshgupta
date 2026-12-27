@@ -22,13 +22,13 @@ And the grain cushion is deep. Our central stocks hold nearly **three times** th
 
 ## The big moves
 
-1.  **First, take Europe's list of approved farm chemicals as India's own.** Within 6 months the most hazardous pesticides, paraquat among them, give way to safer registered alternatives, named for every crop before the ban applies. By year 3 every pesticide and farm chemical not approved in the EU phases out, each with a registered safer alternative named for every crop use, and the companies that sold them buy back every unsold stock. Farmers switch with help already in this book: machines by the hour ([Chapter 11](/the-third-freedom/land-that-works-for-its-owner)), advice from Krishi Vigyan Kendras, and the [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance) transfer for any household under the line. Industrial chemicals in food plants and factories follow Europe's REACH lists of substances that need authorisation or face restriction.
+1.  **First, take Europe's list of approved farm chemicals as India's own.** The most hazardous pesticides, paraquat among them, give way to safer registered alternatives, named for every crop before the ban applies. Every pesticide and farm chemical not approved in the EU phases out, each with a registered safer alternative named for every crop use, and the companies that sold them buy back every unsold stock. Farmers switch with help already in this book: machines by the hour ([Chapter 11](/the-third-freedom/land-that-works-for-its-owner)), advice from Krishi Vigyan Kendras, and the [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance) transfer for any household under the line. Industrial chemicals in food plants and factories follow Europe's REACH lists of substances that need authorisation or face restriction.
     
-2.  **Next, start testing in the open.** We begin with the 100 most populous districts and reach every district by year 2, testing milk, oil, spices, sweets and vegetables every week. Any accredited lab can do the work at a published price, and every result appears on a public map within days.
+2.  **Next, start testing in the open.** We begin with the 100 most populous districts and reach every district, testing milk, oil, spices, sweets and vegetables every week. Any accredited lab can do the work at a published price, and every result appears on a public map within days.
     
 3.  **Then, make adulteration the easiest crime to catch and the costliest to commit.** Food fast-track courts decide cases within months, and the heaviest lawful penalties fall on those who knowingly cause harm. A citizen whose tip leads to a conviction shares in the fine.
     
-4.  **By year 3, hold every plate to Europe's standard.** Imported food meets European residue limits and traceability from the middle of year 2, the same rule as every import ([Chapter 7](/the-third-freedom/free-to-build)), and Indian food meets the same EU limits by year 3. Every residue test appears on the open public dashboard, and any farm that passes a public residue test can use one national "Tested Clean" label.
+4.  **Hold every plate to Europe's standard.** Imported food meets European residue limits and traceability, the same rule as every import ([Chapter 7](/the-third-freedom/free-to-build)), and Indian food meets the same EU limits. Every residue test appears on the open public dashboard, and any farm that passes a public residue test can use one national "Tested Clean" label.
     
 5.  **All along, move to organic at the pace the soil allows.** Volunteer blocks cut chemical use a quarter at a time, starting with the overuse that costs no yield. If yields dip, the block pauses while the soil rebuilds, and the whole transition waits whenever national grain stocks need it (Chapters 11 and 29).
     
@@ -41,9 +41,9 @@ And the grain cushion is deep. Our central stocks hold nearly **three times** th
 | Testing budget | Sized for about 1.7 lakh samples | About ₹800 crore a year, under 0.5% of the fertiliser subsidy (estimate) |
 | Results citizens can see | Yearly national totals | Every result on a public map within 72 hours, by shop and brand |
 | Speed of justice | 3,614 convictions in 3 years | Trials completed within 180 days in dedicated food courts |
-| Most toxic pesticides | Paraquat approved in India | Replaced within 6 months, with an alternative named for every use |
-| Farm chemicals Europe does not allow | Some of India's 318 registered pesticides, such as metiram and S-metolachlor | All phased out by year 3, with a safer alternative named for every crop use and EU residue limits on all food |
-| Farmland under organic methods | About 15 lakh hectares, around 1% | At least 1 crore hectares in the step-down by year 4 |
+| Most toxic pesticides | Paraquat approved in India | Replaced, with an alternative named for every use |
+| Farm chemicals Europe does not allow | Some of India's 318 registered pesticides, such as metiram and S-metolachlor | All phased out, with a safer alternative named for every crop use and EU residue limits on all food |
+| Farmland under organic methods | About 15 lakh hectares, around 1% | At least 1 crore hectares in the step-down |
 | Grain cushion | 604 lakh tonnes, nearly 3 times the norm | Kept at or above the 210 lakh tonne norm throughout |
 
 ## Proof it works
@@ -60,10 +60,10 @@ And the grain cushion is deep. Our central stocks hold nearly **three times** th
 
 ## What success looks like
 
--   **Year 1:** the most toxic pesticides and paraquat are replaced, the list of every pesticide not approved in the EU is published with a safer alternative named for each crop use, and weekly testing is live in the 100 most populous districts with a public results map.
--   **By year 2:** weekly testing runs in every district, food courts are running in every state, and EU-level rules apply to imports.
--   **By year 3:** every pesticide and farm chemical not approved in the EU is phased out, REACH lists apply to industrial chemicals in food plants and factories, and EU residue limits apply to Indian food as well as imports.
--   **By year 4:** the 25% step runs in volunteer blocks covering at least **1 crore hectares**, with yields published block by block each season. Organic area then grows as fast as yields allow.
+-   **First:** the most toxic pesticides and paraquat are replaced, the list of every pesticide not approved in the EU is published with a safer alternative named for each crop use, and weekly testing is live in the 100 most populous districts with a public results map.
+-   **Next:** weekly testing runs in every district, food courts are running in every state, and EU-level rules apply to imports.
+-   **Then:** every pesticide and farm chemical not approved in the EU is phased out, REACH lists apply to industrial chemicals in food plants and factories, and EU residue limits apply to Indian food as well as imports.
+-   **After that:** the 25% step runs in volunteer blocks covering at least **1 crore hectares**, with yields published block by block each season. Organic area then grows as fast as yields allow.
 
 ## Guardrail ideas
 

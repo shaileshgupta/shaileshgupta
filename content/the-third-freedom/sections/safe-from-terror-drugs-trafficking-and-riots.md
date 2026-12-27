@@ -63,10 +63,10 @@ Peace is worth protecting early too. A firm law can turn around the rise in comm
 
 ## What success looks like
 
--   **Year 1:** the Zero Tolerance Act and the Communal Violence (Prevention and Punishment) Act are passed, the special courts and 90-day clocks are notified, the riot victim fund is set up, and the police response-time standard is published.
--   **By year 2:** every new case, riot cases included, is tried within 90 days of the charge-sheet, and police response times are published live in every district.
--   **By year 3:** every container is scanned at every major port and integrated check post, and certified treatment centres operate in every district.
--   **By year 5:** scanning covers every minor port and land customs station, and quarterly NCRB data by state show convictions rising, communal riots falling and riot victims paid within 30 days.
+-   **First:** the Zero Tolerance Act and the Communal Violence (Prevention and Punishment) Act are passed, the special courts and 90-day clocks are notified, the riot victim fund is set up, and the police response-time standard is published.
+-   **Next:** every new case, riot cases included, is tried within 90 days of the charge-sheet, and police response times are published live in every district.
+-   **Then:** every container is scanned at every major port and integrated check post, and certified treatment centres operate in every district.
+-   **After that:** scanning covers every minor port and land customs station, and quarterly NCRB data by state show convictions rising, communal riots falling and riot victims paid within 30 days.
 
 ## Guardrail ideas
 

@@ -1,6 +1,6 @@
 **That India's future is a choice we make.** Everything in this book rests on decisions that can be made now, with tools India already has and ideas already proven. It calls for courage and clarity, and the path is open today.
 
-**That bold and disciplined belong together.** Every idea here comes with its cost, its timeline, its legal route and its guardrails. Ambition and discipline make each other stronger.
+**That bold and disciplined belong together.** Every idea here comes with its cost, its order of steps, its legal route and its guardrails. Ambition and discipline make each other stronger.
 
 **That the talent is already here.** India's future will be built by its own people: its young people, entrepreneurs, engineers, farmers and teachers, once the field is level and open.
 

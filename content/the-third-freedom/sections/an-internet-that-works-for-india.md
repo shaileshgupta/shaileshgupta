@@ -20,7 +20,7 @@ And Indian apps are rising. ShareChat and Moj turned operationally profitable in
 
 ## The big moves
 
-1.  **First, put the user in charge and end the endless short-video feed.** From the middle of year 2, no app may offer anyone in India, adult or child, an endless short-video feed picked by the platform. The rule is permanent and covers only the design. Every lawful video stays welcome. Video apps in India show the channels you follow, newest first with a clear end point, plus search, shared links, playlists and long videos. Every lawful video stays open to post, watch and share. One way is a short law modelled on the 2025 Online Gaming Act, with apps declaring compliance and independent labs checking at random.
+1.  **First, put the user in charge and end the endless short-video feed.** No app may offer anyone in India, adult or child, an endless short-video feed picked by the platform. The rule is permanent and covers only the design. Every lawful video stays welcome. Video apps in India show the channels you follow, newest first with a clear end point, plus search, shared links, playlists and long videos. Every lawful video stays open to post, watch and share. One way is a short law modelled on the 2025 Online Gaming Act, with apps declaring compliance and independent labs checking at random.
     
 2.  **At the same time, open the learning library.** DIKSHA and SWAYAM join into one free national library, mapped to the school, science and skills curricula (Chapters 15 and 29) and open to any app. A Creator Learning Fund pays creators for each learner who passes a skill check.
     
@@ -55,9 +55,9 @@ And Indian apps are rising. ShareChat and Moj turned operationally profitable in
 
 ## What success looks like
 
--   **Year 1:** the Online Feed Safety Act is passed, the open test is published, the first labs are accredited, the Creator Learning Fund is open, and every blocking order since January 2026 is in a searchable public register.
--   **By year 2:** the feed rule is in force, the national learning library is live with every curriculum mapped, data copies in India are complete, choice screens are on all new phones, and open messaging is live for apps with 5 crore or more users.
--   **By year 3:** audited watch time on endless short-video feeds in India is down at least 90%.
+-   **First:** the Online Feed Safety Act is passed, the open test is published, the first labs are accredited, the Creator Learning Fund is open, and every blocking order since January 2026 is in a searchable public register.
+-   **Next:** the feed rule is in force, the national learning library is live with every curriculum mapped, data copies in India are complete, choice screens are on all new phones, and open messaging is live for apps with 5 crore or more users.
+-   **Then:** audited watch time on endless short-video feeds in India is down at least 90%.
 
 ## Guardrail ideas
 

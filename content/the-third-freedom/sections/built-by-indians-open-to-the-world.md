@@ -10,7 +10,7 @@ Picture an oil cargo from the Gulf paid for in rupees, which the seller then inv
 
 I believe a confident nation welcomes capital from everywhere and keeps the steering wheel at home. In 1991 we opened our doors to the world, and it changed our economy. The next step is to make sure Indians control the companies they found, the causes they fund and the currency we trade in, while the world is invited to share in our growth. That is what Sovereignty first means to me.
 
-America, my benchmark for capitalism, shows how openness and control fit together. Its founders keep control through shares with extra votes, even after they list, and it screens foreign deals only for national security, on a fixed clock: 45 days to review, and 45 more only when a deal needs a closer look. India adopts the same approach within the first year and publishes how its clock compares.
+America, my benchmark for capitalism, shows how openness and control fit together. Its founders keep control through shares with extra votes, even after they list, and it screens foreign deals only for national security, on a fixed clock: 45 days to review, and 45 more only when a deal needs a closer look. India adopts the same approach and publishes how its clock compares.
 
 ## Why now
 
@@ -44,7 +44,7 @@ Indian giving is ready to lead. Foreign donations to Indian bodies came to about
 | Equity FDI that adopts the new format | Plain foreign ownership | 15% to 20%, about ₹83,400 crore to ₹1.11 lakh crore a year, restructured and kept (estimate) |
 | Decision on approval-route FDI | Case by case | Within 30 days, or approved by default |
 | Security review of a sensitive foreign deal | Case by case | 60 days at most, inside America's 45-day review plus 45-day investigation, with every decision time published |
-| Exports invoiced in rupees | 6.08% | At least 10% by year 3, saving exporters about ₹410 crore a year (estimate) |
+| Exports invoiced in rupees | 6.08% | At least 10%, saving exporters about ₹410 crore a year (estimate) |
 | Not-for-profit accounts | Old state laws with light disclosure | Public dashboard within 48 hours for every body above ₹1 crore |
 | Foreign giving to NGOs | About ₹18,580 crore a year, direct to recipients | Through the India Development Trust, by sector and district |
 
@@ -62,9 +62,9 @@ Indian giving is ready to lead. Foreign donations to Indian bodies came to about
 
 ## What success looks like
 
--   **Year 1:** the Indian control rule is notified for new investments, the 1-page conversion form for not-for-profits is live, and every approval and security-review time is published each quarter beside America's 45-day review clock.
--   **By year 2:** the India Development Trust is making grants, the EU deal is signed, Gulf negotiations are open, and the US agreement is concluded or its open issues are published.
--   **By year 3:** every not-for-profit above ₹1 crore is converted or filing openly, at least 10% of goods exports are invoiced in rupees, and rupee trade accounts are live with every trade-deal partner.
+-   **First:** the Indian control rule is notified for new investments, the 1-page conversion form for not-for-profits is live, and every approval and security-review time is published each quarter beside America's 45-day review clock.
+-   **Next:** the India Development Trust is making grants, the EU deal is signed, Gulf negotiations are open, and the US agreement is concluded or its open issues are published.
+-   **Then:** every not-for-profit above ₹1 crore is converted or filing openly, at least 10% of goods exports are invoiced in rupees, and rupee trade accounts are live with every trade-deal partner.
 
 ## Guardrail ideas
 

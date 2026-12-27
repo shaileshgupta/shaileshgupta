@@ -24,9 +24,9 @@ And guaranteed titles open credit. If just 5% of our plots raise an average loan
 
 1.  **First, give the job to one accountable leader.** A National Land and Law Records Mission, led by a tech czar of cabinet-minister rank with published targets, reports directly to the Prime Minister ([Chapter 12](/the-third-freedom/a-lean-state-that-delivers)). Land records are a state subject, so the mission works first with states that opt in, and then through one national law once land titles move to the Concurrent List ([Chapter 34](/the-third-freedom/locking-in-the-third-freedom)).
     
-2.  **Next, finish and join every record in 18 months.** Every remaining paper land, registration and revenue file is scanned and turned into structured data: owner, plot ID, area, any loan or claim on the land, and the linked court case. In the same period, every central and state law, rule and notification goes online as searchable text.
+2.  **Next, finish and join every record.** Every remaining paper land, registration and revenue file is scanned and turned into structured data: owner, plot ID, area, any loan or claim on the land, and the linked court case. In the same period, every central and state law, rule and notification goes online as searchable text.
     
-3.  **Then, bring the courts' records along by year 3.** Files of pending cases come first, ready for the AI courts ([Chapter 6](/the-third-freedom/justice-on-time)), and older records follow. The Supreme Court's e-Committee and each High Court set the deadlines, paid from the existing e-Courts budget brought forward.
+3.  **Then, bring the courts' records along.** Files of pending cases come first, ready for the AI courts ([Chapter 6](/the-third-freedom/justice-on-time)), and older records follow. The Supreme Court's e-Committee and each High Court set the deadlines, paid from the existing e-Courts budget brought forward.
     
 4.  **Throughout, let any certified firm do the work.** The mission publishes the record specification, a certification test and one fixed price per record, set from independent cost estimates. Any certified firm, large or small, takes work in any district and is paid once its records pass checks and a random audit, just as Aadhaar was built.
     
@@ -40,8 +40,8 @@ And guaranteed titles open credit. If just 5% of our plots raise an average loan
 | Records, maps and registration joined up | 84.32% of villages | Every village, joined to its plot ID and map |
 | Ownership updated on sale | Automatically in 17 states | Automatically in every state |
 | Strength of a land title | Presumptive, open to challenge | Final and guaranteed by the state after one window; a later valid claim is paid market value |
-| Court records digitised | 660 crore of about 3,100 crore pages | All of them by year 3, pending cases first |
-| Laws in one searchable place | Spread across many sources | Every central and state law, rule and notification, by year 2 |
+| Court records digitised | 660 crore of about 3,100 crore pages | All of them, pending cases first |
+| Laws in one searchable place | Spread across many sources | Every central and state law, rule and notification |
 | Credit against land | Limited by uncertain titles | About ₹3.7 lakh crore of new secured credit (estimate) |
 | How the guarantee is funded | Stamp duty and registration fees on every sale | 0.5% of property tax, about ₹2,350 crore a year (estimate); stamp duty abolished ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)) |
 
@@ -55,10 +55,10 @@ And guaranteed titles open credit. If just 5% of our plots raise an average loan
 
 ## What success looks like
 
--   **Year 1:** the mission is running in every state that has opted in, half of the remaining land records are scanned and structured, and the first states adopt the Land Titling Act.
--   **By the middle of year 2:** every land and revenue record is digital, every law is online as searchable text, and every pending court case file is scanned.
--   **By year 3:** every legacy court record is digital, every land record is joined to its plot ID and map, registration updates ownership automatically in every state, and at least 20 states have adopted the Act and are issuing guaranteed titles.
--   **By year 5:** guaranteed titles cover the whole country.
+-   **First:** the mission is running in every state that has opted in, half of the remaining land records are scanned and structured, and the first states adopt the Land Titling Act.
+-   **Next:** every land and revenue record is digital, every law is online as searchable text, and every pending court case file is scanned.
+-   **Then:** every legacy court record is digital, every land record is joined to its plot ID and map, registration updates ownership automatically in every state, and at least 20 states have adopted the Act and are issuing guaranteed titles.
+-   **After that:** guaranteed titles cover the whole country.
 
 ## Guardrail ideas
 
@@ -74,6 +74,6 @@ And guaranteed titles open credit. If just 5% of our plots raise an average loan
 
 **A:** Every claim counts, under one rule for all, and I think this is the most important question to ask. During the window, every forest village holds a gram sabha meeting where families file customary and Forest Rights Act claims together, with help on the spot, and anyone can also file at any tehsil or online. The same clocks apply to all. If a valid claim surfaces later, it is honoured: the claimant is paid market value from the Title Guarantee Fund, quickly and in full.
 
-**Q:** How do court records get done in three years?
+**Q:** How do so many court records get done?
 
-**A:** By starting with what matters most. Pending case files come first, by month 18, so the courts benefit early. Our IT and business-process industry can field the roughly 25,000 operators needed, and the work is paid from the existing e-Courts budget.
+**A:** By starting with what matters most. Pending case files come first, so the courts benefit early. Our IT and business-process industry can field the roughly 25,000 operators needed, and the work is paid from the existing e-Courts budget.

@@ -35,7 +35,7 @@ Faster trials also free our prisons. Undertrials make up **74%** of all prisoner
 
 | Outcome | Today | The new way |
 | --- | --- | --- |
-| Police strength | About 120 per lakh people; about 6.2 lakh posts vacant | Every sanctioned post filled by year 4 |
+| Police strength | About 120 per lakh people; about 6.2 lakh posts vacant | Every sanctioned post filled |
 | How constables are hired | Different rules in each state | One open merit exam with army-standard fitness |
 | Staying fit | Rules differ from state to state | A test every six months for every rank, a yearly medical, and pass rates published by district |
 | Security trials | 252 convictions from over 6,500 anti-terror arrests in 2018 to 2022 | Trials finished within 90 days of a full charge-sheet, appeal within 90 days |
@@ -56,10 +56,10 @@ Faster trials also free our prisons. Undertrials make up **74%** of all prisoner
 
 ## What success looks like
 
--   **Year 1:** every vacancy is advertised under one open merit exam, every serving officer takes the first six-monthly fitness test, every station CCTV is working, and existing NIA and UAPA courts are designated as special courts with the 90-day rule.
--   **By year 2:** every frontline officer wears a body camera, complaints authorities work in every state, the Intelligence Act is passed and the parliamentary committee is sitting.
--   **By year 3:** at least 80% of vacancies are filled, at least 95% of officers pass every fitness test, and promotion depends on it.
--   **By year 4:** every sanctioned post is filled, and a quarterly dashboard per state shows vacancies, fitness pass rates, conviction rates and complaints closed.
+-   **First:** every vacancy is advertised under one open merit exam, every serving officer takes the first six-monthly fitness test, every station CCTV is working, and existing NIA and UAPA courts are designated as special courts with the 90-day rule.
+-   **Next:** every frontline officer wears a body camera, complaints authorities work in every state, the Intelligence Act is passed and the parliamentary committee is sitting.
+-   **Then:** at least 80% of vacancies are filled, at least 95% of officers pass every fitness test, and promotion depends on it.
+-   **After that:** every sanctioned post is filled, and a quarterly dashboard per state shows vacancies, fitness pass rates, conviction rates and complaints closed.
 
 ## Guardrail ideas
 
@@ -73,9 +73,9 @@ Faster trials also free our prisons. Undertrials make up **74%** of all prisoner
 
 **Q:** Police is a State subject. How do the states gain?
 
-**A:** States come out ahead. They keep full command of their forces and gain better-trained, better-paid police. Standards travel through a model law and grants, willing states can ask Parliament to legislate for them from the first year, and [Chapter 34](/the-third-freedom/locking-in-the-third-freedom) makes police a shared Concurrent subject.
+**A:** States come out ahead. They keep full command of their forces and gain better-trained, better-paid police. Standards travel through a model law and grants, willing states can ask Parliament to legislate for them at once, and [Chapter 34](/the-third-freedom/locking-in-the-third-freedom) makes police a shared Concurrent subject.
 
 **Q:** How does India hire over 6 lakh people and keep quality high?
 
-**A:** By holding the bar fixed and filling posts in steps over four years. The national cut-off stays high, probation lasts 2 years, and extra academy seats come from army and central-force training centres.
+**A:** By holding the bar fixed and filling posts in steps. The national cut-off stays high, probation lasts 2 years, and extra academy seats come from army and central-force training centres.
 

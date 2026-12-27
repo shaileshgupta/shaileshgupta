@@ -30,7 +30,7 @@ And the world is ready to visit. We welcomed **99.5 lakh** foreign tourists in 2
     
 4.  **Alongside, one national core in every school of every faith.** A National School Standards Act, under the Concurrent List entry on education, asks every institution that is a child's main school, from government and private schools to madrasas, pathshalas, gurukuls, convents and seminaries, to teach this daily core and sit the national tests. Deleting Section 1(5) of the RTE Act gives every child aged 6 to 14 the same right to the same education, and every child earns a board- or UGC-recognised certificate that carries full value.
     
-5.  **Faith teaching flourishes beside it, with a smooth two-year move.** Any school teaches religion, scripture or traditional knowledge outside core hours and at weekends, and minority schools keep full control of admissions, management, staff, language and faith teaching. Each institution adopts the core within two years or becomes a supplementary school whose pupils join a nearby school for the day, faith-school teachers can qualify through a short certified course, and the AI tutor reaches every school.
+5.  **Faith teaching flourishes beside it, with a smooth two-year move.** Any school teaches religion, scripture or traditional knowledge outside core hours and at weekends, and minority schools keep full control of admissions, management, staff, language and faith teaching. Each institution adopts the core or becomes a supplementary school whose pupils join a nearby school for the day, faith-school teachers can qualify through a short certified course, and the AI tutor reaches every school.
     
 6.  **After school, open universities and let results speak.** Any institution can register online by filing a disclosure, foreign campuses included. Each one publishes audited job outcomes, checked against EPFO and bank data ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)), and student loans follow the best results.
     
@@ -41,7 +41,7 @@ And the world is ready to visit. We welcomed **99.5 lakh** foreign tourists in 2
 
 | Outcome | Today | The new way |
 | --- | --- | --- |
-| Class 3 children who can subtract | 33.7% in rural India | 50% within 3 years |
+| Class 3 children who can subtract | 33.7% in rural India | 50% |
 | Maths and science in faith schools | Optional where the RTE exemption applies | Every main school teaches the full core every day, and faith teaching and minority control are kept in full |
 | Daily maths, science and coding | Varies by school | 60 minutes of maths a day, plus 30 minutes each of science and coding from class 3 |
 | A personal tutor | For families who can pay | For every child, in 22 languages, at about ₹100 a year (estimate) |
@@ -64,11 +64,11 @@ And the world is ready to visit. We welcomed **99.5 lakh** foreign tourists in 2
 
 ## What success looks like
 
--   **Year 1:** the daily STEM timetable is notified, NCERT lessons are released, the National School Standards Bill is introduced, the university disclosure portal is live, and the Talent Visa is open.
--   **By year 2:** the AI tutor is live in all 22 languages, the first 50 lakh classroom phones are in use, and the first national test results and audited university outcomes are public.
--   **By year 3:** 1.5 crore classroom phones are in use, and every school that is a child's main school, faith schools included, teaches the full core, or its pupils have a confirmed seat in a nearby school.
--   **By year 4:** class 3 maths scores are up by at least 5 points.
--   **By year 5:** class 3 subtraction reaches 50%, and results by school type show children in faith schools closing the gap.
+-   **First:** the daily STEM timetable is notified, NCERT lessons are released, the National School Standards Bill is introduced, the university disclosure portal is live, and the Talent Visa is open.
+-   **Next:** the AI tutor is live in all 22 languages, the first 50 lakh classroom phones are in use, and the first national test results and audited university outcomes are public.
+-   **Then:** 1.5 crore classroom phones are in use, and every school that is a child's main school, faith schools included, teaches the full core, or its pupils have a confirmed seat in a nearby school.
+-   **After that:** class 3 maths scores are up by at least 5 points.
+-   **In time:** class 3 subtraction reaches 50%, and results by school type show children in faith schools closing the gap.
 
 ## Guardrail ideas
 

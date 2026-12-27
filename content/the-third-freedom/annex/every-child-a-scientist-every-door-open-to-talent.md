@@ -48,7 +48,7 @@
 14.  **Faith teaching as an extra.** Any school may teach religion, scripture or traditional knowledge outside core hours or at weekends. Article 28 already bars religious instruction in wholly state-funded schools; that stays.
 15.  **Close the gap in the RTE Act.** Section 1(5) is deleted, so every child aged 6 to 14 has the same right to the same education wherever they study.
 16.  **Minority rights stay whole.** Minority schools keep full control of admissions, management, staff, the language of instruction and faith teaching. Only the minimum core curriculum and testing are set.
-17.  **Transition within 2 years of the Act.** Each institution either adopts the core curriculum or becomes a supplementary school, and its pupils join a nearby school for the school day. Teachers come from the same pool and training as item 6. Serving faith-school teachers can qualify to teach core subjects through a 6-month certified course.
+17.  **A supported transition.** Each institution either adopts the core curriculum or becomes a supplementary school, and its pupils join a nearby school for the school day. Teachers come from the same pool and training as item 6. Serving faith-school teachers can qualify to teach core subjects through a 6-month certified course.
 18.  **Recognised qualifications.** Only board- or UGC-recognised qualifications count for jobs and further study, as the 2024 judgment holds.
 
 ## Cost and return
@@ -57,13 +57,13 @@
 -   **Classroom phones (estimate):**
     -   About 6 crore government-school students in classes 3 to 8 share devices 4 to 1, which needs 1.5 crore phones. At about ₹5,000 each, the one-time cost is ₹7,500 crore.
     -   The phones are the low-cost model from the [Chapter 4](/the-third-freedom/digital-rails-for-every-citizen) line, made in India to an open spec. In school they are locked to learning. Any certified maker supplies at the published price and is paid per verified delivery.
-    -   Delivery is phased with teacher training: 50 lakh by the end of year 2 and 1.5 crore by the end of year 3.
+    -   Delivery is phased with teacher training: 50 lakh phones first, then the full 1.5 crore.
     -   Late delivery costs 1% of order value per week.
 -   **Census tests (estimate):** 3 grades × about 2.5 crore children × ₹50 = ₹375 crore a year.
 -   **Maths specialists (estimate):** about 1.5 lakh cluster specialists × ₹6 lakh a year = ₹9,000 crore a year. Online teacher training is a small extra cost.
 -   **Totals (estimate):**
 
-| Item | Peak year, year 3 (₹ crore) | After that (₹ crore a year) |
+| Item | Peak year (₹ crore) | After that (₹ crore a year) |
 | --- | --- | --- |
 | AI tutor | 2,470 | 2,470 |
 | Classroom phones | 7,500 | about 1,900 (replacement over 4 years) |
@@ -74,21 +74,21 @@
 | **Total** | **about 24,000** (₹2,470 + ₹7,500 + ₹4,000 + ₹375 + ₹9,000 crore, plus training) | **about 18,000** (₹2,470 + ₹1,900 + ₹4,000 + ₹375 + ₹9,000 crore) |
 
 -   **Core-subject teachers in faith schools (estimate):** about 50,000 institutions needing core-subject teachers (basis: UP's roughly 25,000 madrasas plus faith schools elsewhere) × 2 teachers × ₹4 lakh a year = **₹4,000 crore a year**, included in the totals above. The AI tutor and national digital textbooks add no cost per school.
--   **The peak year** is paid from the net subsidy saving in [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance): after this ₹24,000 crore and a ₹10,000 crore welfare reserve, about ₹2.26 lakh crore remains. Phones delivered in year 2 bring part of this cost forward.
+-   **The peak year** is paid from the net subsidy saving in [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance): after this ₹24,000 crore and a ₹10,000 crore welfare reserve, about ₹2.26 lakh crore remains. Phones delivered early bring part of this cost forward.
 -   **After that** it is a standing line in the education budget, paid from the larger steady-state saving in [Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance).
 -   **Return from students who stay (estimate):** if 10% of the 18 lakh students abroad study in India, 1.8 lakh students × about ₹20 lakh each (an assumed total cost of a degree abroad) = ₹36,000 crore kept in India.
 -   **Return from tourism (estimate):** 20 lakh extra visitors × about ₹1.2 lakh spent each = ₹24,000 crore a year in foreign exchange, plus hotel and transport jobs.
 -   **Return from one core in every school:** lakhs of children gain the maths and science that open skilled jobs and raise lifetime earnings, and faith schools keep their pupils and their mission.
 
-## Timeline
+## Order of work
 
-**Year 1, work begins:** the daily STEM timetable is notified, NCERT releases scripted lessons, and maths specialists are recruited. The AI-tutor spec, certification test and API standard are published, and pilots run in the first languages. The RTE Act amendment (including the deletion of Section 1(5)), the National School Standards Bill and the UGC Act Section 22 amendment are tabled. The core curriculum standard is published, and every institution that is a child's main school is listed, using the UDISE+ school census and state madrasa and pathshala boards. The university disclosure portal goes live, and the Talent Visa and visa-free country list are notified.
+**First:** the daily STEM timetable is notified, NCERT releases scripted lessons, and maths specialists are recruited. The AI-tutor spec, certification test and API standard are published, and pilots run in the first languages. The RTE Act amendment (including the deletion of Section 1(5)), the National School Standards Bill and the UGC Act Section 22 amendment are tabled. The core curriculum standard is published, and every institution that is a child's main school is listed, using the UDISE+ school census and state madrasa and pathshala boards. The university disclosure portal goes live, and the Talent Visa and visa-free country list are notified.
 
-**Year 2:** the Acts are in force. The AI tutor is live in all 22 languages, and 50 lakh classroom phones are delivered. The first census tests give a baseline, bottom-10% schools start their 90-day plans, and the first audited university outcome tables are published.
+**Next:** the Acts are in force. The AI tutor is live in all 22 languages, and 50 lakh classroom phones are delivered. The first census tests give a baseline, bottom-10% schools start their 90-day plans, and the first audited university outcome tables are published.
 
-**Year 3:** 1.5 crore classroom phones are delivered. Every listed institution teaches the full core curriculum, or its pupils are placed in a nearby school, and every child in classes 3, 5 and 8 sits the national tests. Schools that fail their re-test move to new management.
+**Then:** 1.5 crore classroom phones are delivered. Every listed institution teaches the full core curriculum, or its pupils are placed in a nearby school, and every child in classes 3, 5 and 8 sits the national tests. Schools that fail their re-test move to new management.
 
-**Years 4 and 5:** class 3 maths is up at least 5 points on the baseline by year 4, and class 3 subtraction rises from 33.7% to 50% by year 5.
+**After that:** class 3 maths is up at least 5 points on the baseline, and class 3 subtraction rises from 33.7% to 50%.
 
 ## Guardrails
 
@@ -105,7 +105,7 @@
 
 ## What this depends on
 
-Learning gains need 3 to 5 years of daily practice, so the turnaround shows from about year 4, once every policy step is in place. Article 21A makes schooling free for every child aged 6 to 14, so government-school fees stay zero.
+Learning gains need 3 to 5 years of daily practice, so the turnaround shows only after every policy step is in place. Article 21A makes schooling free for every child aged 6 to 14, so government-school fees stay zero.
 
 Closing schools because of their religion, or taking over the management of a minority school, would breach Articles 25 to 30 and is not proposed. The 2014 ruling keeps minority schools outside the RTE Act until a larger bench decides otherwise, so the plan relies on a separate standards-only law, which the courts have consistently allowed.
 
