@@ -5,11 +5,11 @@
     -   **Holding public money** (insured deposits or customer wallet balances) carries three hard rules: capital, KYC and a daily data feed to RBI. KYC is met by checking the person's KYC credential ([Chapter 4](/the-third-freedom/digital-rails-for-every-citizen)), done once and checked for ₹1 or less.
     -   **Everything else** (payment apps that hold no balances, lending marketplaces, wealth tools) runs on "observe and punish". Anything is allowed unless it is on a public **banned list of about 20 practices**, which replaces approval in advance.
 3.  **Punish after the fact, heavily.** Fines of up to **3 times the gain or 5% of turnover**, a lifetime ban for a promoter or chief executive found to have committed fraud, and licence cancellation within 30 days for any proven KYC fraud. An amendment to the Banking Regulation Act sets these penalties and routes appeals to the Securities Appellate Tribunal (SAT). Until it passes, RBI uses its existing powers to issue directions and impose penalties.
-4.  **Cooperative fold-in.** Every urban, state and district cooperative bank must either:
+4.  **Cooperative fold-in.** RBI sets one fixed window and publishes its closing date. Within it, every urban, state and district cooperative bank must either:
     -   (a) meet the small-finance-bank capital norm (capital adequacy of 15% or more) with gross bad loans of 6% or less; or
     -   (b) merge with, or sell itself to, a DIB, a small finance bank or a commercial bank.
 
-A bank that has done neither by the published date is placed in a compulsory amalgamation scheme under section 45 of the Banking Regulation Act, prepared by RBI and sanctioned by the Central Government. That power has applied to cooperative banks since the 2020 amendment and needs no state approval. A bank that finds no acquirer is wound up, with deposit insurance paid within 90 days. Village credit societies (PACS) stay on as lending agents of the merged banks.
+A bank that has done neither by the closing date is placed in a compulsory amalgamation scheme under section 45 of the Banking Regulation Act, prepared by RBI and sanctioned by the Central Government. That power has applied to cooperative banks since the 2020 amendment and needs no state approval. A bank that finds no acquirer is wound up, with deposit insurance paid within 90 days. Village credit societies (PACS) stay on as lending agents of the merged banks.
 
 5.  **Deposit insurance priced by risk.** Every deposit-taker pays a premium of 12 to 20 paise per ₹100 of insured deposits a year, reset each quarter from the daily data feed (capital, bad loans, growth and KYC findings). New entrants start at 16 paise and move after 4 quarters of data. The scale is published and is the same for every bank.
 
@@ -27,7 +27,7 @@ A bank that has done neither by the published date is placed in a compulsory ama
 
 **First:** RBI notifies the DIB licence criteria and the banned list under section 22 of the Banking Regulation Act, and the first licences follow. The amendment on penalties, SAT appeals and risk-based premiums is tabled. The fold-in order is issued, every cooperative bank files a capital and bad-loan report within 90 days, and forensic audits start with the banks that fail either test. The SupTech daily feed begins with the largest banks.
 
-**Next:** the amendment is in force, the daily feed covers every bank, and most cooperative banks convert or merge by choice. At year end the voluntary route closes, and RBI places every remaining failing bank in a section 45 amalgamation scheme.
+**Next:** the amendment is in force, the daily feed covers every bank, and most cooperative banks convert or merge by choice. When RBI's window closes, RBI places every remaining failing bank in a section 45 amalgamation scheme.
 
 **Then:** every cooperative bank is converted, merged or wound up, and DIBs have opened accounts for at least 5 crore previously unbanked or dormant users ([Chapter 2](/the-third-freedom/every-rupee-digital)). The banned list is reviewed and enforcement statistics are published every year.
 

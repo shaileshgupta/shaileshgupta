@@ -134,7 +134,7 @@
       "part": "part-i",
       "annex": "banks-for-builders-safety-for-savers",
       "dek": "New digital banks get a licence decision within 30 days, and weak cooperative banks join stronger ones. Five crore more people get a working bank account.",
-      "words": 1418
+      "words": 1421
     },
     {
       "slug": "digital-rails-for-every-citizen",
@@ -326,7 +326,7 @@
       "part": "part-iv",
       "annex": "machines-made-in-india",
       "dek": "India makes its own machine tools, robots and chips, with six cities built around these industries. India's first commercial chip plant opens, and about 1 lakh people get direct jobs.",
-      "words": 2057
+      "words": 2055
     },
     {
       "slug": "energy-power-made-in-india",
@@ -381,7 +381,7 @@
       "part": "part-iv",
       "annex": "space-open-the-sky",
       "dek": "ISRO explores, while Indian companies build satellites and launch rockets. The goal is 30 launches a year, and public satellite pictures are free for anyone to use.",
-      "words": 883
+      "words": 882
     },
     {
       "slug": "life-sciences-cures-made-in-india",
@@ -414,7 +414,7 @@
       "part": "part-iv",
       "annex": "quantum-ready-before-it-arrives",
       "dek": "India protects its payments and secrets well ahead of the first powerful quantum computers. Defence, UPI and Aadhaar change over first, and Indian quantum sensors go into use.",
-      "words": 795
+      "words": 791
     },
     {
       "slug": "a-liveable-india",
@@ -445,7 +445,7 @@
       "part": "part-v",
       "annex": "moving-a-billion-people",
       "dek": "Each big city region gets one transport authority and a 100-year plan. One tap pays for every metro, suburban train and city bus, and road deaths halve.",
-      "words": 1562
+      "words": 1560
     },
     {
       "slug": "people-and-society",
@@ -593,7 +593,7 @@
         "title": "Banks for Builders, Safety for Savers",
         "chapter": "banks-for-builders-safety-for-savers",
         "number": 3,
-        "words": 1451
+        "words": 1459
       },
       {
         "slug": "digital-rails-for-every-citizen",
@@ -773,7 +773,7 @@
         "title": "Space: Open the Sky",
         "chapter": "space-open-the-sky",
         "number": 23,
-        "words": 693
+        "words": 692
       },
       {
         "slug": "life-sciences-cures-made-in-india",
@@ -782,7 +782,7 @@
         "title": "Life Sciences: Cures Made in India",
         "chapter": "life-sciences-cures-made-in-india",
         "number": 24,
-        "words": 789
+        "words": 787
       },
       {
         "slug": "materials-of-tomorrow",
@@ -800,7 +800,7 @@
         "title": "Quantum: Ready Before It Arrives",
         "chapter": "quantum-ready-before-it-arrives",
         "number": 26,
-        "words": 649
+        "words": 647
       },
       {
         "slug": "clean-air-for-every-lung",
@@ -818,7 +818,7 @@
         "title": "Moving a Billion People",
         "chapter": "moving-a-billion-people",
         "number": 28,
-        "words": 2407
+        "words": 2397
       },
       {
         "slug": "a-hand-up-and-an-equal-chance",

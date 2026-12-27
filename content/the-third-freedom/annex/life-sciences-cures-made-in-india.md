@@ -21,7 +21,7 @@
 
 -   **Yearly cost before any success payment:** ₹4,000 crore ÷ 5 + ₹200 crore = about ₹1,000 crore.
 -   **Who pays:** the Department of Biotechnology, the Department of Health Research and the Research, Development and Innovation Fund, from sanctioned money. Purchase promises are published as contingent commitments in the budget. Nothing is added to the [Chapter 1](/the-third-freedom/tax-keep-what-you-earn) balance.
--   **Return:** the government's goal is a bioeconomy of $300 billion by 2030. For patients, each year of faster access to a working tuberculosis vaccine could save many thousands of lives.
+-   **Return:** the government's goal is a bioeconomy of $300 billion. For patients, each year of faster access to a working tuberculosis vaccine could save many thousands of lives.
 
 ## Order of work
 

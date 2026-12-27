@@ -10,7 +10,7 @@ That is why this chapter begins with protection. After that comes the exciting p
 
 New locks are ready. In August 2024 the United States published the first official standards for encryption that is designed to resist quantum computers.
 
-India has a mission. The National Quantum Mission, approved in 2023 with **₹6,003 crore** up to 2031, has four research hubs, and Indian teams have begun to show small working machines.
+India has a mission. The National Quantum Mission, approved in 2023 with **₹6,003 crore**, has four research hubs, and Indian teams have begun to show small working machines.
 
 And we have more to protect than most. No other country runs so much of daily life, from groceries to pensions, on a single set of digital rails.
 
@@ -36,7 +36,7 @@ And we have more to protect than most. No other country runs so much of daily li
 | Quantum sensors | Laboratory work | In use at sea, on railways and in mineral search |
 | Access to quantum computers | A few research groups | Any student or startup, by booking |
 | Funding | By project proposal | By milestone, checked by outside experts |
-| Cost to the public | National Quantum Mission, ₹6,003 crore to 2031 | About ₹400 crore a year more for changing public locks (estimate), from existing IT budgets |
+| Cost to the public | National Quantum Mission, ₹6,003 crore | About ₹400 crore a year more for changing public locks (estimate), from existing IT budgets |
 
 ## Proof it works
 

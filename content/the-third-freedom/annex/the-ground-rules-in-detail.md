@@ -336,9 +336,9 @@ India's best companies deliver very large projects at speed and with control. Re
     -   **Ch18 (sector cities):** US research clusters such as Silicon Valley.
     -   **Ch19 (energy):** the EU Euro 7 vehicle standard, including brake-dust limits and minimum battery life.
     -   **Ch20 (built right):** the Eurocodes for structural design.
-    -   **Ch21 (clean air):** the EU Ambient Air Quality Directive 2030 limits.
-    -   **Ch22 (mobility):** the EU road-safety path, halving road deaths in a decade on the way to Vision Zero.
-    -   **Ch24 (safe food):** EU pesticide approvals, EFSA maximum residue limits and REACH for chemicals.
+    -   **Ch27 (clean air):** the EU Ambient Air Quality Directive 2030 limits.
+    -   **Ch28 (mobility):** the EU road-safety path, halving road deaths in a decade on the way to Vision Zero.
+    -   **Ch30 (safe food):** EU pesticide approvals, EFSA maximum residue limits and REACH for chemicals.
 4.  **Phase in step by step.** Work on each benchmark starts within the first year, and it is adopted wherever the change is in India's own hands. Where it takes longer, such as building plants, labs or networks, the chapter publishes a dated path to close the gap.
 5.  **Publish the gap every year.** Every year, each ministry publishes, for each benchmark, where India stands, where the European or American level stands, and the date the remaining gap closes. The report sits on the [Chapter 14](/the-third-freedom/leaders-who-run-their-areas-like-ceos) scorecard.
 

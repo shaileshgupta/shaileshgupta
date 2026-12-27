@@ -6,7 +6,7 @@
 4.  **A buying rule.** No government contract accepts software that cannot switch encryption methods without being rebuilt.
 5.  **Sensor trials.** Yearly trial windows for quantum clocks, gravity sensors and magnetometers on ships, trains, survey aircraft and in hospitals. A product that passes gets an order on [Chapter 17](/the-third-freedom/defence-startups-built-in-india-proven-in-the-field)'s rule.
 6.  **Computing time.** The four hubs run one booking portal for Indian and foreign machines. Students book free, within a limit; firms pay the published price.
-7.  **Milestones for machines.** The mission's own goal of 50 to 1,000 physical qubits by 2031 stays. Money is released against published steps in error rate and useful tasks, because the count of qubits alone says little.
+7.  **Milestones for machines.** The mission's own goal of 50 to 1,000 physical qubits stays. Money is released against published steps in error rate and useful tasks, because the count of qubits alone says little.
 8.  **People and parts.** 2,000 doctoral and post-doctoral places over 5 years, and first orders for Indian cooling systems, lasers and control electronics.
 
 ## Cost and return

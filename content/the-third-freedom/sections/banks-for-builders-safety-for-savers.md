@@ -26,7 +26,7 @@ And new banks create work where it is needed most. Digital bank agent networks c
     
 2.  **Next, put firm rules where your money sits, and freedom everywhere else.** Anyone holding deposits or wallet balances meets three hard rules: capital, KYC and a daily data feed to RBI. Payment apps, lending marketplaces and wealth tools that leave balances with a bank may do anything outside a short public list of banned practices. KYC is checked once, through each person's KYC credential ([Chapter 4](/the-third-freedom/digital-rails-for-every-citizen)).
     
-3.  **Then, fold every weak cooperative bank into a stronger one.** Each cooperative bank has two years either to meet small-finance-bank standards or to join a digital bank, a small finance bank or a commercial bank. RBI's existing amalgamation power completes the rest. Village credit societies stay on as local agents, so members keep the faces they know.
+3.  **Then, fold every weak cooperative bank into a stronger one.** RBI sets a fixed window, and within it each cooperative bank either meets small-finance-bank standards or joins a digital bank, a small finance bank or a commercial bank. RBI's existing amalgamation power completes the rest. Village credit societies stay on as local agents, so members keep the faces they know.
     
 4.  **Alongside, enforce swiftly after the fact.** Heavy penalties replace slow approvals, for example fines linked to the gain or to turnover, and a lifetime ban for a promoter found to have committed fraud. A dedicated enforcement wing decides within weeks, with appeals to the Securities Appellate Tribunal.
     

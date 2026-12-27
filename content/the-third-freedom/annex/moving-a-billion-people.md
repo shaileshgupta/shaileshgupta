@@ -75,7 +75,7 @@
 -   **Honest forecasts come first.** Most Indian metro systems carry 25% to 35% of their projected riders, and the Delhi Airport Express drew about 20,000 riders a day at first against 42,000 projected. Plans need honest forecasts and strong feeders from the start.
 -   **Private concessions work best with a clear split of risk.** The private concessionaire of the Delhi Airport Express handed the line back to Delhi Metro in 2013 after structural problems. Certified builders at the rate card, with bonds and warranties, and private operators on service contracts keep each risk with the party that can manage it.
 -   **Value capture rises and falls with property markets.** Development rights sell for more in large, growing cities and in good years, so smaller regions will rely more on capital budgets.
--   **High-speed rail fits the busiest routes.** At about ₹213 crore per km (estimate), it suits only the densest city pairs; the first section of Mumbai to Ahmedabad is expected to open in August 2027, years after its first target.
+-   **High-speed rail fits the busiest routes.** At about ₹213 crore per km (estimate), it suits only the densest city pairs; the first, Mumbai to Ahmedabad, is now being built.
 -   **States share some control.** Many regions have authorities on paper with little power; the Act and the grants have to make the authority the one owner of the plan.
 -   **Early corridors cost least.** Reserving them now is cheapest; where a city is already dense, tunnels and elevated lines cost more.
 

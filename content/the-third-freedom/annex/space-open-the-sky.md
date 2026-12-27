@@ -18,7 +18,7 @@
 | Regulator | 300 specialists and systems | 150 |
 
 -   **Who pays:** the existing budget of the Department of Space. The approved Gaganyaan, station and new-rocket programmes keep their own sanctioned money. Nothing is added to the [Chapter 1](/the-third-freedom/tax-keep-what-you-earn) balance.
--   **Return (government goal):** a space economy of $44 billion by 2033, from about $8 billion today, with a rising share of exports.
+-   **Return (government goal):** a space economy of $44 billion, up from about $8 billion today, with a rising share of exports.
 -   **Private money:** IN-SPACe's ₹1,000 crore venture fund and the bio and space share of the [Chapter 16](/the-third-freedom/backing-indias-builders) fund bring in private investors.
 
 ## Order of work

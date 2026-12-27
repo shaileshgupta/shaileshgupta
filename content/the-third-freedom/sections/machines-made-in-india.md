@@ -16,7 +16,7 @@ The machines that make machines tell the same story. India bought about **₹31,
 
 Robots show how far we can go. Korea runs about **1,220** industrial robots for every 10,000 factory workers, the highest in the world. India installed a record **9,120** robots in 2024, the sixth most in the world, and with a stock of about 52,570 beside the world's largest workforce, there is a long runway ahead.
 
-The strategic sectors are ready for the same push. Our two defence corridors drew commitments of about **₹74,756 crore**, and about **15%** is on the ground so far. Lifting that to 40% adds about ₹18,700 crore of real investment (estimate), and the space economy alone is projected to reach **$44 billion by 2033**.
+The strategic sectors are ready for the same push. Our two defence corridors drew commitments of about **₹74,756 crore**, and about **15%** is on the ground so far. Lifting that to 40% adds about ₹18,700 crore of real investment (estimate), and the space economy alone is projected to reach **$44 billion**.
 
 And we have already started on chips. The India Semiconductor Mission's **₹76,000 crore** programme has approved India's first commercial fab, the **₹91,000 crore** Tata and PSMC plant at Dholera, and Micron's assembly and test plant at Sanand began production in February 2026. Now we turn a start into an industry.
 

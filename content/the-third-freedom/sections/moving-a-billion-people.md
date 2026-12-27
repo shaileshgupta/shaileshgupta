@@ -16,7 +16,7 @@ Our railways are ready for their next leap. The busiest 16% of track carries **4
 
 Safer roads give lives back. Safe streets and good public transport can save many: more than **1.7 lakh** people died on our roads in 2023.
 
-And the skies are opening. India has gone from **74** airports in 2014 to **160**, with a goal of 350 to 400 by 2047. Reserving each rail link now, while the land is free, costs far less than later.
+And the skies are opening. India has gone from **74** airports in 2014 to **160**, with a goal of 350 to 400. Reserving each rail link now, while the land is free, costs far less than later.
 
 ## The big moves
 

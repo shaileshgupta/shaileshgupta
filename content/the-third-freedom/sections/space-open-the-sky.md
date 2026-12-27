@@ -10,7 +10,7 @@ I believe ISRO should do what only ISRO can do: explore. Building the hundredth 
 
 The talent has already moved. India has about **440** space startups. In 2022 Skyroot flew the first privately built Indian rocket, and in 2024 Agnikul flew one with a 3D-printed engine.
 
-The market is large, and our share is small. India holds about **2%** of the world's space economy. The government's own goal is **$44 billion** by 2033.
+The market is large, and our share is small. India holds about **2%** of the world's space economy. The government's own goal is **$44 billion**.
 
 And the cost of reaching space has fallen sharply. Reusable rockets have changed prices everywhere, and a country that moves now can sell rides to others.
 
