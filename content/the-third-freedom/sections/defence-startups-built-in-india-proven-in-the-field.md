@@ -4,7 +4,7 @@ Five engineers in Coimbatore build a counter-drone system in a rented shed. They
 
 On a high-altitude post, a soldier's drone receives a software update every quarter, keeping it a step ahead of the latest jammer. In Lucknow, a young graduate chooses a defence startup over a job abroad, because Indian defence technology is now a thriving industry.
 
-I believe the best way to defend a nation is to back its own inventors with clear rules, a fair price and fast payment. Ukraine had no time for long programmes, so it let frontline units buy tested drones straight from makers, and here is what happened: more than 500,000 drones ordered. When performance in the field decides who wins, talent rises quickly and our forces get the best kit, made at home.
+I believe the best way to defend a nation is to back its own inventors with clear rules, a fair price and fast payment. America wanted speed, so in 2015 it set up a Defense Innovation Unit to buy tested commercial technology straight from its makers. When performance in the field decides who wins, talent rises quickly and our forces get the best kit, made at home.
 
 ## Why now
 
@@ -17,8 +17,6 @@ The momentum is strong. Defence exports reached **₹38,424 crore** in FY26, up 
 Speed is the prize. Jammers now adapt to a new drone in **6 to 8 weeks**. Quarterly upgrades let our kit keep pace.
 
 ## The big moves
-
-Here is the path I see, one step after another.
 
 1.  **First, publish what we want to buy and at what price.** We start with the first 10 priority products: drones, counter-drone systems, AI border surveillance and more. For each, we publish the trial standard and a fixed price per unit, set from independent cost estimates and capped at the import price.
     
@@ -33,23 +31,19 @@ Here is the path I see, one step after another.
 
 ## Today vs the new way
 
-Here is how I see the Defence Startup Mission comparing with how we buy today.
-
 | Outcome | Today | The new way |
 | --- | --- | --- |
 | Money aimed at startups and new suppliers | iDEX: ₹449.62 crore in FY26 | About ₹10,965 crore a year ring-fenced, from the same capital budget |
-| From contract to order | 45 of 548 iDEX contracts executed | An order within 30 days of passing a trial; at least 40 orders in year 1 |
+| From contract to order | 45 of 548 iDEX contracts executed | An order within 30 days of passing a trial; at least 40 orders by year 2 |
 | Time to get paid | Varies | 30 days after acceptance, with interest if late |
 | Upgrade cycle for drones | 5 to 10 years for larger programmes | Software updates every quarter |
-| Indian content in drones bought | Cameras and payloads, 60% to 70% of value, mostly imported | At least 60% Indian content by value within 1 year |
+| Indian content in drones bought | Cameras and payloads, 60% to 70% of value, mostly imported | At least 60% Indian content by value by year 3 |
 | Firms the market can support | About 676 startups in iDEX | About 200 firms at ₹50 crore of revenue each (estimate) |
 | Cost to the budget | Capital budget of ₹2,19,306 crore | About the same: a ring-fence inside it |
 
-Indian inventors get a clear path to orders and fast payment, the forces get better kit, and about 22,000 high-skill jobs follow (estimate), at about the same cost.
-
 ## Proof it works
 
-**Ukraine buys from the front line.** Its Brave1 Market lets frontline units order tested drones directly from makers. More than 500,000 drones have been ordered through it.
+**America buys from its startups.** Its Defense Innovation Unit, set up in 2015, buys commercial technology for the armed forces through short open calls, and aims to award a contract within 60 to 90 days.
 
 **The United States moves prototypes to production.** The Defense Innovation Unit's Commercial Solutions Opening lets a firm whose prototype succeeds move straight to a follow-on production contract.
 
@@ -57,15 +51,12 @@ Indian inventors get a clear path to orders and fast payment, the forces get bet
 
 ## What success looks like
 
--   **In the first 30 days:** the Mission, the 5% earmark, fixed prices and 30-day payment are approved, and trial standards and prices are published for the first 10 priority products.
--   **Within 1 year:** 4 trial windows are held, at least 100 products are trialled and at least 40 orders are placed within 30 days of passing.
--   **Within 1 year:** at least ₹8,000 crore of the earmark is committed, and average payment time is 30 days or less, audited by the Controller General of Defence Accounts.
--   **Within 1 year:** drones bought for the forces reach at least 60% Indian content by value.
--   **After year 1:** Indian-made high-end cameras, thermal sensors and small jet engines take over from the items on the 12-month exemption list.
+-   **Year 1:** the Mission, the 5% earmark, fixed prices and 30-day payment are approved, trial standards and prices are published for the first 10 priority products, and the first trials are held.
+-   **By year 2:** four trial windows run every year, at least 100 products have been trialled and at least 40 orders placed, at least ₹8,000 crore of the earmark is committed, and average payment time is 30 days or less, audited by the Controller General of Defence Accounts.
+-   **By year 3:** drones bought for the forces reach at least 60% Indian content by value.
+-   **By year 5:** Indian-made high-end cameras, thermal sensors and small jet engines replace the items on the exemption list.
 
 ## Guardrail ideas
-
-*Ideas to start the conversation, for the builders, experts and the public to shape together.*
 
 -   **Every part comes from a trusted source.** Accredited labs audit the bill of materials of every system bought, with a firm lifetime ban for any fraud on origin.
 -   **Trials are fair and open.** Each trial panel includes a user officer, a DRDO scientist and an independent expert, with scores published within 7 days.
@@ -74,7 +65,7 @@ Indian inventors get a clear path to orders and fast payment, the forces get bet
 
 ## FAQs
 
-**Q:** Will guaranteed orders waste money on unproven startups?
+**Q:** How do guaranteed orders get value for money?
 
 **A:** Every rupee buys kit that has already proven itself. Orders follow only a passed field trial, at a price fixed in advance, and any unspent earmark returns to the capital budget at year end.
 
@@ -85,5 +76,3 @@ Indian inventors get a clear path to orders and fast payment, the forces get bet
 **Q:** What happens to defence public companies?
 
 **A:** They gain a strong supplier base. They act as integrators, buying 20% of their contract value from new trial-passed suppliers, and they compete as equals in the same trials.
-
-*The detailed blueprint for this chapter, a starting draft for the mission heads, industry and the private sector to refine, is in the Implementation Annex.*

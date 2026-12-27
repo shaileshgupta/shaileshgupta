@@ -11,14 +11,14 @@
 | Deep tech and AI | 30 |
 | Defence ([Chapter 17](/the-third-freedom/defence-startups-built-in-india-proven-in-the-field)) | 20 |
 | Manufacturing and energy | 20 |
-| Indian-first internet ([Chapter 25](/the-third-freedom/an-internet-that-works-for-india)) | 15 |
+| Indian-first internet ([Chapter 31](/the-third-freedom/an-internet-that-works-for-india)) | 15 |
 | Bio and space | 15 |
 | **Total** | **100** |
 
 4.  **Hard rules.**
     -   At most 5% of the fund in any single company, counted through all the underlying funds.
     -   At most 30% of any one venture fund, so at least 70% comes from private investors.
-    -   A selected fund that does not reach first close within 6 months loses its commitment to the next-ranked manager.
+    -   A selected fund keeps its commitment by reaching first close within 6 months; after that, it passes to the next-ranked manager.
     -   The private 70% may include foreign investors. Every portfolio company follows the [Chapter 10](/the-third-freedom/built-by-indians-open-to-the-world) ownership rule, and companies in Tier 1 sectors (Sovereignty first) take Indian money only.
     -   **Buyer of last resort (Sovereignty first)** sits in a separate window, not in the venture sleeves: NIIF, the government's existing ₹60,000 crore fund, buys any Tier 1 or Tier 2 stake that finds no Indian buyer at the independent valuation, and sells it on to Indian buyers within 3 years. The 5% and 30% caps on the fund of funds are untouched.
 5.  **Quarterly audit by the CAG** (Comptroller and Auditor General). The government entrusts the audit to the CAG under Section 20 of the CAG (Duties, Powers and Conditions of Service) Act, 1971, and each report is tabled in Parliament.
@@ -27,7 +27,7 @@
 
 6.  **Crowdfunding safe harbour.** A startup raises up to about ₹47 crore a year (the US Regulation Crowdfunding limit of $5 million; estimate at ₹94.5 to the dollar) from anyone, through SEBI-registered online portals, with a short standard disclosure. Each investor's yearly total is capped by income or net worth, as in the US, with no cap for professional investors.
 7.  **Light listing.** A growing company raises up to about ₹709 crore a year (the US Regulation A Tier 2 limit of $75 million; estimate) through a short offer document, with simple ongoing reporting, and may list on an Indian exchange.
-8.  **Stock options taxed simply.** With only three taxes ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)), an employee stock option pays nothing at grant, vesting, exercise or sale. The only tax is the bank-transaction tax when sale money lands, as on any other credit, so no valuation report or tax withholding is needed for options.
+8.  **Stock options taxed once, at sale.** Under the flat income tax ([Chapter 1](/the-third-freedom/tax-keep-what-you-earn)), an employee stock option pays nothing at grant, vesting or exercise. The gain counts as income when the shares are sold, at 10% above the ₹12 lakh line, so no valuation report is needed before there is cash to pay from.
 9.  **The gap, published.** Each year SIDBI publishes India's total venture investment beside the US figure from the NVCA Yearbook: $320 billion across 15,352 deals in 2025, against India's $10.5 billion.
 
 ## Cost and return
@@ -41,24 +41,13 @@
 
 ## Timeline
 
-**First 30 days:**
+**Year 1, work begins:** Cabinet approves the fund and notifies the governance charter: independent investment committees, 5% single-company cap, 30% cap on any one venture fund, quarterly CAG audit. SIDBI opens the first call for venture fund managers on Fund of Funds 2.0 terms and adds the ₹15,000 crore. The public holdings dashboard format is published, and SEBI publishes draft rules for the crowdfunding safe harbour and the light listing route.
 
--   Cabinet approves the fund and notifies the governance charter: independent investment committees, 5% single-company cap, 30% cap on any one venture fund, quarterly CAG audit.
--   SIDBI opens the call for venture fund managers on Fund of Funds 2.0 terms and adds the ₹15,000 crore.
--   The public holdings dashboard format is published.
--   SEBI publishes draft rules for the crowdfunding safe harbour and the light listing route.
+**Year 2:** two open manager calls are completed, and all ₹25,000 crore is allocated to ranked managers. At least ₹12,500 crore is signed with at least 80 venture funds that have reached first close, at least 20 of them first-time Indian managers. The crowdfunding portals and the light listing route are live, and the first yearly comparison with US venture investment is published.
 
-**Within 1 year:**
+**Year 3:** the rest of the domestic fund is signed.
 
--   Two open manager calls are completed, and all ₹25,000 crore is allocated to ranked managers.
--   At least ₹12,500 crore is signed with at least 80 venture funds that have reached first close, at least 20 of them first-time Indian managers.
--   Four quarterly CAG audits are published.
--   The crowdfunding portals and the light listing route are live; the first yearly comparison with US venture investment is published.
-
-**Outcomes after year 1:**
-
--   The rest of the domestic fund is signed by month 24.
--   Returns are judged against the hurdle over 10 years.
+**Over 10 years:** returns are judged against the hurdle.
 
 ## Guardrails
 
@@ -69,8 +58,8 @@
 -   **Crowdfunding safety:** portals are registered with SEBI and liable for the disclosure they host; each investor's yearly total follows the published income or net-worth limit; a founder found to have misled investors is barred from raising public money for life and repays them.
 -   **Deployment test:** a venture fund that has not invested at least 20% of its commitments in companies within 12 months (the normal first-year pace) or misses a quarterly report gets no new money.
 
-## Limits to know
+## What this depends on
 
-Venture returns cannot be proven within 1 year. The year-1 test is speed of commitment and quality of governance; returns are judged over 10 years, against the published hurdle.
+Venture returns take years to prove. The early test is speed of commitment and quality of governance; returns are judged over 10 years, against the published hurdle.
 
-**Sources:** [Fund of Funds 1.0 results and 2.0 approval, PM India](https://www.pmindia.gov.in/en/news_updates/cabinet-approves-startup-india-fund-of-funds-2-0-to-mobilize-venture-capital-for-indias-startup-ecosystem) · [Fund of Funds 2.0 notified, run by SIDBI, Drishti IAS](https://www.drishtiias.com/daily-updates/daily-news-analysis/government-notifies-startup-india-fof-20) · [Startup funding $10.5 bn in 2025, Free Press Journal/Tracxn](https://www.freepressjournal.in/tech/india-ranks-third-globally-in-startup-funding-as-tech-firms-raise-105-billion-in-2025-despite-overall-slowdown) · [NIIF ₹30,000 crore more, total ₹60,000 crore, Drishti IAS](https://www.drishtiias.com/daily-updates/daily-news-analysis/cabinet-approves-additional-investment-in-niif) · [Yozma, GEN Global](https://www.genglobal.org/atlas/yozma) · [NVCA 2026 Yearbook: 15,352 US deals worth $320 bn in 2025](https://nvca.org/press_releases/nvca-releases-2026-yearbook-charts-a-venture-industry-in-transition/) · [SEC: capital-raising exemptions, Regulation Crowdfunding $5 mn and Regulation A Tier 2 $75 mn](https://www.sec.gov/files/2024-ospb-overview-capital-raising-exemptions-table-2.pdf) · CAG (Duties, Powers and Conditions of Service) Act, 1971, Section 20
+**Sources:** [Fund of Funds 1.0 results and 2.0 approval, PM India](https://www.pmindia.gov.in/en/news_updates/cabinet-approves-startup-india-fund-of-funds-2-0-to-mobilize-venture-capital-for-indias-startup-ecosystem) · [Fund of Funds 2.0 notified, run by SIDBI, Drishti IAS](https://www.drishtiias.com/daily-updates/daily-news-analysis/government-notifies-startup-india-fof-20) · [Startup funding $10.5 bn in 2025, Free Press Journal/Tracxn](https://www.freepressjournal.in/tech/india-ranks-third-globally-in-startup-funding-as-tech-firms-raise-105-billion-in-2025-despite-overall-slowdown) · [NIIF ₹30,000 crore more, total ₹60,000 crore, Drishti IAS](https://www.drishtiias.com/daily-updates/daily-news-analysis/cabinet-approves-additional-investment-in-niif) · [NVCA 2026 Yearbook: 15,352 US deals worth $320 bn in 2025](https://nvca.org/press_releases/nvca-releases-2026-yearbook-charts-a-venture-industry-in-transition/) · [SEC: capital-raising exemptions, Regulation Crowdfunding $5 mn and Regulation A Tier 2 $75 mn](https://www.sec.gov/files/2024-ospb-overview-capital-raising-exemptions-table-2.pdf) · CAG (Duties, Powers and Conditions of Service) Act, 1971, Section 20 · Korea Venture Investment Corporation, Korea Fund of Funds

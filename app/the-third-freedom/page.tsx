@@ -10,12 +10,8 @@ import {
   BOOK_PATH,
   OG_IMAGES,
   SITE_URL,
-  annexWords,
   book,
   chapters,
-  formatDuration,
-  mainWords,
-  minutes,
   realParts,
   sectionHref,
   type Section,
@@ -39,7 +35,6 @@ function Row({ s }: { s: Section }) {
       <Link href={sectionHref(s)} prefetch={false} className="toc-row">
         <span className="n">{s.number ?? ""}</span>
         <span className="toc-row-title">{s.title}</span>
-        <span className="toc-row-min">{minutes(s.words)} min</span>
       </Link>
     </li>
   );
@@ -66,7 +61,6 @@ export default function BookPage() {
             <ul className="facts" aria-label="About this book">
               <li>{chapters.length} chapters</li>
               <li>{realParts.length} parts</li>
-              <li>About {formatDuration(mainWords)}</li>
             </ul>
           </div>
         </section>
@@ -138,8 +132,7 @@ export default function BookPage() {
                 </Link>
               </h3>
               <p className="annex-note">
-                <Markdown inline>{book.annex.dek}</Markdown> {book.annex.sections.length} sections, about{" "}
-                {formatDuration(annexWords)}.
+                <Markdown inline>{book.annex.dek}</Markdown> {book.annex.sections.length} sections.
               </p>
             </div>
           </div>

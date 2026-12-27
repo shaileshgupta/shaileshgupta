@@ -16,7 +16,6 @@ import {
   fullTitle,
   getAnnex,
   getSection,
-  minutes,
   readBody,
   sectionHref,
   OG_IMAGES,
@@ -65,7 +64,6 @@ export default async function SectionPage({ params }: Params) {
         title={s.title}
         fullTitle={fullTitle(s)}
         dek={s.kind === "part" ? undefined : s.dek}
-        meta={s.kind === "part" ? undefined : `${minutes(s.words)} min read`}
         variant={s.kind === "part" ? "part" : "default"}
         body={readBody(s)}
         editHref={editHref(s)}
@@ -98,7 +96,7 @@ export default async function SectionPage({ params }: Params) {
             <Link href={sectionHref(annex)} prefetch={false}>
               Read the annex to {s.label}
             </Link>
-            <p>The detailed starting draft behind this chapter&nbsp;·&nbsp;{minutes(annex.words)}&nbsp;min</p>
+            <p>The detailed starting draft behind this chapter</p>
           </aside>
         ) : null}
       </ReadingPage>

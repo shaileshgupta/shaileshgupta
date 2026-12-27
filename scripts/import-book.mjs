@@ -22,21 +22,21 @@ const BASE = `/${BOOK_SLUG}`;
 const OUT = path.resolve("content", BOOK_SLUG);
 
 // Back-cover copy, kept as text so it stays crisp and searchable. The printed
-// back cover still says "31 reforms" from an earlier draft; the book has 28.
+// back cover still says "31 reforms" from an earlier draft; the book has 34.
 const BLURB = {
   headline:
     "1947 freed India from foreign rule. 1991 freed it from the licence raj. The third freedom frees every Indian to build.",
-  body: "India has the largest, youngest workforce on earth, and a window that will not stay open for ever. This book is a complete playbook to turn that demographic dividend into a developed nation within one generation, not fifty years: 28 reforms, each with its cost, its legal route, its guardrails and real proof that it already works somewhere in India or abroad.",
+  body: "India has the largest, youngest workforce on earth, and a window that will not stay open for ever. This book is a complete playbook to turn that demographic dividend into a developed nation within one generation, not fifty years: 34 reforms, each with its cost, its legal route, its guardrails and real proof that it already works somewhere in India or abroad.",
   points: [
-    "Three simple taxes and no income tax",
+    "One low, flat income tax for everyone",
     "A fully digital, cashless economy",
     "No licence raj: register and start the same day",
     "Courts with hard deadlines, and a clean, well-paid police",
     "A lean, contract-based state that pays only for results",
-    "Every action in the first 30 days or within 1 year",
+    "Every reform started within the first year, with a finish date of its own",
   ],
   quote:
-    "It is not a question of whether it can be done. It is a question of political will, within one tenure.",
+    "It is not a question of whether it can be done. It is a question of political will.",
 };
 
 const src = process.argv[2];

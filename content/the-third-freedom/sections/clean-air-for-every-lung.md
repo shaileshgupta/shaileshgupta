@@ -8,17 +8,15 @@ I believe clean air is the most democratic gift a country can give. Rich and poo
 
 ## Why now
 
-Clean air is the largest health gain within our reach. Air pollution was linked to about **2.1 million** deaths in India in 2021, including about **1.69 lakh** children under five. Every step towards clean air gives lives back.
+Clean air is the largest health gain within our reach. Pollution was linked to about **2.1 million** deaths in India in 2021, including about **1.69 lakh** children under five. Every step towards clean air gives lives back.
 
-It is also money on the table. A Lancet study put the economic loss from air pollution at about **₹2.71 lakh crore** in 2019, about **1.36%** of GDP.
+It is also money on the table. A Lancet study suggests that clean air would have been worth about **₹2.71 lakh crore** in 2019, about **1.36%** of GDP.
 
 The prize is years of life. The average Indian breathes about **41 µg/m³** of fine particles (PM2.5) a year, and reaching the WHO guideline of **5 µg/m³** would add about **3.5 years** to the average life. Our national standard of 40 is eight times the WHO level, so we have a long, clear road ahead. Europe has already marked the next stop on that road: its revised air law sets a limit of **10 µg/m³** for 2030, and that becomes our legal destination too.
 
 And growth and clean air rise together. In the United States, emissions of the common air pollutants fell **77%** from 1970 to 2019 while the economy grew **285%**.
 
 ## The big moves
-
-Here is the path I see, one step after another.
 
 1.  **First, put a live, calibrated sensor in every block and every city ward, and open the data to all.** Low-cost sensors, checked against a reference station, can cover every block and ward, with every reading on one open national dashboard in real time. Once people can see their air, cleaner air follows.
     
@@ -33,8 +31,6 @@ Here is the path I see, one step after another.
 
 ## Today vs the new way
 
-Here is how I see the new way comparing with today.
-
 | Outcome | Today | The new way |
 | --- | --- | --- |
 | Air the average Indian breathes | About 41 µg/m³ of PM2.5 | Down at least 10% a year, about 25 by year 5 (estimate) |
@@ -45,8 +41,6 @@ Here is how I see the new way comparing with today.
 | Sulphur from coal plants | About 78% of plants exempt from scrubbers | Every plant on a published scrubber date, paying hourly until fitted |
 | Industrial smoke | A particulate market in Surat, with 20% to 30% less pollution | Emissions trading in every large industrial cluster |
 | Clean-air spending | 68% spent on road dust | Paid on the measured drop in PM2.5, topped up by polluters' fees |
-
-Together these give us air we can see, trust and improve.
 
 ## Proof it works
 
@@ -60,35 +54,27 @@ Together these give us air we can see, trust and improve.
 
 ## What success looks like
 
--   **In the first 30 days:** the PM2.5 path for every city is published with its gap to Europe's 2030 limit, the hourly-fee amendments are tabled, the open sensor specification is out, and the national dashboard accepts data from any certified sensor.
--   **Within 1 year:** a live sensor reports from every block and ward, every red-category plant is online, and every coal plant has a published scrubber date.
--   **Within 1 year:** emissions trading runs in the 10 largest industrial clusters, and straw buyers cover every paddy district of Punjab and Haryana.
--   **Within 1 year:** winter PM2.5 in the National Capital Region is 15% lower than in 2025, weather-adjusted.
--   **After year 1:** at 10% a year, the national average reaches about **25 µg/m³** by year 5, **15** by year 10, Europe's 2030 limit of **10** by about year 14 and close to the WHO guideline of **5** by year 20 (estimate), about the pace Beijing achieved.
+-   **Year 1:** every city's PM2.5 path is published with its gap to Europe's 2030 limit, the hourly-fee amendments are tabled, and the national dashboard accepts data from any certified sensor.
+-   **By year 2:** a live sensor reports from every block and ward, every red-category plant is online, every coal plant has a published scrubber date, and straw buyers cover every paddy district of Punjab and Haryana.
+-   **By year 3:** emissions trading runs in the 10 largest industrial clusters, and winter PM2.5 in the National Capital Region is at least 15% lower than in 2025, weather-adjusted.
+-   **By year 7:** every coal unit has scrubbers or has retired.
+-   **The long path:** at 10% a year, the national average reaches about **25 µg/m³** by year 5, **15** by year 10, Europe's 2030 limit of **10** by about year 14 and close to the WHO guideline of **5** by year 20 (estimate), about the pace Beijing achieved.
 
 ## Guardrail ideas
 
-*Ideas to start the conversation, for the builders, experts and the public to shape together.*
-
--   **The air improves every year, on a path fixed in advance.** Every city's annual PM2.5 falls at least 10% a year, weather-adjusted, with the path published in the first 30 days and the result published every January, next to each city's remaining gap to Europe's 2030 limit of 10 µg/m³. A city that misses its step for two years running moves its clean-air plan to an independent operator paid on results.
+-   **The air improves every year, on a path fixed in advance.** Every city's annual PM2.5 falls at least 10% a year, weather-adjusted, with the path published in year 1 and the result published every January, next to each city's remaining gap to Europe's 2030 limit of 10 µg/m³. A city that misses its step for two years running moves its clean-air plan to an independent operator paid on results.
 -   **Every reading is public, live and checkable.** Every government and certified sensor reports to the open dashboard at least every 15 minutes, with raw data and calibration logs downloadable free.
 -   **Citizen data leads to action within days.** When three or more certified sensors near one source read above 90 µg/m³ of PM2.5 (1.5 times the 24-hour standard) for 3 days running, while upwind sensors read lower, a randomly assigned accredited lab runs a reference check within 7 days. A confirmed breach brings the hourly fee, the polluter pays for the check, and 10% of the fee returns to the sensor's owner to keep the network running.
--   **False alarms cost the sender.** Every certified sensor signs its readings and logs its location, and tampering means loss of certification for the group and its directors for life. A group with three unconfirmed alerts in a year pays for its next reference check.
+-   **Every reading can be trusted.** Every certified sensor signs its readings and logs its location, and tampering means loss of certification for the group and its directors for life. A group with three unconfirmed alerts in a year pays for its next reference check.
 -   **Every fee is fair, and workers keep their pay.** An officer confirms each breach within 7 days, appeals are decided within 30 days, only 25% of a disputed fee is paid first, and refunds carry 9% a year interest. While a plant is paused for repairs, the owner keeps paying full wages.
 -   **Polluters pay, and only polluters.** All fees, penalties and permit costs go into City Clean Air Funds, and every coal plant pays a per-hour sulphur charge from its scrubber date until the scrubber runs.
 
 ## FAQs
 
-**Q:** Can a rival or an activist harass a factory with fake readings?
+**Q:** What do farmers earn by selling their straw?
 
-**A:** Honest factories gain the most, because their clean record becomes public proof. A sensor reading starts a check, and the fee follows only a reference measurement by a randomly chosen lab. Tampering ends a group's certification, and repeated false alarms are paid for by the sender.
+**A:** Farmers gain a new income. Machines are rented by the hour from certified operators, power plants and pellet makers buy the straw at the field gate, and the one income-tested cash transfer ([Chapter 29](/the-third-freedom/a-hand-up-and-an-equal-chance)) supports any family who needs help in the change.
 
-**Q:** Will farmers lose money if they stop burning straw?
-
-**A:** Farmers gain a new income. Machines are rented by the hour from certified operators, power plants and pellet makers buy the straw at the field gate, and the one income-tested cash transfer ([Chapter 23](/the-third-freedom/a-hand-up-and-an-equal-chance)) supports any family who needs help in the change.
-
-**Q:** Do scrubbers make electricity dearer?
+**Q:** What do scrubbers mean for electricity prices?
 
 **A:** Families gain far more in health than they pay in tariff. A 2018 study put the benefits of scrubbers at about 3.8 times their cost, mostly from lives saved.
-
-*The detailed blueprint for this chapter, a starting draft for the mission heads, industry and the private sector to refine, is in the Implementation Annex.*

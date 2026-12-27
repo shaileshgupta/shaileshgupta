@@ -10,7 +10,7 @@ The whole book is in this repository as Markdown, open for corrections and impro
 
 | Part of the book | Files |
 | --- | --- |
-| Introduction, summary, principles, part openers, chapters 1–28, afterword | `content/the-third-freedom/sections/` |
+| Introduction, summary, principles, part openers, chapters 1–34, afterword | `content/the-third-freedom/sections/` |
 | Implementation Annex | `content/the-third-freedom/annex/` |
 | Titles, order and summaries | `content/the-third-freedom/book.json` |
 

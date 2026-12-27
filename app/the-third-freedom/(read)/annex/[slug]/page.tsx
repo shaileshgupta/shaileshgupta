@@ -11,7 +11,6 @@ import {
   fullTitle,
   getAnnex,
   getSection,
-  minutes,
   readBody,
   sectionHref,
   OG_IMAGES,
@@ -56,7 +55,6 @@ export default async function AnnexPage({ params }: Params) {
       title={s.title}
       fullTitle={`${s.label}: ${s.title}`}
       dek={s.dek}
-      meta={`${minutes(s.words)} min read`}
       variant="annex"
       body={readBody(s)}
       editHref={editHref(s)}

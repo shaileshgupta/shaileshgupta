@@ -7,16 +7,16 @@
   "coverAlt": "Front cover: The Third Freedom. 1947. 1991. Now. By Shailesh Gupta",
   "blurb": {
     "headline": "1947 freed India from foreign rule. 1991 freed it from the licence raj. The third freedom frees every Indian to build.",
-    "body": "India has the largest, youngest workforce on earth, and a window that will not stay open for ever. This book is a complete playbook to turn that demographic dividend into a developed nation within one generation, not fifty years: 28 reforms, each with its cost, its legal route, its guardrails and real proof that it already works somewhere in India or abroad.",
+    "body": "India has the largest, youngest workforce on earth, and a window that will not stay open for ever. This book is a complete playbook to turn that demographic dividend into a developed nation within one generation, not fifty years: 34 reforms, each with its cost, its legal route, its guardrails and real proof that it already works somewhere in India or abroad.",
     "points": [
-      "Three simple taxes and no income tax",
+      "One low, flat income tax for everyone",
       "A fully digital, cashless economy",
       "No licence raj: register and start the same day",
       "Courts with hard deadlines, and a clean, well-paid police",
       "A lean, contract-based state that pays only for results",
-      "Every action in the first 30 days or within 1 year"
+      "Every reform started within the first year, with a finish date of its own"
     ],
-    "quote": "It is not a question of whether it can be done. It is a question of political will, within one tenure."
+    "quote": "It is not a question of whether it can be done. It is a question of political will."
   },
   "parts": [
     {
@@ -79,20 +79,20 @@
       "slug": "introduction",
       "kind": "front",
       "title": "Introduction",
-      "words": 1337
+      "words": 1138
     },
     {
       "slug": "executive-summary",
       "kind": "front",
       "title": "Executive summary",
-      "words": 1173
+      "words": 1450
     },
     {
       "slug": "the-principles",
       "kind": "front",
       "title": "The Principles",
       "dek": "Ten simple ideas run through every chapter of this book. Together they describe a state that trusts its people, moves fast and delivers.",
-      "words": 1985
+      "words": 1880
     },
     {
       "slug": "money-tax-and-digital-rails",
@@ -101,7 +101,7 @@
       "title": "Money, Tax and Digital Rails",
       "part": "part-i",
       "dek": "Chapters 1 to 6: Tax: Keep What You Earn; Every Rupee Digital; Banks for Builders, Safety for Savers; Digital Rails for Every Citizen; Land You Truly Own; Justice on Time.",
-      "words": 196
+      "words": 151
     },
     {
       "slug": "tax-keep-what-you-earn",
@@ -111,8 +111,8 @@
       "title": "Tax: Keep What You Earn",
       "part": "part-i",
       "annex": "tax-keep-what-you-earn",
-      "dek": "Abolish income tax and simplify to 3 taxes. Outcome: the same or more revenue from year 2, money moving faster on the bank rails, and a path to double-digit growth.",
-      "words": 2182
+      "dek": "One low, flat income tax replaces today's slabs. People pay nothing up to ₹12 lakh a year and 10% on the rest, companies pay 18%, and GST is one flat 10%.",
+      "words": 2932
     },
     {
       "slug": "every-rupee-digital",
@@ -122,8 +122,8 @@
       "title": "Every Rupee Digital",
       "part": "part-i",
       "annex": "every-rupee-digital",
-      "dek": "Go fully digital in 1 year. Outcome: ₹40 lakh crore of idle cash moves into banks, adding about ₹10 lakh crore of new lending.",
-      "words": 1390
+      "dek": "India moves from paper money to digital money over three years. The ₹40 lakh crore now held as cash goes into banks, which can then lend about ₹10 lakh crore more.",
+      "words": 1252
     },
     {
       "slug": "banks-for-builders-safety-for-savers",
@@ -133,8 +133,8 @@
       "title": "Banks for Builders, Safety for Savers",
       "part": "part-i",
       "annex": "banks-for-builders-safety-for-savers",
-      "dek": "Digital bank licences in 30 days and weak cooperative banks merged. Outcome: 5 crore newly banked and every insured saver paid in 90 days.",
-      "words": 1574
+      "dek": "New digital banks get a licence decision within 30 days, and weak cooperative banks join stronger ones. Five crore more people get a working bank account.",
+      "words": 1415
     },
     {
       "slug": "digital-rails-for-every-citizen",
@@ -144,8 +144,8 @@
       "title": "Digital Rails for Every Citizen",
       "part": "part-i",
       "annex": "digital-rails-for-every-citizen",
-      "dek": "Run every government service like UPI. Outcome: 99.9% uptime, signal in every village and KYC done once for life.",
-      "words": 1414
+      "dek": "Government services become as reliable as UPI. Every village gets a mobile signal, and you prove who you are once, for life.",
+      "words": 1234
     },
     {
       "slug": "land-you-truly-own",
@@ -155,8 +155,8 @@
       "title": "Land You Truly Own",
       "part": "part-i",
       "annex": "land-you-truly-own",
-      "dek": "Digitize every land and court record. Outcome: 100% of land records digital in 30 days and state-guaranteed titles in 20 states in 1 year.",
-      "words": 1523
+      "dek": "Every land record goes digital within 18 months. By year 3, 20 states guarantee land titles, so owners can sell or borrow with confidence.",
+      "words": 1354
     },
     {
       "slug": "justice-on-time",
@@ -166,8 +166,8 @@
       "title": "Justice on Time",
       "part": "part-i",
       "annex": "justice-on-time",
-      "dek": "Use AI to sort and speed up every case. Outcome: 2.2 crore cases decided in 1 year, and serious trials finished in 60 days.",
-      "words": 1856
+      "dek": "AI sorts and summarises every case, and judges decide. About 2.2 crore waiting cases are settled by year 3, and serious criminal trials finish within 60 days.",
+      "words": 1739
     },
     {
       "slug": "unleash-enterprise",
@@ -176,7 +176,7 @@
       "title": "Unleash Enterprise",
       "part": "part-ii",
       "dek": "Chapters 7 to 11: Free to Build; The Great Repeal; Homes Where the Jobs Are; Built by Indians, Open to the World; Land That Works for Its Owner.",
-      "words": 158
+      "words": 82
     },
     {
       "slug": "free-to-build",
@@ -186,8 +186,8 @@
       "title": "Free to Build",
       "part": "part-ii",
       "annex": "free-to-build",
-      "dek": "One business ID, licence-free business and a 5% import duty. Outcome: a company starts in 1 day, closes in 30 and settles disputes in 90.",
-      "words": 1829
+      "dek": "One business ID replaces most licences, and a single 5% import duty replaces many rates. A company can start in a day, and a debt-free one can close in 30.",
+      "words": 1681
     },
     {
       "slug": "the-great-repeal",
@@ -197,8 +197,8 @@
       "title": "The Great Repeal",
       "part": "part-ii",
       "annex": "the-great-repeal",
-      "dek": "Use AI to repeal outdated laws in one Act. Outcome: about 90% of the legal load gone in 90 days, and every law sunsets in 10 years.",
-      "words": 2048
+      "dek": "AI reads every law, and Parliament repeals the outdated ones in a single Act. Apart from a protected list, about 90% of the rules go by year 2, and every law that stays must be renewed every 10 years.",
+      "words": 1716
     },
     {
       "slug": "homes-where-the-jobs-are",
@@ -208,8 +208,8 @@
       "title": "Homes Where the Jobs Are",
       "part": "part-ii",
       "annex": "homes-where-the-jobs-are",
-      "dek": "Build homes near jobs and transit, free up renting, and leave no bare ground. Outcome: about 77 lakh new homes, 33 lakh more rentals and permits in 7 days.",
-      "words": 1765
+      "dek": "Taller buildings are allowed near metro stations, and renting becomes safe for both owners and tenants. About 77 lakh new homes are built over seven years, and a building permit takes 7 days.",
+      "words": 1476
     },
     {
       "slug": "built-by-indians-open-to-the-world",
@@ -219,8 +219,8 @@
       "title": "Built by Indians, Open to the World",
       "part": "part-ii",
       "annex": "built-by-indians-open-to-the-world",
-      "dek": "Indian control of what is built here, with foreign capital welcome. Outcome: 10% of exports invoiced in rupees in 1 year.",
-      "words": 1592
+      "dek": "Foreign capital stays welcome, while Indians keep control of the new companies they build. By year 3, a tenth of our exports are priced in rupees.",
+      "words": 1482
     },
     {
       "slug": "land-that-works-for-its-owner",
@@ -230,8 +230,8 @@
       "title": "Land That Works for Its Owner",
       "part": "part-ii",
       "annex": "land-that-works-for-its-owner",
-      "dek": "Free farmers to lease or sell their land. Outcome: 2 crore leases and 50 lakh acres of modern farms in 1 year.",
-      "words": 1421
+      "dek": "Farmers can lease or sell their land freely. By year 3, 2 crore leases are registered and 50 lakh acres are farmed at modern scale.",
+      "words": 1512
     },
     {
       "slug": "minimum-government-maximum-governance",
@@ -240,7 +240,7 @@
       "title": "Minimum Government, Maximum Governance",
       "part": "part-iii",
       "dek": "Chapters 12 to 14: A Lean State That Delivers; Clean Money, Trusted Public Life; Leaders Who Run Their Areas Like CEOs.",
-      "words": 135
+      "words": 98
     },
     {
       "slug": "a-lean-state-that-delivers",
@@ -250,8 +250,8 @@
       "title": "A Lean State That Delivers",
       "part": "part-iii",
       "annex": "a-lean-state-that-delivers",
-      "dek": "Government as a platform, not a provider. Outcome: ₹4 lakh crore raised from sales, 10% fewer posts and ₹38,000 crore a year saved.",
-      "words": 3300
+      "dek": "Government sets the rules and pays for results, while companies and startups do much of the work. By year 3, the sale of public companies raises ₹4 lakh crore, and one civil post in ten is closed.",
+      "words": 2896
     },
     {
       "slug": "clean-money-trusted-public-life",
@@ -261,8 +261,8 @@
       "title": "Clean Money, Trusted Public Life",
       "part": "part-iii",
       "annex": "clean-money-trusted-public-life",
-      "dek": "Public wealth records and faceless audits. Outcome: every political rupee public in 48 hours and ₹30,000 crore a year saved in buying.",
-      "words": 1656
+      "dek": "Officials' wealth is open to the public, and audits go to officers picked at random. Every political donation is published within 48 hours, and government buying saves about ₹30,000 crore a year.",
+      "words": 1529
     },
     {
       "slug": "leaders-who-run-their-areas-like-ceos",
@@ -272,8 +272,8 @@
       "title": "Leaders Who Run Their Areas Like CEOs",
       "part": "part-iii",
       "annex": "leaders-who-run-their-areas-like-ceos",
-      "dek": "Run every state and district like a company. Outcome: 5 numbers published every quarter, and 200 proven practices copied in 1 year.",
-      "words": 2023
+      "dek": "Every state and district publishes the same five numbers each quarter. Leaders are rewarded for improving them, and by year 3, 200 ideas that work in one place have been tried in another.",
+      "words": 1689
     },
     {
       "slug": "build-the-future",
@@ -281,8 +281,8 @@
       "label": "Part IV",
       "title": "Build the Future",
       "part": "part-iv",
-      "dek": "Chapters 15 to 20: Every Child a Scientist, Every Door Open to Talent; Backing India's Builders; Defence Startups: Built in India, Proven in the Field; Machines Made in India; Energy: Power Made in India; Built Right, Built to Last.",
-      "words": 169
+      "dek": "Chapters 15 to 26: Every Child a Scientist, Every Door Open to Talent; Backing India's Builders; Defence Startups: Built in India, Proven in the Field; Machines Made in India; Energy: Power Made in India; Built Right, Built to Last; AI: Intelligence for Every Indian; Robots That Do the Hard Work; Space: Open the Sky; Life Sciences: Cures Made in India; Materials of Tomorrow; Quantum: Ready Before It Arrives.",
+      "words": 130
     },
     {
       "slug": "every-child-a-scientist-every-door-open-to-talent",
@@ -292,8 +292,8 @@
       "title": "Every Child a Scientist, Every Door Open to Talent",
       "part": "part-iv",
       "annex": "every-child-a-scientist-every-door-open-to-talent",
-      "dek": "Daily maths, science and coding with AI tutors, in every school of every faith. Outcome: tutors in 22 languages, 1.5 crore tablets and class 3 maths up 5 points.",
-      "words": 1914
+      "dek": "Every child, in every school, learns maths, science and coding daily with an AI tutor in one of 22 languages. By year 4, class 3 maths scores rise by at least 5 points.",
+      "words": 1748
     },
     {
       "slug": "backing-indias-builders",
@@ -303,8 +303,8 @@
       "title": "Backing India's Builders",
       "part": "part-iv",
       "annex": "backing-indias-builders",
-      "dek": "A ₹25,000 crore fund of funds for Indian startups, and crowdfunding for all. Outcome: at least 80 venture funds backed in 1 year.",
-      "words": 1361
+      "dek": "A ₹25,000 crore fund backs Indian startups through independent managers, and anyone can invest in a startup online. By year 2, the fund supports at least 80 venture funds.",
+      "words": 1208
     },
     {
       "slug": "defence-startups-built-in-india-proven-in-the-field",
@@ -314,8 +314,8 @@
       "title": "Defence Startups: Built in India, Proven in the Field",
       "part": "part-iv",
       "annex": "defence-startups-built-in-india-proven-in-the-field",
-      "dek": "The state as guaranteed buyer of Indian defence tech. Outcome: payment in 30 days, ₹8,000 crore committed and 60% Indian drones in 1 year.",
-      "words": 1203
+      "dek": "The armed forces buy Indian products that pass a field trial, and pay within 30 days. By year 3, at least 60% of the value of new military drones is made in India.",
+      "words": 1102
     },
     {
       "slug": "machines-made-in-india",
@@ -325,8 +325,8 @@
       "title": "Machines Made in India",
       "part": "part-iv",
       "annex": "machines-made-in-india",
-      "dek": "Make machines, robots and chips in India, in 6 sector cities. Outcome: India's first commercial fab, about 1 lakh direct jobs and less of $116 billion of imports.",
-      "words": 2348
+      "dek": "India makes its own machine tools, robots and chips, with six cities built around these industries. By year 5, the first commercial chip plant is running and about 1 lakh people have direct jobs.",
+      "words": 2073
     },
     {
       "slug": "energy-power-made-in-india",
@@ -336,8 +336,8 @@
       "title": "Energy: Power Made in India",
       "part": "part-iv",
       "annex": "energy-power-made-in-india",
-      "dek": "Electric vehicles at scale and nuclear power 100x. Outcome: 50,000 e-buses, a charger every 25 km and a path to 880 GW of nuclear.",
-      "words": 1335
+      "dek": "Buses, taxis and two-wheelers go electric, with a charger every 25 km on national highways. By year 5, India also signs contracts for 100 GW of nuclear power.",
+      "words": 1337
     },
     {
       "slug": "built-right-built-to-last",
@@ -347,8 +347,74 @@
       "title": "Built Right, Built to Last",
       "part": "part-iv",
       "annex": "built-right-built-to-last",
-      "dek": "Plan once, dig once, build at fair prices with 10-year warranties. Outcome: 100% of broad-gauge rail electric in 1 year and roads left whole for 5 years.",
-      "words": 2473
+      "dek": "Cities plan their streets once, so a new road stays whole for five years. Builders are paid a fair price, and repair structural defects free for 10 years.",
+      "words": 2228
+    },
+    {
+      "slug": "ai-intelligence-for-every-indian",
+      "kind": "chapter",
+      "number": 21,
+      "label": "Chapter 21",
+      "title": "AI: Intelligence for Every Indian",
+      "part": "part-iv",
+      "annex": "ai-intelligence-for-every-indian",
+      "dek": "Anyone can rent AI computing power at one published price, and public services put AI to work first. By year 3, useful AI works in 22 Indian languages.",
+      "words": 1084
+    },
+    {
+      "slug": "robots-that-do-the-hard-work",
+      "kind": "chapter",
+      "number": 22,
+      "label": "Chapter 22",
+      "title": "Robots That Do the Hard Work",
+      "part": "part-iv",
+      "annex": "robots-that-do-the-hard-work",
+      "dek": "Robots take over the most dangerous jobs first, then help factories, farms and hospitals. By year 3, machines clean every sewer in India.",
+      "words": 894
+    },
+    {
+      "slug": "space-open-the-sky",
+      "kind": "chapter",
+      "number": 23,
+      "label": "Chapter 23",
+      "title": "Space: Open the Sky",
+      "part": "part-iv",
+      "annex": "space-open-the-sky",
+      "dek": "ISRO explores, while Indian companies build satellites and launch rockets. By year 7, India launches 30 rockets a year, and public satellite pictures are free for anyone to use.",
+      "words": 905
+    },
+    {
+      "slug": "life-sciences-cures-made-in-india",
+      "kind": "chapter",
+      "number": 24,
+      "label": "Chapter 24",
+      "title": "Life Sciences: Cures Made in India",
+      "part": "part-iv",
+      "annex": "life-sciences-cures-made-in-india",
+      "dek": "India moves from making the world's medicines to inventing them. Clinical trials get an answer within 30 days, and the state promises to buy cures that work.",
+      "words": 921
+    },
+    {
+      "slug": "materials-of-tomorrow",
+      "kind": "chapter",
+      "number": 25,
+      "label": "Chapter 25",
+      "title": "Materials of Tomorrow",
+      "part": "part-iv",
+      "annex": "materials-of-tomorrow",
+      "dek": "India makes the magnets, fibres and metals that its other industries depend on. By year 5, it makes enough magnets for all its electric two-wheelers.",
+      "words": 895
+    },
+    {
+      "slug": "quantum-ready-before-it-arrives",
+      "kind": "chapter",
+      "number": 26,
+      "label": "Chapter 26",
+      "title": "Quantum: Ready Before It Arrives",
+      "part": "part-iv",
+      "annex": "quantum-ready-before-it-arrives",
+      "dek": "India protects its payments and secrets well ahead of the first powerful quantum computers. UPI and Aadhaar are safe by year 4, and Indian quantum sensors are in use by year 5.",
+      "words": 814
     },
     {
       "slug": "a-liveable-india",
@@ -356,30 +422,30 @@
       "label": "Part V",
       "title": "A Liveable India",
       "part": "part-v",
-      "dek": "Chapters 21 to 22: Clean Air for Every Lung; Moving a Billion People.",
-      "words": 133
+      "dek": "Chapters 27 to 28: Clean Air for Every Lung; Moving a Billion People.",
+      "words": 95
     },
     {
       "slug": "clean-air-for-every-lung",
       "kind": "chapter",
-      "number": 21,
-      "label": "Chapter 21",
+      "number": 27,
+      "label": "Chapter 27",
       "title": "Clean Air for Every Lung",
       "part": "part-v",
       "annex": "clean-air-for-every-lung",
-      "dek": "A live air sensor everywhere, and polluters pay by the hour. Outcome: PM2.5 down 10% a year, reaching Europe's limit of 10 in about 14 years.",
-      "words": 1886
+      "dek": "Live sensors report the air in every block and ward, and polluters pay for every hour over the limit. Pollution falls 10% a year, and meets Europe's 2030 limit in about 14 years.",
+      "words": 1751
     },
     {
       "slug": "moving-a-billion-people",
       "kind": "chapter",
-      "number": 22,
-      "label": "Chapter 22",
+      "number": 28,
+      "label": "Chapter 28",
       "title": "Moving a Billion People",
       "part": "part-v",
       "annex": "moving-a-billion-people",
-      "dek": "One transport authority and a 100-year plan per metro region. Outcome: 1 ticket for every ride, and road deaths halved in 10 years.",
-      "words": 1699
+      "dek": "Each big city region gets one transport authority and a 100-year plan. By year 3, one tap pays for every metro, suburban train and city bus, and road deaths halve by year 10.",
+      "words": 1578
     },
     {
       "slug": "people-and-society",
@@ -387,41 +453,41 @@
       "label": "Part VI",
       "title": "People and Society",
       "part": "part-vi",
-      "dek": "Chapters 23 to 25: A Hand Up and an Equal Chance; Safe Food, Clean Fields; An Internet That Works for India.",
-      "words": 126
+      "dek": "Chapters 29 to 31: A Hand Up and an Equal Chance; Safe Food, Clean Fields; An Internet That Works for India.",
+      "words": 72
     },
     {
       "slug": "a-hand-up-and-an-equal-chance",
       "kind": "chapter",
-      "number": 23,
-      "label": "Chapter 23",
+      "number": 29,
+      "label": "Chapter 29",
       "title": "A Hand Up and an Equal Chance",
       "part": "part-vi",
       "annex": "a-hand-up-and-an-equal-chance",
-      "dek": "Replace subsidies with one cash transfer and one equal-opportunity law. Outcome: ₹3.35 lakh crore a year saved, and bias complaints decided in 30 days.",
-      "words": 1411
+      "dek": "One cash payment for families in need replaces food, fertiliser and fuel subsidies. Central jobs and college seats go on merit, and complaints of bias are decided within 30 days.",
+      "words": 1322
     },
     {
       "slug": "safe-food-clean-fields",
       "kind": "chapter",
-      "number": 24,
-      "label": "Chapter 24",
+      "number": 30,
+      "label": "Chapter 30",
       "title": "Safe Food, Clean Fields",
       "part": "part-vi",
       "annex": "safe-food-clean-fields",
-      "dek": "Ban every pesticide Europe bans, and test food weekly. Outcome: EU food limits in 1 year, and 1 crore hectares moving to organic.",
-      "words": 1859
+      "dek": "Farms move to the pesticides that Europe allows, and food is tested every week. By year 3, Indian food meets Europe's limits on pesticide residue.",
+      "words": 1638
     },
     {
       "slug": "an-internet-that-works-for-india",
       "kind": "chapter",
-      "number": 25,
-      "label": "Chapter 25",
+      "number": 31,
+      "label": "Chapter 31",
       "title": "An Internet That Works for India",
       "part": "part-vi",
       "annex": "an-internet-that-works-for-india",
-      "dek": "An Indian-first internet that rewards learning. Outcome: endless short-video feeds down 90%, and Indian data kept in India.",
-      "words": 1338
+      "dek": "Video apps put the user in charge and end the endless short-video feed, and creators are paid when people learn from their videos. A full copy of Indians' data is kept in India, under Indian law.",
+      "words": 1241
     },
     {
       "slug": "safety-and-the-rule-of-law",
@@ -429,30 +495,30 @@
       "label": "Part VII",
       "title": "Safety and the Rule of Law",
       "part": "part-vii",
-      "dek": "Chapters 26 to 27: A Police Force India Can Trust; Safe From Terror, Drugs, Trafficking and Riots.",
-      "words": 147
+      "dek": "Chapters 32 to 33: A Police Force India Can Trust; Safe From Terror, Drugs, Trafficking and Riots.",
+      "words": 69
     },
     {
       "slug": "a-police-force-india-can-trust",
       "kind": "chapter",
-      "number": 26,
-      "label": "Chapter 26",
+      "number": 32,
+      "label": "Chapter 32",
       "title": "A Police Force India Can Trust",
       "part": "part-vii",
       "annex": "a-police-force-india-can-trust",
-      "dek": "A fit, well-paid, army-style police force. Outcome: 6.2 lakh vacant posts filled, and body cameras on every frontline officer in 1 year.",
-      "words": 1370
+      "dek": "Police officers are better paid, follow army-style discipline and take a fitness test every six months. By year 4, all 6.2 lakh vacant posts are filled.",
+      "words": 1399
     },
     {
       "slug": "safe-from-terror-drugs-trafficking-and-riots",
       "kind": "chapter",
-      "number": 27,
-      "label": "Chapter 27",
+      "number": 33,
+      "label": "Chapter 33",
       "title": "Safe From Terror, Drugs, Trafficking and Riots",
       "part": "part-vii",
       "annex": "safe-from-terror-drugs-trafficking-and-riots",
-      "dek": "The toughest lawful sentences for terror, drugs, trafficking and riots. Outcome: trials in 90 days, every criminal asset seized and riot victims paid in 30 days.",
-      "words": 1968
+      "dek": "Terror, drug, trafficking and riot cases are tried within 90 days, with the toughest sentences the law allows. Convicted criminals lose their assets, and riot victims are paid within 30 days.",
+      "words": 1829
     },
     {
       "slug": "making-it-law",
@@ -460,39 +526,39 @@
       "label": "Part VIII",
       "title": "Making It Law",
       "part": "part-viii",
-      "dek": "[Chapter 28](/the-third-freedom/locking-in-the-third-freedom): Locking In the Third Freedom.",
-      "words": 135
+      "dek": "[Chapter 34](/the-third-freedom/locking-in-the-third-freedom): Locking In the Third Freedom.",
+      "words": 106
     },
     {
       "slug": "locking-in-the-third-freedom",
       "kind": "chapter",
-      "number": 28,
-      "label": "Chapter 28",
+      "number": 34,
+      "label": "Chapter 34",
       "title": "Locking In the Third Freedom",
       "part": "part-viii",
       "annex": "locking-in-the-third-freedom",
-      "dek": "Every constitutional change in one package. Outcome: passed in 30 days and ratified by the states in 1 year.",
-      "words": 924
+      "dek": "Every constitutional change goes into one package. Parliament passes it in the first year, and the states ratify it by year 2.",
+      "words": 1104
     },
     {
       "slug": "conclusion",
       "kind": "afterword",
       "title": "Conclusion",
       "part": "afterword",
-      "words": 435
+      "words": 417
     },
     {
       "slug": "what-i-hope-you-take-away",
       "kind": "afterword",
       "title": "What I hope you take away",
       "part": "afterword",
-      "words": 281
+      "words": 257
     }
   ],
   "annex": {
     "label": "For the builders",
     "title": "Implementation Annex",
-    "dek": "Starting drafts for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at the time of execution.",
+    "dek": "A starting draft for the builders to refine: mission heads, industry veterans, entrepreneurs and the private sector. The numbers and steps show one workable way.",
     "sections": [
       {
         "slug": "the-ground-rules-in-detail",
@@ -500,8 +566,7 @@
         "label": "Annex",
         "title": "The ground rules in detail",
         "chapter": null,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 6860
+        "words": 6592
       },
       {
         "slug": "tax-keep-what-you-earn",
@@ -510,8 +575,7 @@
         "title": "Tax: Keep What You Earn",
         "chapter": "tax-keep-what-you-earn",
         "number": 1,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 3079
+        "words": 3641
       },
       {
         "slug": "every-rupee-digital",
@@ -520,8 +584,7 @@
         "title": "Every Rupee Digital",
         "chapter": "every-rupee-digital",
         "number": 2,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1688
+        "words": 1665
       },
       {
         "slug": "banks-for-builders-safety-for-savers",
@@ -530,7 +593,6 @@
         "title": "Banks for Builders, Safety for Savers",
         "chapter": "banks-for-builders-safety-for-savers",
         "number": 3,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
         "words": 1463
       },
       {
@@ -540,8 +602,7 @@
         "title": "Digital Rails for Every Citizen",
         "chapter": "digital-rails-for-every-citizen",
         "number": 4,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 2339
+        "words": 2301
       },
       {
         "slug": "land-you-truly-own",
@@ -550,8 +611,7 @@
         "title": "Land You Truly Own",
         "chapter": "land-you-truly-own",
         "number": 5,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1837
+        "words": 1813
       },
       {
         "slug": "justice-on-time",
@@ -560,8 +620,7 @@
         "title": "Justice on Time",
         "chapter": "justice-on-time",
         "number": 6,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 2060
+        "words": 2091
       },
       {
         "slug": "free-to-build",
@@ -570,8 +629,7 @@
         "title": "Free to Build",
         "chapter": "free-to-build",
         "number": 7,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 2282
+        "words": 2335
       },
       {
         "slug": "the-great-repeal",
@@ -580,8 +638,7 @@
         "title": "The Great Repeal",
         "chapter": "the-great-repeal",
         "number": 8,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 2055
+        "words": 1992
       },
       {
         "slug": "homes-where-the-jobs-are",
@@ -590,8 +647,7 @@
         "title": "Homes Where the Jobs Are",
         "chapter": "homes-where-the-jobs-are",
         "number": 9,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1561
+        "words": 1583
       },
       {
         "slug": "built-by-indians-open-to-the-world",
@@ -600,8 +656,7 @@
         "title": "Built by Indians, Open to the World",
         "chapter": "built-by-indians-open-to-the-world",
         "number": 10,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1720
+        "words": 1767
       },
       {
         "slug": "land-that-works-for-its-owner",
@@ -610,8 +665,7 @@
         "title": "Land That Works for Its Owner",
         "chapter": "land-that-works-for-its-owner",
         "number": 11,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1627
+        "words": 1752
       },
       {
         "slug": "a-lean-state-that-delivers",
@@ -620,8 +674,7 @@
         "title": "A Lean State That Delivers",
         "chapter": "a-lean-state-that-delivers",
         "number": 12,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 3911
+        "words": 3936
       },
       {
         "slug": "clean-money-trusted-public-life",
@@ -630,8 +683,7 @@
         "title": "Clean Money, Trusted Public Life",
         "chapter": "clean-money-trusted-public-life",
         "number": 13,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1531
+        "words": 1552
       },
       {
         "slug": "leaders-who-run-their-areas-like-ceos",
@@ -640,8 +692,7 @@
         "title": "Leaders Who Run Their Areas Like CEOs",
         "chapter": "leaders-who-run-their-areas-like-ceos",
         "number": 14,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1864
+        "words": 1890
       },
       {
         "slug": "every-child-a-scientist-every-door-open-to-talent",
@@ -650,8 +701,7 @@
         "title": "Every Child a Scientist, Every Door Open to Talent",
         "chapter": "every-child-a-scientist-every-door-open-to-talent",
         "number": 15,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 2211
+        "words": 2256
       },
       {
         "slug": "backing-indias-builders",
@@ -660,8 +710,7 @@
         "title": "Backing India's Builders",
         "chapter": "backing-indias-builders",
         "number": 16,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1099
+        "words": 1100
       },
       {
         "slug": "defence-startups-built-in-india-proven-in-the-field",
@@ -670,7 +719,6 @@
         "title": "Defence Startups: Built in India, Proven in the Field",
         "chapter": "defence-startups-built-in-india-proven-in-the-field",
         "number": 17,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
         "words": 1252
       },
       {
@@ -680,8 +728,7 @@
         "title": "Machines Made in India",
         "chapter": "machines-made-in-india",
         "number": 18,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 3550
+        "words": 3477
       },
       {
         "slug": "energy-power-made-in-india",
@@ -690,8 +737,7 @@
         "title": "Energy: Power Made in India",
         "chapter": "energy-power-made-in-india",
         "number": 19,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1899
+        "words": 2024
       },
       {
         "slug": "built-right-built-to-last",
@@ -700,88 +746,133 @@
         "title": "Built Right, Built to Last",
         "chapter": "built-right-built-to-last",
         "number": 20,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 2744
+        "words": 2748
+      },
+      {
+        "slug": "ai-intelligence-for-every-indian",
+        "kind": "annex",
+        "label": "Annex to Chapter 21",
+        "title": "AI: Intelligence for Every Indian",
+        "chapter": "ai-intelligence-for-every-indian",
+        "number": 21,
+        "words": 768
+      },
+      {
+        "slug": "robots-that-do-the-hard-work",
+        "kind": "annex",
+        "label": "Annex to Chapter 22",
+        "title": "Robots That Do the Hard Work",
+        "chapter": "robots-that-do-the-hard-work",
+        "number": 22,
+        "words": 751
+      },
+      {
+        "slug": "space-open-the-sky",
+        "kind": "annex",
+        "label": "Annex to Chapter 23",
+        "title": "Space: Open the Sky",
+        "chapter": "space-open-the-sky",
+        "number": 23,
+        "words": 698
+      },
+      {
+        "slug": "life-sciences-cures-made-in-india",
+        "kind": "annex",
+        "label": "Annex to Chapter 24",
+        "title": "Life Sciences: Cures Made in India",
+        "chapter": "life-sciences-cures-made-in-india",
+        "number": 24,
+        "words": 793
+      },
+      {
+        "slug": "materials-of-tomorrow",
+        "kind": "annex",
+        "label": "Annex to Chapter 25",
+        "title": "Materials of Tomorrow",
+        "chapter": "materials-of-tomorrow",
+        "number": 25,
+        "words": 765
+      },
+      {
+        "slug": "quantum-ready-before-it-arrives",
+        "kind": "annex",
+        "label": "Annex to Chapter 26",
+        "title": "Quantum: Ready Before It Arrives",
+        "chapter": "quantum-ready-before-it-arrives",
+        "number": 26,
+        "words": 662
       },
       {
         "slug": "clean-air-for-every-lung",
         "kind": "annex",
-        "label": "Annex to Chapter 21",
+        "label": "Annex to Chapter 27",
         "title": "Clean Air for Every Lung",
         "chapter": "clean-air-for-every-lung",
-        "number": 21,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 3406
+        "number": 27,
+        "words": 3420
       },
       {
         "slug": "moving-a-billion-people",
         "kind": "annex",
-        "label": "Annex to Chapter 22",
+        "label": "Annex to Chapter 28",
         "title": "Moving a Billion People",
         "chapter": "moving-a-billion-people",
-        "number": 22,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 2446
+        "number": 28,
+        "words": 2441
       },
       {
         "slug": "a-hand-up-and-an-equal-chance",
         "kind": "annex",
-        "label": "Annex to Chapter 23",
+        "label": "Annex to Chapter 29",
         "title": "A Hand Up and an Equal Chance",
         "chapter": "a-hand-up-and-an-equal-chance",
-        "number": 23,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1959
+        "number": 29,
+        "words": 2023
       },
       {
         "slug": "safe-food-clean-fields",
         "kind": "annex",
-        "label": "Annex to Chapter 24",
+        "label": "Annex to Chapter 30",
         "title": "Safe Food, Clean Fields",
         "chapter": "safe-food-clean-fields",
-        "number": 24,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 2158
+        "number": 30,
+        "words": 2175
       },
       {
         "slug": "an-internet-that-works-for-india",
         "kind": "annex",
-        "label": "Annex to Chapter 25",
+        "label": "Annex to Chapter 31",
         "title": "An Internet That Works for India",
         "chapter": "an-internet-that-works-for-india",
-        "number": 25,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1872
+        "number": 31,
+        "words": 1912
       },
       {
         "slug": "a-police-force-india-can-trust",
         "kind": "annex",
-        "label": "Annex to Chapter 26",
+        "label": "Annex to Chapter 32",
         "title": "A Police Force India Can Trust",
         "chapter": "a-police-force-india-can-trust",
-        "number": 26,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1676
+        "number": 32,
+        "words": 1934
       },
       {
         "slug": "safe-from-terror-drugs-trafficking-and-riots",
         "kind": "annex",
-        "label": "Annex to Chapter 27",
+        "label": "Annex to Chapter 33",
         "title": "Safe From Terror, Drugs, Trafficking and Riots",
         "chapter": "safe-from-terror-drugs-trafficking-and-riots",
-        "number": 27,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 1640
+        "number": 33,
+        "words": 1651
       },
       {
         "slug": "locking-in-the-third-freedom",
         "kind": "annex",
-        "label": "Annex to Chapter 28",
+        "label": "Annex to Chapter 34",
         "title": "Locking In the Third Freedom",
         "chapter": "locking-in-the-third-freedom",
-        "number": 28,
-        "dek": "A starting draft for the group of action-minded builders, from mission heads and industry veterans to entrepreneurs and the private sector, to refine. The numbers and steps show one workable way; the details are settled at execution.",
-        "words": 2090
+        "number": 34,
+        "words": 2324
       },
       {
         "slug": "the-new-government-map",
@@ -790,7 +881,7 @@
         "title": "The new government map",
         "chapter": null,
         "dek": "What the Union government keeps, merges and divests under this blueprint, and what happens to the people who serve in it.",
-        "words": 1784
+        "words": 1830
       }
     ]
   }

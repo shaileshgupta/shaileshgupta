@@ -1,44 +1,50 @@
-Imagine a young Indian with an idea on a Monday morning. By evening she has registered her business, opened a bank account on her phone and made her first sale. I believe India can become a country where that is ordinary, and move from developing to developed within one generation, simply by freeing its people to build. The talent is here, the demographic window is open, and the key ideas are already proven in India or abroad. This book sets out 28 reforms that turn that promise into a clear path. It starts with the money, tax and digital rails that everything else runs on, then orders the rest by return on effort, so the fastest and cheapest wins come early. Every action starts in the first 30 days or is complete within 1 year, guided by a few simple principles: one country, one law; minimum government, maximum governance; register, don't ask permission; fair published prices; the Aadhaar way of rolling out; sovereignty first; pay for outcomes; no cap on dreams; Europe for quality of life and America for capitalism; and a guardrail for every rule.
+Imagine a young Indian with an idea on a Monday morning. By evening she has registered her business, opened a bank account on her phone and made her first sale. I believe India can become a country where that is ordinary, and move from developing to developed within one generation, by freeing its people to build. The talent is here, the demographic window is open, and the key ideas are already proven in India or abroad. This book sets out 34 reforms that turn that promise into a clear path. It starts with the money, tax and digital rails that everything else runs on, then orders the rest by return on effort, so the fastest and cheapest wins come early. Work on every reform starts within the first year, and each has its own finish date, set by how complex it is. Ten [principles](/the-third-freedom/the-principles) guide them all.
 
-| Part | Chapter | The idea and its outcome |
+| Part | Chapter | What changes |
 | --- | --- | --- |
-| I. Money, tax and digital rails | 1\. Tax | Abolish income tax and simplify to 3 taxes. Outcome: the same or more revenue from year 2, money moving faster on the bank rails, and a path to double-digit growth. |
-|  | 2\. Cash and digital money | Go fully digital in 1 year. Outcome: ₹40 lakh crore of idle cash moves into banks, adding about ₹10 lakh crore of new lending. |
-|  | 3\. Fintech banking | Digital bank licences in 30 days and weak cooperative banks merged. Outcome: 5 crore newly banked and every insured saver paid in 90 days. |
-|  | 4\. Digital public infrastructure | Run every government service like UPI. Outcome: 99.9% uptime, signal in every village and KYC done once for life. |
-|  | 5\. Land and legal records | Digitize every land and court record. Outcome: 100% of land records digital in 30 days and state-guaranteed titles in 20 states in 1 year. |
-|  | 6\. AI courts | Use AI to sort and speed up every case. Outcome: 2.2 crore cases decided in 1 year, and serious trials finished in 60 days. |
-| II. Unleash enterprise | 7\. Ease of business | One business ID, licence-free business and a 5% import duty. Outcome: a company starts in 1 day, closes in 30 and settles disputes in 90. |
-|  | 8\. AI law repeal | Use AI to repeal outdated laws in one Act. Outcome: about 90% of the legal load gone in 90 days, and every law sunsets in 10 years. |
-|  | 9\. Homes and renting | Build homes near jobs and transit, free up renting, and leave no bare ground. Outcome: about 77 lakh new homes, 33 lakh more rentals and permits in 7 days. |
-|  | 10\. Ownership, foreign capital, NGOs and trade | Indian control of what is built here, with foreign capital welcome. Outcome: 10% of exports invoiced in rupees in 1 year. |
-|  | 11\. Farmland and lease farming | Free farmers to lease or sell their land. Outcome: 2 crore leases and 50 lakh acres of modern farms in 1 year. |
-| III. Minimum government, maximum governance | 12\. Lean government | Government as a platform, not a provider. Outcome: ₹4 lakh crore raised from sales, 10% fewer posts and ₹38,000 crore a year saved. |
-|  | 13\. Anti-corruption | Public wealth records and faceless audits. Outcome: every political rupee public in 48 hours and ₹30,000 crore a year saved in buying. |
-|  | 14\. Leaders as CEOs | Run every state and district like a company. Outcome: 5 numbers published every quarter, and 200 proven practices copied in 1 year. |
-| IV. Build the future | 15\. STEM education, one core curriculum and talent | Daily maths, science and coding with AI tutors, in every school of every faith. Outcome: tutors in 22 languages, 1.5 crore tablets and class 3 maths up 5 points. |
-|  | 16\. Fund of funds | A ₹25,000 crore fund of funds for Indian startups, and crowdfunding for all. Outcome: at least 80 venture funds backed in 1 year. |
-|  | 17\. Defence startups | The state as guaranteed buyer of Indian defence tech. Outcome: payment in 30 days, ₹8,000 crore committed and 60% Indian drones in 1 year. |
-|  | 18\. Machines, chips and sector cities | Make machines, robots and chips in India, in 6 sector cities. Outcome: India's first commercial fab, about 1 lakh direct jobs and less of $116 billion of imports. |
-|  | 19\. Energy | Electric vehicles at scale and nuclear power 100x. Outcome: 50,000 e-buses, a charger every 25 km and a path to 880 GW of nuclear. |
-|  | 20\. Infrastructure and dig once | Plan once, dig once, build at fair prices with 10-year warranties. Outcome: 100% of broad-gauge rail electric in 1 year and roads left whole for 5 years. |
-| V. A liveable India | 21\. Clean air | A live air sensor everywhere, and polluters pay by the hour. Outcome: PM2.5 down 10% a year, reaching Europe's limit of 10 in about 14 years. |
-|  | 22\. Mobility | One transport authority and a 100-year plan per metro region. Outcome: 1 ticket for every ride, and road deaths halved in 10 years. |
-| VI. People and society | 23\. Welfare and reservations | Replace subsidies with one cash transfer and one equal-opportunity law. Outcome: ₹3.35 lakh crore a year saved, and bias complaints decided in 30 days. |
-|  | 24\. Food safety and organic farming | Ban every pesticide Europe bans, and test food weekly. Outcome: EU food limits in 1 year, and 1 crore hectares moving to organic. |
-|  | 25\. Indian-first internet | An Indian-first internet that rewards learning. Outcome: endless short-video feeds down 90%, and Indian data kept in India. |
-| VII. Safety and the rule of law | 26\. Police and internal security | A fit, well-paid, army-style police force. Outcome: 6.2 lakh vacant posts filled, and body cameras on every frontline officer in 1 year. |
-|  | 27\. Terror, drugs, trafficking and riots | The toughest lawful sentences for terror, drugs, trafficking and riots. Outcome: trials in 90 days, every criminal asset seized and riot victims paid in 30 days. |
-| VIII. Making it law | 28\. Constitutional amendments | Every constitutional change in one package. Outcome: passed in 30 days and ratified by the states in 1 year. |
+| I. Money, tax and digital rails | 1\. Tax | One low, flat income tax replaces today's slabs. People pay nothing up to ₹12 lakh a year and 10% on the rest, companies pay 18%, and GST is one flat 10%. |
+|  | 2\. Cash and digital money | India moves from paper money to digital money over three years. The ₹40 lakh crore now held as cash goes into banks, which can then lend about ₹10 lakh crore more. |
+|  | 3\. Fintech banking | New digital banks get a licence decision within 30 days, and weak cooperative banks join stronger ones. Five crore more people get a working bank account. |
+|  | 4\. Digital public infrastructure | Government services become as reliable as UPI. Every village gets a mobile signal, and you prove who you are once, for life. |
+|  | 5\. Land and legal records | Every land record goes digital within 18 months. By year 3, 20 states guarantee land titles, so owners can sell or borrow with confidence. |
+|  | 6\. AI courts | AI sorts and summarises every case, and judges decide. About 2.2 crore waiting cases are settled by year 3, and serious criminal trials finish within 60 days. |
+| II. Unleash enterprise | 7\. Ease of business | One business ID replaces most licences, and a single 5% import duty replaces many rates. A company can start in a day, and a debt-free one can close in 30. |
+|  | 8\. AI law repeal | AI reads every law, and Parliament repeals the outdated ones in a single Act. Apart from a protected list, about 90% of the rules go by year 2, and every law that stays must be renewed every 10 years. |
+|  | 9\. Homes and renting | Taller buildings are allowed near metro stations, and renting becomes safe for both owners and tenants. About 77 lakh new homes are built over seven years, and a building permit takes 7 days. |
+|  | 10\. Ownership, foreign capital, NGOs and trade | Foreign capital stays welcome, while Indians keep control of the new companies they build. By year 3, a tenth of our exports are priced in rupees. |
+|  | 11\. Farmland and lease farming | Farmers can lease or sell their land freely. By year 3, 2 crore leases are registered and 50 lakh acres are farmed at modern scale. |
+| III. Minimum government, maximum governance | 12\. Lean government | Government sets the rules and pays for results, while companies and startups do much of the work. By year 3, the sale of public companies raises ₹4 lakh crore, and one civil post in ten is closed. |
+|  | 13\. Anti-corruption | Officials' wealth is open to the public, and audits go to officers picked at random. Every political donation is published within 48 hours, and government buying saves about ₹30,000 crore a year. |
+|  | 14\. Leaders as CEOs | Every state and district publishes the same five numbers each quarter. Leaders are rewarded for improving them, and by year 3, 200 ideas that work in one place have been tried in another. |
+| IV. Build the future | 15\. STEM education, one core curriculum and talent | Every child, in every school, learns maths, science and coding daily with an AI tutor in one of 22 languages. By year 4, class 3 maths scores rise by at least 5 points. |
+|  | 16\. Fund of funds | A ₹25,000 crore fund backs Indian startups through independent managers, and anyone can invest in a startup online. By year 2, the fund supports at least 80 venture funds. |
+|  | 17\. Defence startups | The armed forces buy Indian products that pass a field trial, and pay within 30 days. By year 3, at least 60% of the value of new military drones is made in India. |
+|  | 18\. Machines, chips and sector cities | India makes its own machine tools, robots and chips, with six cities built around these industries. By year 5, the first commercial chip plant is running and about 1 lakh people have direct jobs. |
+|  | 19\. Energy | Buses, taxis and two-wheelers go electric, with a charger every 25 km on national highways. By year 5, India also signs contracts for 100 GW of nuclear power. |
+|  | 20\. Infrastructure and dig once | Cities plan their streets once, so a new road stays whole for five years. Builders are paid a fair price, and repair structural defects free for 10 years. |
+|  | 21\. Artificial intelligence | Anyone can rent AI computing power at one published price, and public services put AI to work first. By year 3, useful AI works in 22 Indian languages. |
+|  | 22\. Robotics | Robots take over the most dangerous jobs first, then help factories, farms and hospitals. By year 3, machines clean every sewer in India. |
+|  | 23\. Space | ISRO explores, while Indian companies build satellites and launch rockets. By year 7, India launches 30 rockets a year, and public satellite pictures are free for anyone to use. |
+|  | 24\. Biotechnology and life sciences | India moves from making the world's medicines to inventing them. Clinical trials get an answer within 30 days, and the state promises to buy cures that work. |
+|  | 25\. Advanced materials | India makes the magnets, fibres and metals that its other industries depend on. By year 5, it makes enough magnets for all its electric two-wheelers. |
+|  | 26\. Quantum technology | India protects its payments and secrets well ahead of the first powerful quantum computers. UPI and Aadhaar are safe by year 4, and Indian quantum sensors are in use by year 5. |
+| V. A liveable India | 27\. Clean air | Live sensors report the air in every block and ward, and polluters pay for every hour over the limit. Pollution falls 10% a year, and meets Europe's 2030 limit in about 14 years. |
+|  | 28\. Mobility | Each big city region gets one transport authority and a 100-year plan. By year 3, one tap pays for every metro, suburban train and city bus, and road deaths halve by year 10. |
+| VI. People and society | 29\. Welfare and reservations | One cash payment for families in need replaces food, fertiliser and fuel subsidies. Central jobs and college seats go on merit, and complaints of bias are decided within 30 days. |
+|  | 30\. Food safety and organic farming | Farms move to the pesticides that Europe allows, and food is tested every week. By year 3, Indian food meets Europe's limits on pesticide residue. |
+|  | 31\. Indian-first internet | Video apps put the user in charge and end the endless short-video feed, and creators are paid when people learn from their videos. A full copy of Indians' data is kept in India, under Indian law. |
+| VII. Safety and the rule of law | 32\. Police and internal security | Police officers are better paid, follow army-style discipline and take a fitness test every six months. By year 4, all 6.2 lakh vacant posts are filled. |
+|  | 33\. Terror, drugs, trafficking and riots | Terror, drug, trafficking and riot cases are tried within 90 days, with the toughest sentences the law allows. Convicted criminals lose their assets, and riot victims are paid within 30 days. |
+| VIII. Making it law | 34\. Constitutional amendments | Every constitutional change goes into one package. Parliament passes it in the first year, and the states ratify it by year 2. |
 
 ## What it adds up to
 
 Put the pieces together and here is the country you get:
 
--   A tax system that settles itself, with almost no forms.
+-   A tax system with low, flat rates and a one-page return that fills itself in.
 -   A state that buys fast at a fair price and pays for results.
 -   Courts and police that work to deadlines.
 -   A market where any young Indian can start, hire, raise money and sell anywhere.
 -   Indian companies free to grow as large as Google or Apple and lead the world, with the state policing conduct.
 
-The money comes from simpler taxes, well-targeted support in place of leaky subsidies, and the sale of assets that thrive better in private hands. Published data, deadlines and clear consequences guard every step. Each chapter gives the direction and the first steps; the finer details are for the people who will build it, and I hope you are one of them.
+The money comes from simpler taxes, well-targeted support in place of broad subsidies, and the sale of assets that thrive better in private hands. Published data, deadlines and clear consequences guard every step.

@@ -648,7 +648,7 @@ img {
 
 .toc-row {
   display: grid;
-  grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
   gap: 16px;
   align-items: baseline;
   padding: 0.5rem 0;
@@ -661,12 +661,6 @@ img {
   font-size: 0.95rem;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
-}
-
-.toc-row-min {
-  font: 500 0.78rem/1 var(--ui);
-  color: var(--muted);
-  white-space: nowrap;
 }
 
 .toc-row:hover .toc-row-title {

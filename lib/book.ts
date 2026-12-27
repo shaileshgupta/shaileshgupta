@@ -45,7 +45,6 @@ export const BOOK_PATH = `/${book.slug}`;
 export const ANNEX_PATH = `${BOOK_PATH}/annex`;
 /** Share image from app/opengraph-image.tsx; pages that set openGraph must list it again. */
 export const OG_IMAGES = [{ url: "/opengraph-image", width: 1200, height: 630, alt: "The Third Freedom by Shailesh Gupta" }];
-const WORDS_PER_MINUTE = 230;
 
 export function sectionHref(s: Section): string {
   return s.kind === "annex" ? `${ANNEX_PATH}/${s.slug}` : `${BOOK_PATH}/${s.slug}`;
@@ -70,17 +69,6 @@ export function readBody(s: Section): string {
 /** Opens the page's file in GitHub's editor; GitHub forks for non-members and proposes a pull request. */
 export const editHref = (s: Section) => `${REPO_URL}/edit/${REPO_BRANCH}/${sourcePath(s)}`;
 
-export const minutes = (words: number) => Math.max(1, Math.round(words / WORDS_PER_MINUTE));
-
-export function formatDuration(words: number): string {
-  const m = minutes(words);
-  if (m < 60) return `${m} min`;
-  const h = Math.round(m / 30) / 2;
-  return `${h % 1 ? h.toFixed(1) : h} hours`;
-}
-
-export const mainWords = book.sections.reduce((a, s) => a + s.words, 0);
-export const annexWords = book.annex.sections.reduce((a, s) => a + s.words, 0);
 export const realParts = book.parts.filter((p) => p.id.startsWith("part-"));
 
 /** "Chapter 1: Tax: Keep What You Earn", "Part I: Unleash Enterprise", "Conclusion" */
